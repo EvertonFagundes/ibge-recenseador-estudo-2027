@@ -249,6 +249,14 @@
     .hero-status .progress{background:#e6eef7}
     #kpis .card .value{font-variant-numeric:tabular-nums}
     @media (max-width:700px){.kpi .value{font-size:30px}.card{padding:18px}}
+
+  .fc-card{border:1px solid #dbe7f3;background:linear-gradient(180deg,#ffffff,#f8fbff);border-radius:16px;padding:24px;min-height:180px;box-shadow:0 2px 8px rgba(16,42,67,.06)}
+  .fc-front{font-size:20px;font-weight:800;color:#163a5f;line-height:1.35}
+  .fc-back{margin-top:16px;padding-top:16px;border-top:1px dashed #cfe0ef;font-size:16px;line-height:1.7;color:#334e68;display:none}
+  .fc-back.show{display:block}
+  .fc-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .fc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .fc-good{background:#1f8f5f}.fc-hard{background:#d97706}.fc-again{background:#dc2626}.fc-easy{background:#2563eb}
   </style>
 </head>
 <body>
@@ -278,6 +286,7 @@
         <button class="tab" data-tab="cronograma">Cronograma &amp; Revisões</button>
         <button class="tab" data-tab="topicos">Tópicos</button>
         <button class="tab" data-tab="questoes">Questões</button>
+        <button class="tab" data-tab="flashcards">Flashcards</button>
         <button class="tab" data-tab="desempenho">Desempenho</button>
         <button class="tab" data-tab="registrar">Registrar estudo</button>
         <button class="tab" data-tab="numeros">Números &amp; Pegadinhas</button>
@@ -718,6 +727,57 @@
       </div>
     </section>
 
+    <!-- FLASHCARDS -->
+    <section id="sec-flashcards" class="section">
+      <div class="card">
+        <div class="row between">
+          <div>
+            <h2 style="margin:0">Flashcards (memorização rápida)</h2>
+            <p class="muted" style="margin-bottom:0">Cards gerados automaticamente das aulas escritas de <b>todos os assuntos</b>. Use para revisar pontos-chave e pegadinhas.</p>
+          </div>
+          <div class="row">
+            <button class="btn sm sec" onclick="buildFlashcards(true); renderFlashcards()">Atualizar cards</button>
+          </div>
+        </div>
+        <div class="grid g4" style="margin-top:14px">
+          <div>
+            <label>Matéria</label>
+            <select id="fcArea" onchange="syncFlashTopicFilter(); renderFlashcards()">
+              <option value="todas">Todas</option>
+              <option value="Tecnicos">Conhecimentos Técnicos</option>
+              <option value="Portugues">Língua Portuguesa</option>
+              <option value="Matematica">Matemática</option>
+            </select>
+          </div>
+          <div>
+            <label>Assunto</label>
+            <select id="fcTopic" onchange="renderFlashcards()"></select>
+          </div>
+          <div>
+            <label>Modo</label>
+            <select id="fcMode" onchange="renderFlashcards()">
+              <option value="due">Somente para revisar (vencidos)</option>
+              <option value="all">Todos os cards do filtro</option>
+              <option value="new">Só cards novos</option>
+            </select>
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <button class="btn" style="width:100%" onclick="startFlashSession()">Começar sessão</button>
+          </div>
+        </div>
+        <div id="fcStats" style="margin-top:12px"></div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="row between">
+          <h3 style="margin:0">Sessão de flashcards</h3>
+          <div class="small" id="fcProgress"></div>
+        </div>
+        <div id="fcCardBox" style="margin-top:14px"></div>
+      </div>
+    </section>
+
     <!-- DESEMPENHO -->
     <section id="sec-desempenho" class="section">
       <div class="grid g4" id="perfKpis"></div>
@@ -900,6 +960,8 @@
   <script src="app.js"></script>
 </body>
 </html>
+
+
 
 
 
