@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
@@ -6,56 +6,102 @@
   <title>Foco na Prova IBGE Recenseador 31/01/2027</title>
   <style>
     :root{
-      --bg:#f4f7fb; --card:#ffffff; --ink:#1f2a37; --muted:#5f6b7a; --line:#dbe4ee;
-      --blue:#135ea8; --blue2:#0b4a86; --blueSoft:#eaf3fb; --green:#1f8a5b; --greenSoft:#e9f7f1;
-      --amber:#b86a00; --amberSoft:#fff6e6; --red:#c0392b; --redSoft:#fdeceb; --purple:#6b4fd3;
-      --shadow:0 6px 18px rgba(20,40,70,.06); --radius:14px;
+      --bg:#f6f8fb; --bg2:#eef3f8; --card:#ffffff; --ink:#17212f; --muted:#627083; --line:#dbe5f0;
+      --blue:#0f4f93; --blue2:#0a3d73; --blue3:#1a6bc2; --blueSoft:#edf5ff;
+      --green:#1a7a55; --greenSoft:#ecf8f2;
+      --amber:#b86a00; --amberSoft:#fff8e8; --red:#c0392b; --redSoft:#fdeceb; --purple:#6b4fd3;
+      --shadow:0 8px 24px rgba(16,38,66,.07); --shadow-sm:0 2px 8px rgba(16,38,66,.05); --radius:16px;
     }
     *{box-sizing:border-box}
-    body{margin:0;font-family:Segoe UI,system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.4}
-    header{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;padding:28px 20px 22px;border-bottom:4px solid #dbeaf7}
-    .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
-    h1{margin:0;font-size:28px;letter-spacing:.2px}
-    .sub{margin:6px 0 0;opacity:.95;font-size:14px}
-    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-    .pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:6px 10px;border-radius:999px;font-size:12px}
-    nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-    .tabs{display:flex;gap:8px;flex-wrap:wrap;padding:10px 0}
-    .tab{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;border-radius:10px;cursor:pointer;font-size:14px}
-    .tab.active{background:var(--blue);color:#fff;border-color:var(--blue)}
-    main{padding:20px 0 40px}
-    .grid{display:grid;gap:16px}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+
+    /* Header */
+    header{background:linear-gradient(135deg,#082f5c 0%,#0f4f93 55%,#1a6bc2 100%);color:#fff;padding:32px 0 28px;position:relative;overflow:hidden}
+    header::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;background:rgba(255,255,255,.05);border-radius:50%;pointer-events:none}
+    header::before{content:"";position:absolute;left:20%;bottom:-120px;width:300px;height:300px;background:rgba(46,180,120,.10);border-radius:50%;pointer-events:none}
+    .header-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .brand-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.3px;margin-bottom:14px;color:#eaf4ff}
+    .brand-dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.15);display:inline-block}
+    h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.2;letter-spacing:-.3px;font-weight:800}
+    .sub{margin:10px 0 0;opacity:.92;font-size:15px;max-width:760px;color:#dbeaf9}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:7px 12px;border-radius:999px;font-size:12px;color:#f0f7ff;backdrop-filter:blur(4px);white-space:nowrap}
+    .pill strong{color:#fff}
+
+    /* Nav / tabs */
+    nav{background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;backdrop-filter:saturate(140%) blur(10px);box-shadow:0 1px 0 rgba(16,38,66,.04)}
+    .tabs{display:flex;gap:8px;padding:12px 0;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+    .tabs::-webkit-scrollbar{height:6px}
+    .tabs::-webkit-scrollbar-thumb{background:#cfdae7;border-radius:999px}
+    .tab{border:1px solid transparent;background:transparent;color:#4a647d;padding:10px 16px;border-radius:10px;cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap;transition:all .18s ease;flex:0 0 auto}
+    .tab:hover{background:#f0f6fc;color:var(--blue)}
+    .tab.active{background:#eaf3ff;color:var(--blue);border-color:#cfe2f7;box-shadow:inset 0 0 0 1px #cfe2f7}
+    .tab:focus-visible{outline:2px solid #7fb3ea;outline-offset:2px}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .nav-label{font-size:12px;color:#6a7a8d;font-weight:700;white-space:nowrap;display:none}
+    @media (min-width:1100px){.nav-label{display:block}}
+
+    /* Layout */
+    main{padding:28px 0 56px}
+    .grid{display:grid;gap:18px}
     .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
     .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
     .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-    @media (max-width:1000px){.g4,.g3,.g2{grid-template-columns:1fr}}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
-    .card h2{margin:0 0 10px;font-size:18px;color:#163a5f}
+    @media (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:900px){.g3,.g2{grid-template-columns:1fr}}
+    @media (max-width:700px){.g4{grid-template-columns:1fr}.wrap{padding:0 16px}header{padding:26px 0 22px}.meta{gap:8px}.pill{white-space:normal}main{padding:20px 0 40px}}
+
+    /* Cards */
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:22px}
+    .card:hover{box-shadow:var(--shadow)}
+    .card h2{margin:0 0 10px;font-size:20px;color:#133a60;letter-spacing:-.2px}
     .card h3{margin:0 0 8px;font-size:15px;color:#163a5f}
     .muted{color:var(--muted);font-size:13px}
-    .kpi .label{font-size:13px;color:var(--muted)}
-    .kpi .value{font-size:30px;font-weight:800;color:var(--blue);line-height:1}
-    .kpi .small{font-size:12px;color:var(--muted);margin-top:4px}
-    .kpi{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
-    .progress{height:10px;background:#e8eef5;border-radius:999px;overflow:hidden;margin-top:10px}
-    .progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#3a93e6);border-radius:999px}
+    .kpi .label{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+    .kpi .value{font-size:34px;font-weight:800;color:var(--blue);line-height:1.05;margin-top:8px}
+    .kpi .small{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.45}
+    .kpi{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;min-height:96px}
+    #kpis .card{position:relative;overflow:hidden}
+    #kpis .card::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),#4aa3e8);opacity:.9}
+    .progress{height:10px;background:#e7eef6;border-radius:999px;overflow:hidden;margin-top:12px}
+    .progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#4aa3e8);border-radius:999px;transition:width .3s ease}
+
+    /* Hero status */
+    .hero-status{background:linear-gradient(180deg,#ffffff 0%,#f8fbff 100%);border:1px solid #d8e6f5}
+    .hero-status-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:end}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:#4a6a88}
+    .hero-progress{background:#fff;border:1px solid #e3ebf4;border-radius:14px;padding:16px 18px;box-shadow:inset 0 1px 0 #fff}
+    .hero-progress-note{margin-top:10px}
+    .hero-status .countdown .countbox{min-width:96px;background:#f7faff;border-color:#dbe7f5;box-shadow:0 1px 2px rgba(16,38,66,.04)}
+    .hero-status .countdown .countbox .num{color:#124a86}
+    .hero-status .countdown .countbox .unit{color:#5f6b7a}
+    @media (max-width:900px){.hero-status-grid{grid-template-columns:1fr;gap:16px}}
     .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
     .between{justify-content:space-between}
-    .btn{border:1px solid var(--blue);background:var(--blue);color:#fff;padding:9px 14px;border-radius:10px;cursor:pointer;font-size:14px}
-    .btn:hover{filter:brightness(.97)}
-    .btn.sec{background:#fff;color:var(--blue)}
+
+    /* Buttons & inputs */
+    .btn{border:1px solid var(--blue);background:var(--blue);color:#fff;padding:10px 16px;border-radius:10px;cursor:pointer;font-size:14px;font-weight:600;transition:all .18s ease;display:inline-flex;align-items:center;gap:8px}
+    .btn:hover{filter:brightness(.97);transform:translateY(-1px)}
+    .btn:active{transform:translateY(0)}
+    .btn.sec{background:#f3f8fd;color:var(--blue);border-color:#c9daea}
+    .btn.sec:hover{background:#eaf3fb}
     .btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
     .btn.green{background:var(--green);border-color:var(--green)}
     .btn.amber{background:var(--amber);border-color:var(--amber)}
-    .btn.sm{padding:6px 10px;font-size:12px;border-radius:8px}
-    input,select,textarea{width:100%;padding:10px 12px;border:1px solid #cfd9e5;border-radius:10px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    .btn.sm{padding:7px 12px;font-size:12px;border-radius:8px}
+    input,select,textarea{width:100%;padding:11px 13px;border:1px solid #cfdbe8;border-radius:10px;font:inherit;font-size:14px;background:#fff;color:var(--ink);transition:border-color .15s, box-shadow .15s}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:#8fb7e6;box-shadow:0 0 0 3px rgba(15,79,147,.08)}
     textarea{min-height:72px;resize:vertical}
-    label{display:block;font-size:13px;color:#34465a;margin-bottom:5px;font-weight:600}
+    label{display:block;font-size:13px;color:#34465a;margin-bottom:6px;font-weight:600}
     .field{margin-bottom:12px}
-    .tag{display:inline-block;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
-    .p-Altíssima{background:#fdeceb;color:#b42318}
+
+    /* Tags & misc */
+    .tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+    .p-Alt?ssima,.p-Altissima{background:#fdeceb;color:#b42318}
     .p-Alta{background:#fff1db;color:#a15a00}
-    .p-Média{background:#eef4ff;color:#245ea8}
+    .p-M?dia,.p-Media{background:#eef4ff;color:#245ea8}
     .p-Baixa{background:#eef2f5;color:#5f6b7a}
     .s-Novo{background:#f1f4f8;color:#5f6b7a}
     .s-Estudando{background:#fff6e6;color:#a15a00}
@@ -64,12 +110,12 @@
     .dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:middle}
     .dot.Tecnicos{background:#2b7de0}.dot.Portugues{background:#8a5ad6}.dot.Matematica{background:#27a56a}
     table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
-    th,td{padding:10px 10px;border-bottom:1px solid #e6edf4;vertical-align:top;text-align:left}
-    th{font-size:12px;color:#4a5a6d;background:#f7faff;position:sticky;top:0}
+    th,td{padding:11px 10px;border-bottom:1px solid #e6edf4;vertical-align:top;text-align:left}
+    th{font-size:12px;color:#4a5a6d;background:#f7faff;position:sticky;top:0;font-weight:700}
     tr:hover td{background:#fbfdff}
     .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
     .section{display:none}.section.active{display:block}
-    .notice{padding:12px 14px;border-radius:10px;font-size:13px;margin-top:10px}
+    .notice{padding:12px 14px;border-radius:10px;font-size:13px;margin-top:10px;line-height:1.55}
     .notice.blue{background:var(--blueSoft);color:#124a82;border:1px solid #d5e7f8}
     .notice.green{background:var(--greenSoft);color:#1a6a49;border:1px solid #cfeadf}
     .notice.amber{background:var(--amberSoft);color:#8a5300;border:1px solid #f3dfb8}
@@ -83,18 +129,23 @@
     .topic-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
     .small{font-size:12px;color:var(--muted)}
     .mono{font-variant-numeric:tabular-nums}
-    .divider{height:1px;background:var(--line);margin:14px 0}
-    .next-box{background:linear-gradient(180deg,#f3f8ff,#ffffff);border:1px solid #cfe2f7;border-radius:12px;padding:14px}
-    .review-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed #e3eaf2}
+    .divider{height:1px;background:var(--line);margin:16px 0}
+    .next-box{background:linear-gradient(180deg,#f6faff,#ffffff);border:1px solid #d6e6f7;border-radius:14px;padding:18px}
+    .review-item{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed #e3eaf2}
     .review-item:last-child{border-bottom:none}
     .when{min-width:120px;font-size:12px;font-weight:700}
     .when.overdue{color:var(--red)} .when.today{color:var(--amber)} .when.soon{color:var(--blue)} .when.future{color:#6a7785}
-    .empty{padding:18px;text-align:center;color:var(--muted);font-size:14px;border:1px dashed #d7e2ee;border-radius:10px;background:#fbfdff}
+    .empty{padding:24px;text-align:center;color:var(--muted);font-size:14px;border:1px dashed #d7e2ee;border-radius:12px;background:#fbfdff}
+    .section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+    .section-head h2{margin:0}
+    .subtle-card{background:#fbfdff}
+    .stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    @media (max-width:700px){.stat-grid{grid-template-columns:1fr}}
     .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
     .filters > *{flex:1;min-width:160px}
     .footer-note{margin-top:18px;font-size:12px;color:var(--muted)}
-    details summary{cursor:pointer;color:var(--blue);font-size:13px}
-    .pill-stat{background:#f5f8fc;border:1px solid #e1e9f2;padding:8px 10px;border-radius:10px;min-width:120px}
+    details summary{cursor:pointer;color:var(--blue);font-size:13px;font-weight:600}
+    .pill-stat{background:#f5f8fc;border:1px solid #e1e9f2;padding:10px 12px;border-radius:10px;min-width:120px}
     .pill-stat .n{font-size:20px;font-weight:800;color:#1a4f86}
     .pill-stat .t{font-size:11px;color:var(--muted)}
     .history-item{padding:10px 0;border-bottom:1px solid #edf1f5;font-size:13px}
@@ -108,6 +159,7 @@
     .video-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
     .link-btn{color:var(--blue);text-decoration:none;font-size:13px}
     .link-btn:hover{text-decoration:underline}
+
     /* Modo Foco */
     .foco-wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
     .foco-card{background:rgba(17,24,39,.96);border:1px solid #263245;border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.18);color:#e5e7eb}
@@ -118,9 +170,12 @@
     .timer{font-size:56px;font-weight:800;letter-spacing:1px;margin:10px 0 6px;color:#f8fafc}
     .timer-mode{color:#7dd3fc;font-weight:600;margin-bottom:10px}
     .countdown{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
-    .countbox{min-width:90px;background:#0b1220;border:1px solid #1e293b;border-radius:12px;padding:12px;text-align:center}
-    .countbox .num{font-size:30px;font-weight:700;color:#f8fafc}
-    .countbox .unit{font-size:12px;color:#9fb0c5;margin-top:4px}
+    .countbox{min-width:90px;background:#f7faff;border:1px solid #dbe7f5;border-radius:12px;padding:14px 12px;text-align:center}
+    .countbox .num{font-size:30px;font-weight:800;color:#1a4f86;line-height:1}
+    .countbox .unit{font-size:12px;color:#5f6b7a;margin-top:6px;text-transform:lowercase}
+    .foco-card .countbox{background:#0b1220;border-color:#1e293b}
+    .foco-card .countbox .num{color:#f8fafc}
+    .foco-card .countbox .unit{color:#9fb0c5}
     .kpi-box{background:#0b1220;border:1px solid #1e293b;border-radius:12px;padding:14px;min-width:140px}
     .kpi-dark{font-size:28px;font-weight:700;color:#f8fafc}
     .kpi-label{font-size:12px;color:#9fb0c5;margin-top:4px}
@@ -173,71 +228,105 @@
     .lesson-card ul{margin:0;padding-left:18px}
     .lesson-card li{margin:6px 0;font-size:13px;color:#2c3a4a}
     .lesson-card p{margin:0;font-size:13px;color:#2c3a4a}
+
+    /* Footer */
+    .site-footer{border-top:1px solid #dbe5f0;background:#fff;padding:22px 0;margin-top:8px}
+    .footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .footer-brand{font-weight:800;color:#163a5f;margin-bottom:4px}
+    .footer-right{text-align:right}
+    @media (max-width:700px){.footer-right{text-align:left}}
+
+    /* Professional polish */
+    body{background:linear-gradient(180deg,#f6f8fb 0%,#f2f6fa 100%)}
+    .card{transition:box-shadow .2s ease, transform .2s ease}
+    .btn.sec{font-weight:700}
+    .notice{box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+    .topic-card{transition:box-shadow .18s ease,border-color .18s ease}
+    .topic-card:hover{box-shadow:var(--shadow-sm);border-color:#cfdced}
+    details summary{padding:4px 0}
+    .table-wrap{background:#fff}
+    input::placeholder, textarea::placeholder{color:#8a97a6}
+    .hero-status .progress{background:#e6eef7}
+    #kpis .card .value{font-variant-numeric:tabular-nums}
+    @media (max-width:700px){.kpi .value{font-size:30px}.card{padding:18px}}
   </style>
 </head>
 <body>
-  <header>
+    <header>
     <div class="wrap">
-      <h1>Foco na Prova — IBGE Recenseador (31/01/2027)</h1>
-      <p class="sub">Edital 03/2026 • Banca Cesgranrio • Prova objetiva 31/01/2027 • Tudo aqui é voltado para passar nessa prova</p>
+      <div class="header-top">
+        <div>
+          <div class="brand-badge"><span class="brand-dot"></span>FOCO NA APROVAÇÃO • IBGE 2027</div>
+          <h1>Foco na Prova — IBGE Recenseador</h1>
+          <p class="sub">Edital 03/2026 • Banca Cesgranrio • Prova objetiva 31/01/2027. Um plano guiado, prático e direto ao ponto para você chegar pronto.</p>
+        </div>
+      </div>
       <div class="meta">
         <span class="pill" id="pillDays">Carregando...</span>
         <span class="pill" id="pillToday"></span>
-        <span class="pill">Prova: 31/01/2027 (4h) • 60 questões</span>
+        <span class="pill">Prova: <strong>31/01/2027</strong> (4h) • 60 questões</span>
         <span class="pill">Corte: 18/60 + mínimo 1 ponto por disciplina</span>
         <span class="pill">Peso: Técnicos 50% • Português 25% • Matemática 25%</span>
       </div>
     </div>
   </header>
   <nav>
-    <div class="wrap">
-      <div class="tabs">
+    <div class="wrap nav-inner">
+      <div class="tabs" aria-label="Seções do site">
         <button class="tab active" data-tab="hoje">Hoje</button>
         <button class="tab" data-tab="foco">Modo Foco</button>
-        <button class="tab" data-tab="cronograma">Cronograma & Revisões</button>
+        <button class="tab" data-tab="cronograma">Cronograma &amp; Revisões</button>
         <button class="tab" data-tab="topicos">Tópicos</button>
         <button class="tab" data-tab="questoes">Questões</button>
         <button class="tab" data-tab="desempenho">Desempenho</button>
         <button class="tab" data-tab="registrar">Registrar estudo</button>
-        <button class="tab" data-tab="numeros">Números & Pegadinhas</button>
+        <button class="tab" data-tab="numeros">Números &amp; Pegadinhas</button>
         <button class="tab" data-tab="config">Dados / Backup</button>
       </div>
+      <div class="nav-label">Painel de estudos</div>
     </div>
   </nav>
   <main class="wrap">
 
     <!-- HOJE -->
     <section id="sec-hoje" class="section active">
-      <div class="card" style="margin-bottom:16px">
-        <div class="row between" style="align-items:flex-start;gap:16px;flex-wrap:wrap">
+      <div class="card hero-status" style="margin-bottom:16px">
+        <div class="hero-status-grid">
           <div>
-            <div class="label" style="color:#4a5a6d;margin-bottom:8px">CONTAGEM REGRESSIVA PARA A PROVA (31/01/2027)</div>
+            <div class="eyebrow">Painel de prepara??o</div>
+            <h2 style="margin:4px 0 6px;font-size:22px">Contagem regressiva para a prova</h2>
+            <p class="muted" style="margin:0 0 14px">Data da prova: <strong style="color:#163a5f">31/01/2027</strong> ? mantenha consist?ncia di?ria.</p>
             <div class="countdown">
-              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-days" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">dias</div></div>
-              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-hours" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">horas</div></div>
-              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-mins" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">minutos</div></div>
-              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-secs" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">segundos</div></div>
+              <div class="countbox"><div class="num cd-days">--</div><div class="unit">dias</div></div>
+              <div class="countbox"><div class="num cd-hours">--</div><div class="unit">horas</div></div>
+              <div class="countbox"><div class="num cd-mins">--</div><div class="unit">minutos</div></div>
+              <div class="countbox"><div class="num cd-secs">--</div><div class="unit">segundos</div></div>
             </div>
             <p class="small countdown-msg" style="margin-top:12px"></p>
           </div>
-          <div style="min-width:260px;flex:1">
-            <div class="small" style="margin-bottom:6px">Progresso do período de preparação (de hoje até a prova)</div>
-            <div class="progress"><span class="study-progress-bar" style="width:0%"></span></div>
+          <div class="hero-progress">
+            <div class="row between" style="margin-bottom:8px">
+              <div class="small" style="font-weight:700;color:#35506d">Progresso do per?odo de prepara??o</div>
+              <div class="small">hoje at? a prova</div>
+            </div>
+            <div class="progress" style="height:12px"><span class="study-progress-bar" style="width:0%"></span></div>
+            <div class="hero-progress-note small">Foco em execu??o di?ria: estudo, quest?es e revis?o.</div>
           </div>
         </div>
       </div>
 
-      <div class="card" id="coachCard" style="margin-bottom:16px;border:2px solid #cfe2f7;background:linear-gradient(180deg,#f6faff,#ffffff)">
+      <div class="card" id="coachCard" style="margin-bottom:16px;border:1px solid #cfe2f7;background:linear-gradient(180deg,#f4f9ff 0%,#ffffff 100%);box-shadow:0 10px 28px rgba(15,79,147,.08)">
         <div class="row between" style="align-items:flex-start;gap:12px">
           <div>
-            <h2 style="margin:0">Modo Guiado da Prova (31/01/2027) — faça exatamente isso</h2>
-            <p class="muted" style="margin:6px 0 0">Foco total na prova do IBGE. O site decide sua próxima ação (estudar → praticar questões → revisar). Você só executa e marca como concluído.</p>
+            <div style="display:inline-flex;align-items:center;gap:8px;background:#eaf3ff;color:#0f4f93;border:1px solid #d5e7f8;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.3px;margin-bottom:10px">PLANO DO DIA</div>
+            <h2 style="margin:0;font-size:22px">Modo Guiado da Prova (31/01/2027)</h2>
+            <p class="muted" style="margin:8px 0 0;max-width:760px">Foco total na prova do IBGE. O site define sua pr?xima a??o (estudar ? praticar quest?es ? revisar). Voc? s? executa e marca como conclu?do.</p>
           </div>
           <div class="row">
             <button class="btn sm sec" onclick="rebuildCoachPlan()">Refazer plano de hoje</button>
           </div>
         </div>
-        <div class="notice amber" style="margin-top:10px"><b>Meta de hoje para a prova:</b> cumprir os passos do roteiro. Prioridade: <b>Conhecimentos Técnicos (50%)</b> + revisão diária. Se errar questão, volte na aula escrita do assunto.</div>
+        <div class="notice amber" style="margin-top:14px"><b>Meta de hoje para a prova:</b> cumprir os passos do roteiro. Prioridade: <b>Conhecimentos T?cnicos (50%)</b> + revis?o di?ria. Se errar quest?o, volte na aula escrita do assunto.</div>
         <div id="coachNow" style="margin-top:14px"></div>
         <details style="margin-top:12px">
           <summary>Ver roteiro completo de hoje</summary>
@@ -346,7 +435,7 @@
               <label class="small" style="display:flex;align-items:center;gap:8px;">Volume <input type="range" id="musicVolume" min="0" max="100" value="35" style="width:130px;vertical-align:middle" /></label>
             </div>
             <label class="small" style="display:flex;gap:8px;align-items:flex-start;margin-top:10px;cursor:pointer;">
-              <input type="checkbox" id="musicAuto" checked /> <span>Tocar automaticamente quando iniciar o foco (pausa quando pausar/pausa/terminar)</span>
+              <input type="checkbox" id="musicAuto" checked /> <span>Tocar automaticamente quando iniciar o foco (pausa ao pausar/descansar/terminar)</span>
             </label>
             <audio id="focusMusic" src="musica-foco.mp3" loop preload="auto"></audio>
           </div>
@@ -796,8 +885,19 @@
       Feito para estudo pessoal. Não substitui o edital oficial. Dados salvos localmente no navegador.
     </div>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">Foco na Prova — IBGE Recenseador</div>
+        <div class="small">Planejamento, prática e revisão em um só lugar.</div>
+      </div>
+      <div class="small footer-right">Prova objetiva: 31/01/2027 • Banca Cesgranrio</div>
+    </div>
+  </footer>
   <script src="topics.js"></script>
   <script src="questions.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
+
+
