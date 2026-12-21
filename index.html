@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foco na Prova IBGE Recenseador 31/01/2027</title>
+  <style>
+    :root{
+      --bg:#f4f7fb; --card:#ffffff; --ink:#1f2a37; --muted:#5f6b7a; --line:#dbe4ee;
+      --blue:#135ea8; --blue2:#0b4a86; --blueSoft:#eaf3fb; --green:#1f8a5b; --greenSoft:#e9f7f1;
+      --amber:#b86a00; --amberSoft:#fff6e6; --red:#c0392b; --redSoft:#fdeceb; --purple:#6b4fd3;
+      --shadow:0 6px 18px rgba(20,40,70,.06); --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Segoe UI,system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.4}
+    header{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;padding:28px 20px 22px;border-bottom:4px solid #dbeaf7}
+    .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+    h1{margin:0;font-size:28px;letter-spacing:.2px}
+    .sub{margin:6px 0 0;opacity:.95;font-size:14px}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:6px 10px;border-radius:999px;font-size:12px}
+    nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;padding:10px 0}
+    .tab{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;border-radius:10px;cursor:pointer;font-size:14px}
+    .tab.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+    main{padding:20px 0 40px}
+    .grid{display:grid;gap:16px}
+    .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media (max-width:1000px){.g4,.g3,.g2{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+    .card h2{margin:0 0 10px;font-size:18px;color:#163a5f}
+    .card h3{margin:0 0 8px;font-size:15px;color:#163a5f}
+    .muted{color:var(--muted);font-size:13px}
+    .kpi .label{font-size:13px;color:var(--muted)}
+    .kpi .value{font-size:30px;font-weight:800;color:var(--blue);line-height:1}
+    .kpi .small{font-size:12px;color:var(--muted);margin-top:4px}
+    .kpi{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+    .progress{height:10px;background:#e8eef5;border-radius:999px;overflow:hidden;margin-top:10px}
+    .progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#3a93e6);border-radius:999px}
+    .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .between{justify-content:space-between}
+    .btn{border:1px solid var(--blue);background:var(--blue);color:#fff;padding:9px 14px;border-radius:10px;cursor:pointer;font-size:14px}
+    .btn:hover{filter:brightness(.97)}
+    .btn.sec{background:#fff;color:var(--blue)}
+    .btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+    .btn.green{background:var(--green);border-color:var(--green)}
+    .btn.amber{background:var(--amber);border-color:var(--amber)}
+    .btn.sm{padding:6px 10px;font-size:12px;border-radius:8px}
+    input,select,textarea{width:100%;padding:10px 12px;border:1px solid #cfd9e5;border-radius:10px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    textarea{min-height:72px;resize:vertical}
+    label{display:block;font-size:13px;color:#34465a;margin-bottom:5px;font-weight:600}
+    .field{margin-bottom:12px}
+    .tag{display:inline-block;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+    .p-Altíssima{background:#fdeceb;color:#b42318}
+    .p-Alta{background:#fff1db;color:#a15a00}
+    .p-Média{background:#eef4ff;color:#245ea8}
+    .p-Baixa{background:#eef2f5;color:#5f6b7a}
+    .s-Novo{background:#f1f4f8;color:#5f6b7a}
+    .s-Estudando{background:#fff6e6;color:#a15a00}
+    .s-Estudado{background:#eaf6ef;color:#1f7a52}
+    .s-Dominado{background:#e6f4ea;color:#166534}
+    .dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:middle}
+    .dot.Tecnicos{background:#2b7de0}.dot.Portugues{background:#8a5ad6}.dot.Matematica{background:#27a56a}
+    table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
+    th,td{padding:10px 10px;border-bottom:1px solid #e6edf4;vertical-align:top;text-align:left}
+    th{font-size:12px;color:#4a5a6d;background:#f7faff;position:sticky;top:0}
+    tr:hover td{background:#fbfdff}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+    .section{display:none}.section.active{display:block}
+    .notice{padding:12px 14px;border-radius:10px;font-size:13px;margin-top:10px}
+    .notice.blue{background:var(--blueSoft);color:#124a82;border:1px solid #d5e7f8}
+    .notice.green{background:var(--greenSoft);color:#1a6a49;border:1px solid #cfeadf}
+    .notice.amber{background:var(--amberSoft);color:#8a5300;border:1px solid #f3dfb8}
+    .notice.red{background:var(--redSoft);color:#a13026;border:1px solid #f3d2ce}
+    .list{list-style:none;padding:0;margin:0}
+    .list li{padding:10px 0;border-bottom:1px solid #edf1f5}
+    .list li:last-child{border-bottom:none}
+    .check{width:18px;height:18px;cursor:pointer}
+    .topic-card{border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;background:#fff}
+    .topic-title{font-weight:700;font-size:14px;margin-bottom:4px}
+    .topic-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+    .small{font-size:12px;color:var(--muted)}
+    .mono{font-variant-numeric:tabular-nums}
+    .divider{height:1px;background:var(--line);margin:14px 0}
+    .next-box{background:linear-gradient(180deg,#f3f8ff,#ffffff);border:1px solid #cfe2f7;border-radius:12px;padding:14px}
+    .review-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed #e3eaf2}
+    .review-item:last-child{border-bottom:none}
+    .when{min-width:120px;font-size:12px;font-weight:700}
+    .when.overdue{color:var(--red)} .when.today{color:var(--amber)} .when.soon{color:var(--blue)} .when.future{color:#6a7785}
+    .empty{padding:18px;text-align:center;color:var(--muted);font-size:14px;border:1px dashed #d7e2ee;border-radius:10px;background:#fbfdff}
+    .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+    .filters > *{flex:1;min-width:160px}
+    .footer-note{margin-top:18px;font-size:12px;color:var(--muted)}
+    details summary{cursor:pointer;color:var(--blue);font-size:13px}
+    .pill-stat{background:#f5f8fc;border:1px solid #e1e9f2;padding:8px 10px;border-radius:10px;min-width:120px}
+    .pill-stat .n{font-size:20px;font-weight:800;color:#1a4f86}
+    .pill-stat .t{font-size:11px;color:var(--muted)}
+    .history-item{padding:10px 0;border-bottom:1px solid #edf1f5;font-size:13px}
+    .history-item:last-child{border-bottom:none}
+    .video-box{margin-top:10px;border:1px solid #dbe7f3;border-radius:10px;background:#f8fbff;padding:10px}
+    .video-head{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .video-title{font-size:13px;font-weight:700;color:#1a4f86}
+    .video-frame{margin-top:10px;display:none}
+    .video-frame.open{display:block}
+    .video-frame iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+    .video-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+    .link-btn{color:var(--blue);text-decoration:none;font-size:13px}
+    .link-btn:hover{text-decoration:underline}
+    /* Modo Foco */
+    .foco-wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .foco-card{background:rgba(17,24,39,.96);border:1px solid #263245;border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.18);color:#e5e7eb}
+    .foco-card .muted,.foco-card .small{color:#9fb0c5}
+    .foco-card h2,.foco-card h3{color:#f3f7fb}
+    .span-4{grid-column:span 4}.span-5{grid-column:span 5}.span-7{grid-column:span 7}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+    @media (max-width:1000px){.span-4,.span-5,.span-7,.span-8,.span-12{grid-column:span 12}}
+    .timer{font-size:56px;font-weight:800;letter-spacing:1px;margin:10px 0 6px;color:#f8fafc}
+    .timer-mode{color:#7dd3fc;font-weight:600;margin-bottom:10px}
+    .countdown{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
+    .countbox{min-width:90px;background:#0b1220;border:1px solid #1e293b;border-radius:12px;padding:12px;text-align:center}
+    .countbox .num{font-size:30px;font-weight:700;color:#f8fafc}
+    .countbox .unit{font-size:12px;color:#9fb0c5;margin-top:4px}
+    .kpi-box{background:#0b1220;border:1px solid #1e293b;border-radius:12px;padding:14px;min-width:140px}
+    .kpi-dark{font-size:28px;font-weight:700;color:#f8fafc}
+    .kpi-label{font-size:12px;color:#9fb0c5;margin-top:4px}
+    .foco-card button{background:#1f2937;color:#e5e7eb;border:1px solid #334155;padding:10px 14px;border-radius:10px;cursor:pointer;font-size:14px}
+    .foco-card button:hover{filter:brightness(1.1)}
+    .foco-card button.primary{background:#166534;border-color:#22c55e}
+    .foco-card button.warn{background:#78350f;border-color:#f59e0b}
+    .foco-card button.danger{background:#7f1d1d;border-color:#ef4444}
+    .foco-card input[type="text"], .foco-card input[type="number"], .foco-card textarea{background:#0b1220;color:#e5e7eb;border:1px solid #334155}
+    .foco-card input[type="checkbox"]{accent-color:#22c55e}
+    .quote{font-size:16px;line-height:1.5;color:#dbeafe;background:#0b1a2e;border:1px solid #1e3a5f;padding:14px 16px;border-radius:12px}
+    .check-dark{list-style:none;padding:0;margin:0}
+    .check-dark li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed #243041}
+    .check-dark li:last-child{border-bottom:none}
+    .task-text{flex:1}.task-text.done{text-decoration:line-through;color:#64748b}
+    .add-row{display:flex;gap:8px;margin-top:12px}
+    .f-label{font-size:12px;color:#9fb0c5;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+    .q-card{border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px;background:#fff}
+    .q-stem{font-size:14px;margin:8px 0 10px;white-space:pre-wrap}
+    .q-opt{display:flex;gap:10px;align-items:flex-start;padding:10px 10px;border:1px solid #e3eaf2;border-radius:10px;margin-bottom:8px;cursor:pointer;background:#fbfdff}
+    .q-opt:hover{background:#f3f8ff}
+    .q-opt.selected{border-color:#8fb7e6;background:#eef6ff}
+    .q-opt.correct{border-color:#7bc59a;background:#edf9f2}
+    .q-opt.wrong{border-color:#e7a8a2;background:#fdeceb}
+    .q-letter{font-weight:800;color:#1a4f86;min-width:20px}
+    .q-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:4px}
+    .q-feedback{margin-top:10px;padding:10px 12px;border-radius:10px;font-size:13px}
+    .q-feedback.ok{background:var(--greenSoft);color:#1a6a49;border:1px solid #cfeadf}
+    .q-feedback.no{background:var(--redSoft);color:#a13026;border:1px solid #f3d2ce}
+    .chart-wrap{width:100%;overflow:auto}
+    .bar-row{display:flex;align-items:center;gap:10px;margin:8px 0}
+    .bar-label{width:180px;font-size:12px;color:#44556a}
+    .bar-track{flex:1;background:#edf2f7;border-radius:999px;height:12px;overflow:hidden;min-width:120px}
+    .bar-fill{height:100%;background:linear-gradient(90deg,#2b7de0,#5aa3f0);border-radius:999px}
+    .bar-val{width:52px;font-size:12px;color:#44556a;text-align:right}
+    .streak-box{display:flex;gap:12px;flex-wrap:wrap}
+    .streak-num{font-size:34px;font-weight:800;color:var(--blue)}
+    .mini-cal{display:grid;grid-template-columns:repeat(14, 14px);gap:4px}
+    .mini-cal span{width:14px;height:14px;border-radius:3px;background:#e9eef4;border:1px solid #dde6ef}
+    .mini-cal span.on{background:#7bc59a;border-color:#5eaf83}
+    .lesson-box{margin-top:10px;border:1px solid #dbe7f3;border-radius:10px;background:#fbfdff;padding:12px}
+    .lesson-head{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .lesson-title{font-size:13px;font-weight:700;color:#1a4f86}
+    .lesson-body{margin-top:10px;display:none}
+    .lesson-body.open{display:block}
+    .lesson-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:900px){.lesson-grid{grid-template-columns:1fr}}
+    .lesson-card{background:#fff;border:1px solid #e6edf4;border-radius:10px;padding:12px}
+    .lesson-card h4{margin:0 0 8px;font-size:13px;color:#163a5f}
+    .lesson-card ul{margin:0;padding-left:18px}
+    .lesson-card li{margin:6px 0;font-size:13px;color:#2c3a4a}
+    .lesson-card p{margin:0;font-size:13px;color:#2c3a4a}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Foco na Prova — IBGE Recenseador (31/01/2027)</h1>
+      <p class="sub">Edital 03/2026 • Banca Cesgranrio • Prova objetiva 31/01/2027 • Tudo aqui é voltado para passar nessa prova</p>
+      <div class="meta">
+        <span class="pill" id="pillDays">Carregando...</span>
+        <span class="pill" id="pillToday"></span>
+        <span class="pill">Prova: 31/01/2027 (4h) • 60 questões</span>
+        <span class="pill">Corte: 18/60 + mínimo 1 ponto por disciplina</span>
+        <span class="pill">Peso: Técnicos 50% • Português 25% • Matemática 25%</span>
+      </div>
+    </div>
+  </header>
+  <nav>
+    <div class="wrap">
+      <div class="tabs">
+        <button class="tab active" data-tab="hoje">Hoje</button>
+        <button class="tab" data-tab="foco">Modo Foco</button>
+        <button class="tab" data-tab="cronograma">Cronograma & Revisões</button>
+        <button class="tab" data-tab="topicos">Tópicos</button>
+        <button class="tab" data-tab="questoes">Questões</button>
+        <button class="tab" data-tab="desempenho">Desempenho</button>
+        <button class="tab" data-tab="registrar">Registrar estudo</button>
+        <button class="tab" data-tab="numeros">Números & Pegadinhas</button>
+        <button class="tab" data-tab="config">Dados / Backup</button>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+
+    <!-- HOJE -->
+    <section id="sec-hoje" class="section active">
+      <div class="card" style="margin-bottom:16px">
+        <div class="row between" style="align-items:flex-start;gap:16px;flex-wrap:wrap">
+          <div>
+            <div class="label" style="color:#4a5a6d;margin-bottom:8px">CONTAGEM REGRESSIVA PARA A PROVA (31/01/2027)</div>
+            <div class="countdown">
+              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-days" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">dias</div></div>
+              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-hours" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">horas</div></div>
+              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-mins" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">minutos</div></div>
+              <div class="countbox" style="background:#f7faff;border-color:#dbe7f5"><div class="num cd-secs" style="color:#1a4f86">--</div><div class="unit" style="color:#5f6b7a">segundos</div></div>
+            </div>
+            <p class="small countdown-msg" style="margin-top:12px"></p>
+          </div>
+          <div style="min-width:260px;flex:1">
+            <div class="small" style="margin-bottom:6px">Progresso do período de preparação (de hoje até a prova)</div>
+            <div class="progress"><span class="study-progress-bar" style="width:0%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="coachCard" style="margin-bottom:16px;border:2px solid #cfe2f7;background:linear-gradient(180deg,#f6faff,#ffffff)">
+        <div class="row between" style="align-items:flex-start;gap:12px">
+          <div>
+            <h2 style="margin:0">Modo Guiado da Prova (31/01/2027) — faça exatamente isso</h2>
+            <p class="muted" style="margin:6px 0 0">Foco total na prova do IBGE. O site decide sua próxima ação (estudar → praticar questões → revisar). Você só executa e marca como concluído.</p>
+          </div>
+          <div class="row">
+            <button class="btn sm sec" onclick="rebuildCoachPlan()">Refazer plano de hoje</button>
+          </div>
+        </div>
+        <div class="notice amber" style="margin-top:10px"><b>Meta de hoje para a prova:</b> cumprir os passos do roteiro. Prioridade: <b>Conhecimentos Técnicos (50%)</b> + revisão diária. Se errar questão, volte na aula escrita do assunto.</div>
+        <div id="coachNow" style="margin-top:14px"></div>
+        <details style="margin-top:12px">
+          <summary>Ver roteiro completo de hoje</summary>
+          <div id="coachQueue" style="margin-top:10px"></div>
+        </details>
+      </div>
+
+      <div class="grid g4" id="kpis"></div>
+
+      <div class="grid g2" style="margin-top:16px;">
+        <div class="card">
+          <div class="row between">
+            <h2 style="margin:0">Painel rápido (apoio)</h2>
+            <span class="small" id="nowClock"></span>
+          </div>
+          <p class="muted" style="margin-top:6px">Use o <b>Modo Guiado</b> acima como instrução principal. Este painel fica só como apoio.</p>
+          <details>
+            <summary>Mostrar recomendação manual por matéria</summary>
+            <div class="field" style="max-width:420px;margin-top:10px;">
+              <label for="justStudiedArea">Acabei de estudar agora:</label>
+              <select id="justStudiedArea">
+                <option value="">— selecione (ou deixe em branco) —</option>
+                <option value="Tecnicos">Conhecimentos Técnicos</option>
+                <option value="Portugues">Língua Portuguesa</option>
+                <option value="Matematica">Matemática</option>
+              </select>
+            </div>
+            <div id="smartRecommendation" class="next-box"></div>
+            <div class="divider"></div>
+            <h3>Próximo assunto por matéria (por prioridade na prova)</h3>
+            <div id="nextByArea"></div>
+          </details>
+        </div>
+
+        <div class="card">
+          <div class="row between">
+            <h2 style="margin:0">Revisões devidas</h2>
+            <button class="btn sm sec" onclick="showTab('cronograma')">Ver cronograma</button>
+          </div>
+          <p class="muted">As revisões são flexíveis: elas mudam conforme o que você registra e seu desempenho.</p>
+          <div id="dueReviews"></div>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:16px;">
+        <div class="card">
+          <h2>Fila recomendada de hoje (ordem sugerida)</h2>
+          <p class="muted">Sugestão balanceada pelo peso da prova (50% Técnicos, 25% Português, 25% Matemática). Ajuste como quiser.</p>
+          <div id="todayQueue"></div>
+        </div>
+        <div class="card">
+          <h2>Progresso por disciplina</h2>
+          <div id="areaProgress"></div>
+          <div class="divider"></div>
+          <h3>Meta até a prova</h3>
+          <div id="paceInfo" class="muted"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODO FOCO -->
+    <section id="sec-foco" class="section">
+      <div class="foco-wrap">
+        <section class="foco-card span-7">
+          <div class="f-label">Contagem regressiva para a prova (31/01/2027)</div>
+          <div class="countdown">
+            <div class="countbox"><div class="num cd-days" id="cdDays">--</div><div class="unit">dias</div></div>
+            <div class="countbox"><div class="num cd-hours" id="cdHours">--</div><div class="unit">horas</div></div>
+            <div class="countbox"><div class="num cd-mins" id="cdMins">--</div><div class="unit">minutos</div></div>
+            <div class="countbox"><div class="num cd-secs" id="cdSecs">--</div><div class="unit">segundos</div></div>
+          </div>
+          <p class="small countdown-msg" id="countdownMsg" style="margin-top:14px"></p>
+          <div class="progress" style="background:#0b1220;border:1px solid #243041"><div class="study-progress-bar" id="studyProgress" style="background:linear-gradient(90deg,#22c55e,#4ade80)"></div></div>
+          <div class="small">Progresso do período de preparação (de hoje até a prova). Use como lembrete, não como pressão.</div>
+        </section>
+
+        <section class="foco-card span-5">
+          <div class="f-label">Resumo de hoje (Pomodoro)</div>
+          <div class="row" style="margin-top:6px">
+            <div class="kpi-box"><div class="kpi-dark" id="todayPomodoros">0</div><div class="kpi-label">pomodoros concluídos</div></div>
+            <div class="kpi-box"><div class="kpi-dark" id="todayMinutes">0</div><div class="kpi-label">minutos focados</div></div>
+          </div>
+          <div style="margin-top:14px" class="small">Meta sugerida: <strong>4 a 8 pomodoros por dia</strong> (2h a 4h de foco real). Consistência vence intensidade.</div>
+          <div class="row" style="margin-top:12px"><button id="resetToday" class="danger">Zerar contagem de hoje</button></div>
+        </section>
+
+        <section class="foco-card span-5">
+          <div class="f-label">Temporizador Pomodoro</div>
+          <div class="timer-mode" id="timerMode">Modo: Foco</div>
+          <div class="timer" id="timerDisplay">25:00</div>
+          <div class="row">
+            <button class="primary" id="startPauseBtn">Iniciar</button>
+            <button id="resetBtn">Reiniciar</button>
+            <button id="skipBtn" class="warn">Pular etapa</button>
+          </div>
+          <div class="row" style="margin-top:14px">
+            <label class="small">Foco (min) <input type="number" id="focusMin" min="1" max="120" value="25" style="width:90px;margin-left:6px" /></label>
+            <label class="small">Pausa (min) <input type="number" id="breakMin" min="1" max="60" value="5" style="width:90px;margin-left:6px" /></label>
+            <button id="saveTimerSettings">Salvar</button>
+          </div>
+          <div style="margin-top:16px;border-top:1px dashed #243041;padding-top:14px">
+            <div class="f-label">Música de foco</div>
+            <div class="small" id="musicStatus" style="margin-bottom:8px">Pronta para tocar (lofi para foco).</div>
+            <div class="row">
+              <button id="musicToggle" class="primary">Tocar música</button>
+              <label class="small" style="display:flex;align-items:center;gap:8px;">Volume <input type="range" id="musicVolume" min="0" max="100" value="35" style="width:130px;vertical-align:middle" /></label>
+            </div>
+            <label class="small" style="display:flex;gap:8px;align-items:flex-start;margin-top:10px;cursor:pointer;">
+              <input type="checkbox" id="musicAuto" checked /> <span>Tocar automaticamente quando iniciar o foco (pausa quando pausar/pausa/terminar)</span>
+            </label>
+            <audio id="focusMusic" src="musica-foco.mp3" loop preload="auto"></audio>
+          </div>
+        </section>
+
+        <section class="foco-card span-7">
+          <div class="f-label">Checklist de estudo (fica salvo neste navegador)</div>
+          <ul class="check-dark" id="taskList"></ul>
+          <div class="add-row">
+            <input type="text" id="newTask" placeholder="Ex.: Ler edital / Resolver 20 questões / Revisar matemática" />
+            <button id="addTaskBtn" class="primary" style="white-space:nowrap">Adicionar</button>
+          </div>
+          <div class="row" style="margin-top:12px">
+            <button id="clearDoneBtn">Limpar concluídas</button>
+            <button id="addDefaultBtn">Adicionar tarefas sugeridas</button>
+          </div>
+        </section>
+
+        <section class="foco-card span-7">
+          <div class="f-label">Plano rápido</div>
+          <textarea id="planNotes" placeholder="Escreva aqui seu plano:
+- O que vou estudar hoje?
+- Qual minha meta mínima?
+- O que eu faço se bater preguiça? (ex.: só 10 minutos)"></textarea>
+          <div class="row" style="margin-top:10px">
+            <button id="saveNotes" class="primary">Salvar plano</button>
+            <span class="small" id="notesSaved"></span>
+          </div>
+        </section>
+
+        <section class="foco-card span-7">
+          <div class="f-label">Anti-procrastinação (o que fazer quando travar)</div>
+          <div style="margin-bottom:12px">
+            <div class="small" style="margin-bottom:6px;color:#cbd5e1"><strong>Regra dos 2 minutos (para começar):</strong> quando bater resistência, prometa só 2 minutos. Começou? Pode parar — mas quase sempre você continua.</div>
+            <div class="small" style="margin-bottom:6px;color:#cbd5e1"><strong>Se-então (decida antes):</strong></div>
+            <div class="add-row" style="margin-top:0">
+              <input type="text" id="implWhen" placeholder="Quando/onde (ex.: 20:00 na mesa do quarto)" style="flex:1" />
+              <input type="text" id="implWhat" placeholder="Eu vou estudar... (ex.: Português - 1 pomodoro)" style="flex:2" />
+            </div>
+          </div>
+          <div style="margin-bottom:12px;padding:12px;background:#0b1220;border:1px solid #243041;border-radius:10px">
+            <div class="small" style="margin-bottom:8px;color:#cbd5e1"><strong>Contrato de compromisso (mínimo aceitável):</strong></div>
+            <label class="small" style="display:flex;gap:10px;align-items:flex-start;cursor:pointer">
+              <input type="checkbox" id="commitStart" />
+              <span>Mesmo sem vontade, eu começo pelo mínimo: <strong>2 minutos</strong> (ou 1 pomodoro). Depois eu decido se continuo.</span>
+            </label>
+            <div class="small" style="margin-top:8px;color:#94a3b8">Dica: objetivo de "não falhar" = aparecer. Resultado vem depois.</div>
+          </div>
+          <div style="margin-bottom:12px">
+            <div class="small" style="margin-bottom:6px;color:#cbd5e1"><strong>Tentação agora? Anote e volte (urge surfing):</strong></div>
+            <div class="add-row" style="margin-top:0">
+              <input type="text" id="urgeInput" placeholder="Anote a distração/pensamento para depois..." />
+              <button id="urgeAdd" class="warn" style="white-space:nowrap">Anotar e voltar</button>
+            </div>
+            <ul class="check-dark" id="urgeList" style="margin-top:8px"></ul>
+            <div class="row" style="margin-top:8px">
+              <button id="urgeClear">Limpar anotações</button>
+              <button id="urgeSurf" class="primary">Estou com vontade de desistir (10 min)</button>
+              <span class="small" id="urgeTimer"></span>
+            </div>
+          </div>
+          <div style="margin-bottom:12px;padding:12px;background:#0b1220;border:1px solid #243041;border-radius:10px">
+            <div class="small" style="margin-bottom:8px;color:#cbd5e1"><strong>Ambiente pronto (reduza atrito):</strong></div>
+            <div id="envChecklist" class="small"></div>
+          </div>
+          <div style="margin-bottom:6px">
+            <div class="small" style="margin-bottom:6px;color:#cbd5e1"><strong>Recompensa (depois do bloco):</strong></div>
+            <div class="add-row" style="margin-top:0">
+              <input type="text" id="rewardInput" placeholder="Quando terminar meu bloco de hoje, eu vou... (ex.: café / episódio / passeio)" />
+            </div>
+          </div>
+          <div class="row" style="margin-top:10px">
+            <button id="savePsy" class="primary">Salvar compromisso</button>
+            <span class="small" id="psySaved"></span>
+          </div>
+        </section>
+
+        <section class="foco-card span-5">
+          <div class="f-label">Lembretes rápidos</div>
+          <div class="stat"><span>Antes de começar</span><span class="pill">celular longe</span></div>
+          <div class="stat"><span>Durante o foco</span><span class="pill">uma coisa só</span></div>
+          <div class="stat"><span>Se travar</span><span class="pill">faça 2 minutos</span></div>
+          <div class="stat"><span>Se cansar</span><span class="pill">pausa curta</span></div>
+          <div class="stat"><span>Todo dia</span><span class="pill">um pouco conta</span></div>
+          <div style="margin-top:14px" class="quote" id="quoteBox"></div>
+          <div class="notice blue" style="margin-top:12px;background:#11243a;color:#cfe6ff;border-color:#27496d">
+            <b>Dica:</b> use esta aba para executar e a aba <b>Hoje</b> para escolher o assunto certo.
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- CRONOGRAMA -->
+    <section id="sec-cronograma" class="section">
+      <div class="grid g2">
+        <div class="card">
+          <div class="row between">
+            <h2 style="margin:0">Cronograma de revisões (flexível)</h2>
+            <div class="row">
+              <select id="reviewFilter" style="width:auto;min-width:180px" onchange="renderReviews()">
+                <option value="pendentes">Pendentes (atrasadas + próximas)</option>
+                <option value="atrasadas">Só atrasadas</option>
+                <option value="hoje">Só hoje</option>
+                <option value="futuras">Futuras</option>
+                <option value="todas">Todas</option>
+              </select>
+            </div>
+          </div>
+          <p class="muted">Quando você registra um estudo, o sistema agenda as próximas revisões automaticamente. Se você errar muito, a revisão volta mais cedo; se dominar, espaça mais.</p>
+          <div id="reviewSchedule"></div>
+        </div>
+        <div class="card">
+          <h2>Como o cronograma funciona (confiável e transparente)</h2>
+          <div class="notice blue">
+            <b>Intervalos de revisão (repetição espaçada):</b>
+            <ul style="margin:8px 0 0 18px">
+              <li><b>Errei muito:</b> revisar em 1 dia → 3 dias → 7 dias → 14 dias</li>
+              <li><b>Médio:</b> revisar em 2 dias → 5 dias → 10 dias → 20 dias</li>
+              <li><b>Bom:</b> revisar em 3 dias → 7 dias → 15 dias → 30 dias</li>
+              <li><b>Dominei:</b> revisar em 7 dias → 15 dias → 30 dias (tópico marcado como dominado)</li>
+            </ul>
+          </div>
+          <div class="notice amber" style="margin-top:10px">
+            <b>Regra de alternância (o que você pediu):</b> ao terminar um bloco de estudo, faça a revisão de um tópico <b>de outra matéria</b> que esteja vencida/para hoje. O painel "Hoje" monta isso automaticamente.
+          </div>
+          <div class="notice green" style="margin-top:10px">
+            <b>Ciclo diário sugerido (ajuste ao seu tempo):</b>
+            <ol style="margin:8px 0 0 18px">
+              <li>Revisões vencidas (10–20 min)</li>
+              <li>Bloco 1 — Conhecimentos Técnicos (50%)</li>
+              <li>Revisão rápida de outra matéria (5–10 min)</li>
+              <li>Bloco 2 — Português ou Matemática (25%)</li>
+              <li>Revisão rápida / questões (10–15 min)</li>
+              <li>Bloco 3 — a matéria que faltou (25%)</li>
+            </ol>
+          </div>
+          <div class="divider"></div>
+          <h3>Plano semanal padrão (flexível)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Dia</th><th>Estudo novo (foco)</th><th>Revisão (outra matéria)</th></tr></thead>
+              <tbody id="weeklyPlan"></tbody>
+            </table>
+          </div>
+          <p class="small" style="margin-top:8px">O plano semanal é um guia. O que manda no dia é: <b>revisões vencidas primeiro</b>, depois o próximo tópico por prioridade.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICOS -->
+    <section id="sec-topicos" class="section">
+      <div class="card">
+        <div class="row between">
+          <h2 style="margin:0">Todos os tópicos (por prioridade)</h2>
+          <span class="small" id="topicsCount"></span>
+        </div>
+        <p class="muted">Baseado na classificação de 175 questões de provas anteriores + apostila oficial. A prioridade indica onde seu tempo rende mais pontos.</p>
+        <div class="filters">
+          <div><label>Matéria</label><select id="fArea" onchange="renderTopics()"><option value="">Todas</option><option value="Tecnicos">Conhecimentos Técnicos</option><option value="Portugues">Língua Portuguesa</option><option value="Matematica">Matemática</option></select></div>
+          <div><label>Prioridade</label><select id="fPrio" onchange="renderTopics()"><option value="">Todas</option><option value="Altíssima">Altíssima</option><option value="Alta">Alta</option><option value="Média">Média</option><option value="Baixa">Baixa</option></select></div>
+          <div><label>Status</label><select id="fStatus" onchange="renderTopics()"><option value="">Todos</option><option value="Novo">Não estudado</option><option value="Estudando">Estudando</option><option value="Estudado">Estudado</option><option value="Dominado">Dominado</option></select></div>
+          <div><label>Busca</label><input id="fSearch" placeholder="ex.: setor, porcentagem..." oninput="renderTopics()" /></div>
+        </div>
+                <p class="small" style="margin:-4px 0 10px 0">Dica: a opção mais rápida é a <b>aula escrita</b>. Se quiser vídeo, clique em <b>“Carregar videoaula aqui”</b>. Se o YouTube mostrar erro no player (alguns vídeos bloqueiam incorporação), use <b>“Abrir no YouTube ↗”</b> — o site já abre o vídeo certo do assunto.</p>
+        <div id="topicsList"></div>
+      </div>
+    </section>
+
+    <!-- REGISTRAR -->
+    <section id="sec-registrar" class="section">
+      <div class="grid g2">
+        <div class="card">
+          <h2>Registrar estudo do dia</h2>
+          <p class="muted">Registre o que você estudou. O sistema vai atualizar o próximo assunto, agendar as revisões e calcular seu progresso.</p>
+          <div class="field">
+            <label for="logDate">Data</label>
+            <input type="date" id="logDate" />
+          </div>
+          <div class="field">
+            <label for="logArea">Matéria</label>
+            <select id="logArea" onchange="syncTopicSelect()">
+              <option value="Tecnicos">Conhecimentos Técnicos</option>
+              <option value="Portugues">Língua Portuguesa</option>
+              <option value="Matematica">Matemática</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="logTopic">Tópico estudado</label>
+            <select id="logTopic"></select>
+          </div>
+          <div class="field">
+            <label for="logKind">Tipo de sessão</label>
+            <select id="logKind">
+              <option value="estudo">Estudo novo / aprendizado</option>
+              <option value="revisao">Revisão</option>
+              <option value="questoes">Resolução de questões</option>
+              <option value="simulado">Simulado</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="logMinutes">Minutos (opcional)</label>
+            <input type="number" id="logMinutes" min="0" step="5" placeholder="ex.: 50" />
+          </div>
+          <div class="field">
+            <label for="logPerf">Como foi seu desempenho?</label>
+            <select id="logPerf">
+              <option value="bom">Bom — entendi bem</option>
+              <option value="medio">Médio — ainda faltam detalhes</option>
+              <option value="ruim">Errei muito — preciso rever logo</option>
+              <option value="dominei">Dominei — acertei com segurança</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="logNotes">Anotação (opcional: erros, dúvidas, páginas)</label>
+            <textarea id="logNotes" placeholder="Ex.: confundi setor x aglomerado rural; rever p. 18-22 da apostila"></textarea>
+          </div>
+          <div class="row">
+            <button class="btn" onclick="saveStudyLog()">Salvar estudo</button>
+            <button class="btn ghost" onclick="quickMarkDone()">Marcar tópico como dominado</button>
+          </div>
+          <div id="saveMsg"></div>
+        </div>
+
+        <div class="card">
+          <h2>Depois de salvar: próxima ação</h2>
+          <p class="muted">Aqui aparece o que fazer em seguida (próximo assunto da mesma matéria, revisão de outra matéria, etc.).</p>
+          <div id="postSave" class="empty">Registre um estudo para ver a próxima recomendação.</div>
+          <div class="divider"></div>
+          <h3>Histórico recente</h3>
+          <div id="historyList"></div>
+          <div class="row" style="margin-top:10px;">
+            <button class="btn sm ghost" onclick="undoLastLog()">Desfazer último registro</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUESTOES -->
+    <section id="sec-questoes" class="section">
+      <div class="grid g2">
+        <div class="card">
+          <div class="row between">
+            <h2 style="margin:0">Banco de questões</h2>
+            <span class="small" id="qCount"></span>
+          </div>
+          <p class="muted">Questões práticas alinhadas ao <b>Edital 03/2026</b>, à apostila do Censo Agro 2027 e ao estilo Cesgranrio (A–E). Use como treino por assunto e dificuldade. Para prova real anterior da banca, priorize também Cesgranrio 2010 (Recenseador) e questões Cesgranrio de Português/Matemática.</p>
+          <div class="filters">
+            <div><label>Matéria</label><select id="qArea" onchange="syncQuestionTopicFilter(); renderQuestions()"><option value="">Todas</option><option value="Tecnicos">Conhecimentos Técnicos</option><option value="Portugues">Língua Portuguesa</option><option value="Matematica">Matemática</option></select></div>
+            <div><label>Assunto</label><select id="qTopic" onchange="renderQuestions()"><option value="">Todos</option></select></div>
+            <div><label>Dificuldade</label><select id="qDiff" onchange="renderQuestions()"><option value="">Todas</option><option value="Fácil">Fácil</option><option value="Média">Média</option><option value="Difícil">Difícil</option></select></div>
+            <div><label>Status</label><select id="qStatus" onchange="renderQuestions()"><option value="">Todas</option><option value="nao">Não respondidas</option><option value="errei">Errei</option><option value="acertei">Acertei</option></select></div>
+          </div>
+          <div class="row" style="margin-bottom:10px">
+            <button class="btn sm" onclick="shuffleQuestions()">Embaralhar</button>
+            <button class="btn sm sec" onclick="resetQuestionFilters()">Limpar filtros</button>
+            <button class="btn sm ghost" onclick="showTab('desempenho')">Ver desempenho</button>
+          </div>
+          <div id="questionStats" class="notice blue"></div>
+        </div>
+        <div class="card">
+          <h2>Como usar (rende mais)</h2>
+          <ul class="list">
+            <li><b>1.</b> Estude o tópico na aba <b>Tópicos</b>.</li>
+            <li><b>2.</b> Faça questões do mesmo assunto aqui.</li>
+            <li><b>3.</b> Errou? Leia o comentário e volte no tópico.</li>
+            <li><b>4.</b> O sistema salva suas respostas e monta seu gráfico.</li>
+          </ul>
+          <div class="notice amber" style="margin-top:10px">
+            <b>Fontes/referência real:</b> edital 03/2026 (Cesgranrio), apostila oficial do Censo Agro 2027, provas anteriores IBGE (Cesgranrio 2010 Recenseador; FGV 2017/2022; IBFC 2026) para mapeamento de assuntos. As questões deste banco são de <b>prática</b> no formato da prova.
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="row between">
+          <h3 style="margin:0">Questões</h3>
+          <div class="small" id="qShowing"></div>
+        </div>
+        <div id="questionsList" style="margin-top:12px"></div>
+      </div>
+    </section>
+
+    <!-- DESEMPENHO -->
+    <section id="sec-desempenho" class="section">
+      <div class="grid g4" id="perfKpis"></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card">
+          <h2>Desempenho ao longo do tempo</h2>
+          <p class="muted">Percentual de acertos por dia (questões respondidas). Também conta seus dias de estudo.</p>
+          <div id="chartTimeline" class="chart-wrap"></div>
+        </div>
+        <div class="card">
+          <h2>Sequência de estudos (streak)</h2>
+          <div id="streakBox"></div>
+          <div class="divider"></div>
+          <h3>Atividade dos últimos 84 dias</h3>
+          <div id="streakCal" class="mini-cal" style="margin-top:8px"></div>
+          <div class="small" style="margin-top:8px">Verde = dia com estudo registrado ou questão respondida.</div>
+        </div>
+      </div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card">
+          <h2>Desempenho por matéria</h2>
+          <div id="chartArea"></div>
+        </div>
+        <div class="card">
+          <h2>Desempenho por assunto (piores primeiro)</h2>
+          <div id="chartTopic"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2>Histórico de respostas (últimas 50)</h2>
+        <div id="answerHistory"></div>
+      </div>
+    </section>
+
+    <!-- NUMEROS -->
+    <section id="sec-numeros" class="section">
+      <div class="grid g2">
+        <div class="card">
+          <h2>Números que caem (decore)</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Informação</th><th>Valor</th></tr></thead>
+              <tbody>
+                <tr><td>Superintendências Estaduais (SES)</td><td><b>27</b> (26 capitais + DF)</td></tr>
+                <tr><td>Agências municipais</td><td><b>566</b></td></tr>
+                <tr><td>Municípios brasileiros</td><td><b>5.569</b></td></tr>
+                <tr><td>Subdistritos</td><td><b>~645</b></td></tr>
+                <tr><td>Temporários no censo</td><td><b>~36 mil</b></td></tr>
+                <tr><td>Estabelecimentos agropecuários (universo)</td><td><b>~5,1 milhões</b></td></tr>
+                <tr><td>Data de referência</td><td><b>31/12/2025</b></td></tr>
+                <tr><td>Período de referência</td><td><b>01/01/2025 a 31/12/2025</b></td></tr>
+                <tr><td>Aglomerado rural (distância entre domicílios)</td><td><b>até 50 m</b>; da cidade/vila <b>&gt; 1 km</b></td></tr>
+                <tr><td>Agrupamento indígena/quilombola</td><td><b>15 ou mais</b> indivíduos</td></tr>
+                <tr><td>Quartel/alojamento/prisão/convento</td><td><b>50 ou mais</b> habitantes</td></tr>
+                <tr><td>Escala 1:50.000</td><td><b>1 cm = 500 m</b> (0,5 km)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Pegadinhas clássicas</h2>
+          <ul class="list">
+            <li><b>Propriedade rural ≠ estabelecimento agropecuário.</b> A propriedade é do dono; o estabelecimento é a unidade de produção (pode ter mais de um na mesma propriedade, ou um ocupar mais de uma propriedade).</li>
+            <li><b>Situação ≠ tipo</b> do setor. Situação = urbano/rural. Tipo = quartel, alojamento, agrovila, agrupamento indígena etc.</li>
+            <li><b>Logradouro ≠ localidade ≠ ponto de referência.</b> Não misture componentes do endereço.</li>
+            <li><b>Recenseável ≠ não recenseável.</b> Produção de subsistência É recenseável; quintal/horta só de lazer NÃO é.</li>
+            <li><b>Produtor com área ≠ produtor sem área.</b> Sem área: mel, extrativista, animais em via pública, arrendou toda a terra e saiu, vazantes/roças itinerantes.</li>
+            <li><b>Unidade recenseável</b> = tem produção agro/florestal/aquícola E área (mesmo temporária) E direção única. Falta um = não é.</li>
+            <li><b>Confinamento/boitel:</b> só é estabelecimento se os animais são do próprio produtor. Só alojar animais de terceiros = não recenseável.</li>
+            <li><b>Áreas não contínuas</b> viram 1 estabelecimento só se: mesmo município + mesmos recursos técnicos + mesmos recursos humanos + única administração (as 4).</li>
+            <li><b>Sigilo:</b> é proibido identificar pessoas nos componentes do endereço.</li>
+            <li><b>Cesgranrio gosta de situação prática:</b> "o recenseador chegou e encontrou..." — responda pela regra da apostila, não pelo senso comum.</li>
+          </ul>
+          <div class="notice amber" style="margin-top:10px"><b>Lembrete da prova:</b> 60 questões (A–E), 4h. Precisa de <b>18/60 no total</b> e <b>pelo menos 1 ponto em cada disciplina</b>. Zerar uma disciplina elimina.</div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <h2>Checklist de revisão rápida (Conhecimentos Técnicos)</h2>
+        <p class="muted">Marque mentalmente / revise antes de simulados. Foco nos 5 temas de maior retorno.</p>
+        <div class="grid g3">
+          <div>
+            <h3>Estabelecimento</h3>
+            <ul class="small">
+              <li>Definição completa (4 elementos)</li>
+              <li>Subsistência SIM / lazer NÃO</li>
+              <li>Temporária x permanente</li>
+              <li>Aquicultura x pesque-pague</li>
+              <li>Excluídos: cães, aves ornamentais, lab</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Território / Setor</h3>
+            <ul class="small">
+              <li>Setor = menor unidade de coleta</li>
+              <li>Situação x tipo</li>
+              <li>Aglomerado rural (50 m / 1 km)</li>
+              <li>Geocódigo: UF+mun+distr+subd+setor</li>
+              <li>27 SES / 566 agências / 5.569 mun.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Campo / Instrumentos</h3>
+            <ul class="small">
+              <li>Mapa, descritivo, MME, DMC</li>
+              <li>Componentes do endereço + sigilo</li>
+              <li>Escala 1:50.000 = 500 m</li>
+              <li>Não alterar perímetro do setor</li>
+              <li>Recenseador reporta ao ACS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFIG -->
+    <section id="sec-config" class="section">
+      <div class="grid g2">
+        <div class="card">
+          <h2>Dados & Backup (importante)</h2>
+          <p class="muted">Seus dados ficam salvos <b>neste navegador/computador</b> (localStorage). Isso é rápido e privado, mas se você limpar os dados do navegador pode perder. Faça backup de vez em quando.</p>
+          <div class="row" style="margin:10px 0;">
+            <button class="btn" onclick="exportData()">Exportar backup (JSON)</button>
+            <label class="btn sec" style="margin:0;cursor:pointer;">
+              Importar backup
+              <input type="file" id="importFile" accept="application/json" style="display:none" onchange="importData(event)">
+            </label>
+          </div>
+          <div class="row" style="margin:10px 0;">
+            <button class="btn ghost" onclick="resetProgress()">Zerar progresso (cuidado)</button>
+          </div>
+          <div id="backupMsg"></div>
+          <div class="divider"></div>
+          <h3>Configurações</h3>
+          <div class="field">
+            <label for="cfgExamDate">Data da prova</label>
+            <input type="date" id="cfgExamDate" value="2027-01-31" onchange="saveConfig()">
+          </div>
+          <div class="field">
+            <label for="cfgDailyMinutes">Meta de estudo por dia (minutos)</label>
+            <input type="number" id="cfgDailyMinutes" value="90" min="10" step="10" onchange="saveConfig()">
+          </div>
+          <p class="small">Dica: mantenha o arquivo <span class="kbd">index.html</span> e o <span class="kbd">topics.js</span> na mesma pasta. Abra o <span class="kbd">index.html</span> para usar.</p>
+        </div>
+        <div class="card">
+          <h2>Fontes (o que o plano usa)</h2>
+          <ul class="list">
+            <li><b>Edital nº 03/2026</b> — IBGE PSS Recenseador (Cesgranrio). <a href="https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf" target="_blank" rel="noopener">Abrir PDF</a></li>
+            <li><b>1ª retificação</b>. <a href="https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/Edital_03_2026_1a_retificacao.pdf" target="_blank" rel="noopener">Abrir PDF</a></li>
+            <li><b>Portal do processo (Cesgranrio)</b>. <a href="https://concursos.cesgranrio.org.br/portal/avaliacoes/33" target="_blank" rel="noopener">Abrir página</a></li>
+            <li><b>Apostila oficial — Conhecimentos Técnicos</b> (12º Censo Agro). <a href="https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf" target="_blank" rel="noopener">Abrir apostila</a></li>
+            <li><b>Ranking interno</b> (gerado por você neste projeto): <span class="kbd">Ranking_Assuntos_IBGE_Recenseador_2027.pdf</span></li>
+          </ul>
+          <div class="notice blue" style="margin-top:10px">
+            <b>Regra de confiança:</b> em caso de conflito, vale o <b>edital/apostila oficial</b>. Este site é um organizador de estudo baseado no edital e no ranking que você pediu.
+          </div>
+          <div class="notice amber" style="margin-top:10px">
+            <b>Apostila retificada:</b> sempre confira se está usando a versão mais recente na página da Cesgranrio.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      Feito para estudo pessoal. Não substitui o edital oficial. Dados salvos localmente no navegador.
+    </div>
+  </main>
+  <script src="topics.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
