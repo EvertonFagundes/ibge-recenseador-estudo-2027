@@ -184,66 +184,6 @@ function videoEmbedUrl(videoId){
   if(!videoId) return '';
   return 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?rel=0&modestbranding=1&playsinline=1';
 }
-function getLesson(topicId){ return (typeof LESSONS !== 'undefined' && LESSONS[topicId]) ? LESSONS[topicId] : null; }
-function lessonBox(topicId, compact){
-  const L = getLesson(topicId);
-  const id = 'les-' + topicId + '-' + (compact?'c':'f');
-  if(!L){
-    return `<div class="lesson-box"><div class="lesson-head"><div class="lesson-title">📖 Aula escrita</div><div class="small">Aula escrita ainda não disponível para este tópico. Use a videoaula ou a apostila.</div></div></div>`;
-  }
-  const pts = (L.pontos||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  const peg = (L.pegadinhas||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  return `<div class="lesson-box">
-    <div class="lesson-head">
-      <div>
-        <div class="lesson-title">📖 Aula escrita (leitura rápida)</div>
-        <div class="small">Tempo estimado: ${esc(L.tempo||'10-15 min')} • Estude por texto, sem depender de vídeo</div>
-      </div>
-      <div class="video-actions">
-        <button class="btn sm sec" onclick="toggleLesson('${id}')">Ler aula</button>
-      </div>
-    </div>
-    <div class="lesson-body" id="${id}">
-      <div class="notice blue" style="margin-top:0"><b>Objetivo:</b> ${esc(L.objetivo||'')}</div>
-      <div class="lesson-grid" style="margin-top:10px">
-        <div class="lesson-card"><h4>Resumo</h4><p>${esc(L.resumo||'')}</p></div>
-        <div class="lesson-card"><h4>Como cai na prova</h4><p>${esc(L.comoCai||'')}</p><div class="notice amber" style="margin-top:10px"><b>Mini exercício:</b> ${esc(L.miniExercicio||'')}</div></div>
-      </div>
-      <div class="lesson-grid" style="margin-top:10px">
-        <div class="lesson-card"><h4>Pontos-chave (memorizar)</h4><ul>${pts}</ul></div>
-        <div class="lesson-card"><h4>Pegadinhas</h4><ul>${peg}</ul></div>
-      </div>
-    </div>
-  </div>`;
-}
-function toggleLesson(id){
-  const el=document.getElementById(id); if(!el) return;
-  const open = el.classList.toggle('open');
-  const btn = el.parentElement?.querySelector('button');
-  if(btn) btn.textContent = open ? 'Fechar aula' : 'Ler aula';
-}
-function printLesson(topicId){
-  const t=getTopic(topicId); const L=getLesson(topicId);
-  if(!t||!L){ alert('Aula não encontrada.'); return; }
-  const w = window.open('', '_blank');
-  const pts=(L.pontos||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  const peg=(L.pegadinhas||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(t.name)} - Aula</title>
-  <style>body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:0 20px;line-height:1.5;color:#1f2a37}
-  h1{color:#163a5f} h2{color:#163a5f;font-size:18px;margin-top:22px} .box{background:#f7faff;border:1px solid #dbe7f3;padding:12px;border-radius:8px}
-  li{margin:6px 0}</style></head><body>
-  <h1>${esc(t.name)}</h1>
-  <p><b>Matéria:</b> ${esc(AREA_LABEL[t.area]||t.area)} | <b>Prioridade:</b> ${esc(t.priority)} | <b>Tempo:</b> ${esc(L.tempo||'')}</p>
-  <div class="box"><b>Objetivo:</b> ${esc(L.objetivo||'')}</div>
-  <h2>Resumo</h2><p>${esc(L.resumo||'')}</p>
-  <h2>Pontos-chave</h2><ul>${pts}</ul>
-  <h2>Pegadinhas</h2><ul>${peg}</ul>
-  <h2>Como cai na prova</h2><p>${esc(L.comoCai||'')}</p>
-  <h2>Mini exercício</h2><p>${esc(L.miniExercicio||'')}</p>
-  <p style="margin-top:30px;color:#666;font-size:12px">Apostila de estudo — IBGE Recenseador 2027 (Edital 03/2026)</p>
-  <script>window.print()</script></body></html>`);
-  w.document.close();
-}
 
 function videoBox(topic, compact){
   const q = topic.videoQuery || (topic.name + ' concurso IBGE aula');
@@ -271,20 +211,7 @@ function videoBox(topic, compact){
     <div class="video-frame" id="${id}" data-q="${esc(q)}" data-tid="${esc(topic.id)}"></div>
   </div>`;
 }
-function saveVideoPref(topicId, inputId){
-  const inp = document.getElementById(inputId);
-  const url = (inp?.value||'').trim();
-  const vid = extractYoutubeId(url);
-  if(!url || !vid){ alert('Cole um link válido do YouTube (ou ID de 11 caracteres).'); return; }
-  setVideoPrefs(topicId, {url, videoId: vid});
-  renderAll();
-}
-function clearVideoPref(topicId, frameId){
-  state.videoPrefs = state.videoPrefs || {};
-  delete state.videoPrefs[topicId];
-  saveState();
-  renderAll();
-}
+
 function toggleVideo(id, topicId){
   const el = document.getElementById(id);
   if(!el) return;
@@ -317,6 +244,415 @@ function toggleVideo(id, topicId){
   el.classList.add('open');
   const btn = el.parentElement && el.parentElement.querySelector('button');
   if(btn) btn.textContent = 'Fechar vídeo';
+}
+
+function updateExamCountdown(){
+  const examDate = new Date((state.config.examDate||EXAM_DEFAULT) + 'T00:00:00-03:00');
+  const startDate = new Date('2026-12-19T00:00:00-03:00');
+  const now = new Date();
+  let diff = examDate - now;
+  if (diff < 0) diff = 0;
+  const totalSec = Math.floor(diff / 1000);
+  const days = Math.floor(totalSec / 86400);
+  const hours = Math.floor((totalSec % 86400) / 3600);
+  const mins = Math.floor((totalSec % 3600) / 60);
+  const secs = totalSec % 60;
+  const setAll = (sel, val) => document.querySelectorAll(sel).forEach(el => el.textContent = val);
+  setAll('.cd-days', String(days));
+  setAll('.cd-hours', String(hours).padStart(2,'0'));
+  setAll('.cd-mins', String(mins).padStart(2,'0'));
+  setAll('.cd-secs', String(secs).padStart(2,'0'));
+  document.querySelectorAll('.countdown-msg').forEach(msg => {
+    if (days > 30) msg.textContent = `Faltam ${days} dias. Ritmo constante: um pouco todo dia.`;
+    else if (days > 7) msg.textContent = `Faltam ${days} dias. Foque no essencial e revise com frequência.`;
+    else if (days > 0) msg.textContent = `Reta final: ${days} dia(s). Revisão leve, sono bom e constância.`;
+    else msg.textContent = 'É dia de prova. Respire fundo e confie no que você construiu.';
+  });
+  const totalWindow = examDate - startDate;
+  const elapsed = Math.min(Math.max(now - startDate, 0), totalWindow);
+  const pct = totalWindow > 0 ? (elapsed / totalWindow) * 100 : 100;
+  document.querySelectorAll('.study-progress-bar').forEach(el => el.style.width = pct.toFixed(2) + '%');
+}
+
+function renderKPIs(){
+  const ref=todayISO();
+  const exam=state.config.examDate||EXAM_DEFAULT;
+  const daysLeft=daysBetween(ref, exam);
+  const studied = TOPICS.filter(t=>getTS(t.id).status!=='Novo').length;
+  const dominated = TOPICS.filter(t=>getTS(t.id).status==='Dominado').length;
+  const due = getDueNow(ref).length;
+  const totalMin = state.logs.reduce((a,l)=>a+(Number(l.minutes)||0),0);
+  const pct = Math.round((studied/TOPICS.length)*100);
+  const kpis = [
+    {label:'Tópicos iniciados', value:`${studied}/${TOPICS.length}`, small:`${pct}% do conteúdo tocado`},
+    {label:'Tópicos dominados', value:`${dominated}`, small:`${TOPICS.length-dominated} ainda faltam consolidar`},
+    {label:'Revisões devidas agora', value:`${due}`, small: due>0?'faça antes de conteúdo novo':'nenhuma atrasada 🎯'},
+    {label:'Horas estudadas (registradas)', value:`${(totalMin/60).toFixed(1)}h`, small:`meta diária: ${state.config.dailyMinutes||90} min`}
+  ];
+  document.getElementById('kpis').innerHTML = kpis.map(k=>`
+    <div class="card"><div class="kpi"><div>
+      <div class="label">${esc(k.label)}</div>
+      <div class="value mono">${esc(k.value)}</div>
+      <div class="small">${esc(k.small)}</div>
+    </div></div>${k.label==='Tópicos iniciados'?`<div class="progress"><span style="width:${pct}%"></span></div>`:''}</div>`).join('');
+  document.getElementById('pillDays').textContent = daysLeft>=0 ? `${daysLeft} dias até a prova` : 'Prova chegou / passou';
+  document.getElementById('pillToday').textContent = `Hoje: ${new Date().toLocaleDateString('pt-BR', {weekday:'long', day:'2-digit', month:'2-digit', year:'numeric'})}`;
+  document.getElementById('paceInfo').innerHTML = (() => {
+    const remaining = TOPICS.length - dominated;
+    const weeks = Math.max(1, Math.ceil(daysLeft/7));
+    const perWeek = (remaining/weeks).toFixed(1);
+    const hours = (totalMin/60).toFixed(1);
+    const qAnswered = Object.keys((state.questionState&&state.questionState.answers)||{}).length;
+    const qTotal = (typeof QUESTION_BANK!=='undefined')?QUESTION_BANK.length:0;
+    return `<b>Foco prova 31/01/2027:</b> faltam <b>${daysLeft}</b> dias (${weeks} semanas) para a prova. Ritmo mínimo: <b>${perWeek} tópicos/semana</b> para consolidar os ${remaining} restantes. Você registrou <b>${hours}h</b> e respondeu <b>${qAnswered}/${qTotal}</b> questões. <br><span class="small"><b>Prioridade de prova:</b> Técnicos (50%) todo dia + Português/Matemática intercalados + revisão dos erros. Se apertar, garanta os tópicos Altíssima/Alta.</span>`;
+  })();
+  updateExamCountdown();
+}
+
+function renderNextByArea(){
+  const areas=['Tecnicos','Portugues','Matematica'];
+  document.getElementById('nextByArea').innerHTML = areas.map(a=>{
+    const t = nextNewTopicForArea(a);
+    const ts = t ? getTS(t.id) : null;
+    return `<div class="topic-card">
+      <div class="row between">
+        <div><span class="dot ${a}"></span><b>${esc(AREA_SHORT[a])}</b></div>
+        ${t?prioTag(t.priority):''}
+      </div>
+      ${t ? `<div class="topic-title" style="margin-top:8px">${esc(t.name)}</div>
+        <div class="small">${esc(t.details)}</div>
+        <div class="topic-meta">
+          ${statusTag(ts.status)}
+          ${t.est?`<span class="small">Estimativa na prova: ~${t.est} questão(ões)</span>`:''}
+          ${ts.lastStudied?`<span class="small">Último estudo: ${fmtDate(ts.lastStudied)}</span>`:''}
+        </div>
+        <div class="row">
+          <button class="btn sm" onclick="prefillLog('${t.id}')">Registrar estudo</button>
+          <button class="btn sm sec" onclick="showTopic('${t.id}')">Ver no tópico</button>
+        </div>
+        ${lessonBox(t.id,true)}
+        ${videoBox(t,true)}` : `<div class="small" style="margin-top:8px">Todos os tópicos desta matéria foram dominados. Faça revisões e questões.</div>`}
+    </div>`;
+  }).join('');
+}
+
+function renderSmartRecommendation(){
+  const sel = document.getElementById('justStudiedArea').value;
+  const rec = recommendationAfterStudy(sel);
+  const ref = todayISO();
+  let html = '';
+  if(sel){
+    const areaName = AREA_SHORT[sel];
+    const otherName = sel==='Tecnicos' ? 'outra matéria' : 'outra matéria (priorize Técnicos se houver)';
+    if(rec.pick){
+      const t = rec.pick.topic; const st = rec.pick.st;
+      const reason = rec.pick.preventive ? 'revisão preventiva (nenhuma vencida agora)' : (rec.pick.daysLate>0 ? `ATRASADA ${rec.pick.daysLate} dia(s)` : 'VENCE HOJE');
+      html += `<div class="notice ${rec.pick.daysLate>0?'red':'amber'}" style="margin:0 0 10px 0">
+        <b>Você acabou de estudar ${esc(areaName)}.</b><br>
+        Agora faça a revisão de <b>${esc(t.name)}</b> <span class="small">(${esc(AREA_SHORT[t.area])})</span> — <b>${esc(reason)}</b>.
+      </div>
+      <div class="topic-card" style="margin:0">
+        <div class="row between"><div><span class="dot ${t.area}"></span><b>${esc(AREA_SHORT[t.area])}</b> • Revisão</div>${prioTag(t.priority)}</div>
+        <div class="topic-title" style="margin-top:8px">${esc(t.name)}</div>
+        <div class="small">${esc(t.details)}</div>
+        <div class="topic-meta">
+          <span class="small">Último estudo: ${fmtDate(st.lastStudied)}</span>
+          <span class="small">Revisão prevista: ${fmtDate(st.nextReview)}</span>
+          ${statusTag(st.status)}
+        </div>
+        <div class="row">
+          <button class="btn sm green" onclick="prefillReview('${t.id}')">Registrar revisão feita</button>
+          <button class="btn sm sec" onclick="showTopic('${t.id}')">Ver tópico</button>
+        </div>
+        ${lessonBox(t.id,true)}
+        ${videoBox(t,true)}
+      </div>`;
+    } else {
+      html += `<div class="notice green" style="margin:0 0 10px 0">
+        <b>Você acabou de estudar ${esc(areaName)}.</b><br>
+        Nenhuma revisão de outra matéria está vencida agora. Você pode: (1) fazer o próximo tópico de ${esc(areaName)}, (2) adiantar uma revisão futura, ou (3) resolver questões.
+      </div>`;
+    }
+    if(rec.nextSame){
+      html += `<div style="margin-top:10px" class="small"><b>Próximo novo tópico de ${esc(areaName)}:</b> ${esc(rec.nextSame.name)} ${prioTag(rec.nextSame.priority)}</div>`;
+    }
+  } else {
+    const due = getDueNow(ref);
+    if(due.length){
+      const p = due[0];
+      html += `<div class="notice amber" style="margin:0 0 10px 0"><b>Comece por uma revisão vencida.</b> Isso rende mais do que empurrar conteúdo novo.</div>`;
+      html += `<div class="topic-card" style="margin:0">
+        <div class="row between"><div><span class="dot ${p.topic.area}"></span><b>${esc(AREA_SHORT[p.topic.area])}</b> • Revisão</div>${prioTag(p.topic.priority)}</div>
+        <div class="topic-title" style="margin-top:8px">${esc(p.topic.name)}</div>
+        <div class="small">${esc(p.topic.details)}</div>
+        <div class="topic-meta"><span class="small">Revisão: ${fmtDate(p.st.nextReview)} (${p.daysLate>0?`atrasada ${p.daysLate}d`:'hoje'})</span>${statusTag(p.st.status)}</div>
+        <div class="row"><button class="btn sm green" onclick="prefillReview('${p.topic.id}')">Registrar revisão</button><button class="btn sm sec" onclick="prefillLog('${p.topic.id}')">Registrar estudo</button></div>
+        ${lessonBox(p.topic.id,true)}
+        ${videoBox(p.topic,true)}
+      </div>`;
+    } else {
+      const nextT = nextNewTopicForArea('Tecnicos');
+      html += `<div class="notice blue" style="margin:0 0 10px 0"><b>Sem revisões vencidas.</b> Siga o próximo tópico por prioridade. Sugestão: comece por Técnicos (50% da prova).</div>`;
+      if(nextT){
+        html += `<div class="topic-card" style="margin:0">
+          <div class="row between"><div><span class="dot Tecnicos"></span><b>Técnicos</b> • Próximo por prioridade</div>${prioTag(nextT.priority)}</div>
+          <div class="topic-title" style="margin-top:8px">${esc(nextT.name)}</div>
+          <div class="small">${esc(nextT.details)}</div>
+          <div class="row" style="margin-top:8px"><button class="btn sm" onclick="prefillLog('${nextT.id}')">Registrar estudo</button></div>
+          ${lessonBox(nextT.id,true)}
+          ${videoBox(nextT,true)}
+        </div>`;
+      }
+    }
+  }
+  document.getElementById('smartRecommendation').innerHTML = html;
+}
+
+function renderDueReviews(){
+  const ref=todayISO();
+  const due=getDueNow(ref).slice(0,6);
+  const up=getUpcoming(ref).slice(0,4);
+  const el=document.getElementById('dueReviews');
+  if(!due.length && !up.length){
+    el.innerHTML = `<div class="empty" style="margin-top:10px">Nenhuma revisão agendada ainda. Quando você registrar um estudo, o cronograma aparece aqui.</div>`;
+    return;
+  }
+  let html='';
+  if(due.length){
+    html += `<div class="notice red" style="margin-top:10px"><b>${due.length} revisão(ões) para fazer agora.</b></div>`;
+    html += due.map(x=>reviewRow(x, ref)).join('');
+  } else {
+    html += `<div class="notice green" style="margin-top:10px"><b>Nenhuma revisão atrasada.</b></div>`;
+  }
+  if(up.length){
+    html += `<div class="divider"></div><div class="small"><b>Próximas (7 dias):</b></div>`;
+    html += up.map(x=>reviewRow(x, ref)).join('');
+  }
+  el.innerHTML = html;
+}
+
+function reviewRow(x, ref){
+  const t=x.topic, st=x.st;
+  const late = x.daysLate;
+  let whenClass='future', whenText=fmtDate(st.nextReview);
+  if(late>0){ whenClass='overdue'; whenText=`Atrasada ${late}d (${fmtDate(st.nextReview)})`; }
+  else if(late===0){ whenClass='today'; whenText=`Hoje (${fmtDate(st.nextReview)})`; }
+  else { whenClass='soon'; whenText=`Em ${Math.abs(late)}d (${fmtDate(st.nextReview)})`; }
+  return `<div class="review-item">
+    <div class="when ${whenClass}">${esc(whenText)}</div>
+    <div style="flex:1">
+      <div><span class="dot ${t.area}"></span><b>${esc(t.name)}</b> <span class="small">(${esc(AREA_SHORT[t.area])})</span></div>
+      <div class="small">${prioTag(t.priority)} ${statusTag(st.status)} • último estudo: ${fmtDate(st.lastStudied)}</div>
+    </div>
+    <div><button class="btn sm sec" onclick="prefillReview('${t.id}')">Revisar</button></div>
+  </div>`;
+}
+
+
+function renderAreaProgress(){
+  const areas=['Tecnicos','Portugues','Matematica'];
+  document.getElementById('areaProgress').innerHTML = areas.map(a=>{
+    const list=TOPICS.filter(t=>t.area===a);
+    const studied=list.filter(t=>getTS(t.id).status!=='Novo').length;
+    const dominated=list.filter(t=>getTS(t.id).status==='Dominado').length;
+    const pct=Math.round((studied/list.length)*100);
+    const next=nextNewTopicForArea(a);
+    return `<div style="margin-bottom:14px">
+      <div class="row between"><div><span class="dot ${a}"></span><b>${esc(AREA_LABEL[a])}</b></div><div class="small mono">${studied}/${list.length} iniciados • ${dominated} dominados</div></div>
+      <div class="progress"><span style="width:${pct}%"></span></div>
+      <div class="small" style="margin-top:6px">Próximo: ${next?`<b>${esc(next.name)}</b> (${esc(next.priority)})`:'<b>Concluído</b> — focar em revisão/questões'}</div>
+    </div>`;
+  }).join('');
+}
+
+function renderTodayQueue(){
+  const ref=todayISO();
+  const due=getDueNow(ref);
+  const items=[];
+  // 1. due reviews (max 2)
+  due.slice(0,2).forEach(x=>items.push({kind:'Revisão', topic:x.topic, reason:x.daysLate>0?`Atrasada ${x.daysLate}d`:'Vence hoje'}));
+  // 2. new study Tecnicos
+  const nt=nextNewTopicForArea('Tecnicos'); if(nt) items.push({kind:'Estudo novo', topic:nt, reason:'Maior peso na prova (50%)'});
+  // 3. review other area if exists
+  const dueOther = due.filter(x=>x.topic.area!=='Tecnicos');
+  if(dueOther[0] && !items.find(i=>i.topic.id===dueOther[0].topic.id)) items.push({kind:'Revisão', topic:dueOther[0].topic, reason:'Revisão de outra matéria'});
+  // 4. portugues
+  const np=nextNewTopicForArea('Portugues'); if(np) items.push({kind:'Estudo novo', topic:np, reason:'25% da prova'});
+  // 5. matematica
+  const nm=nextNewTopicForArea('Matematica'); if(nm) items.push({kind:'Estudo novo', topic:nm, reason:'25% da prova'});
+  // 6. another tecnico
+  const nt2 = TOPICS.filter(t=>t.area==='Tecnicos' && getTS(t.id).status!=='Dominado' && (!nt || t.id!==nt.id)).sort((a,b)=>PRIO_WEIGHT[b.priority]-PRIO_WEIGHT[a.priority] || STATUS_ORDER[getTS(a.id).status]-STATUS_ORDER[getTS(b.id).status])[0];
+  if(nt2) items.push({kind:'Estudo/Questões', topic:nt2, reason:'Reforço em Técnicos'});
+  // dedupe by topic+kind
+  const seen=new Set();
+  const final=items.filter(i=>{ const k=i.kind+i.topic.id; if(seen.has(k)) return false; seen.add(k); return true; }).slice(0,7);
+  if(!final.length){ document.getElementById('todayQueue').innerHTML='<div class="empty">Tudo dominado! Faça simulados e revisões leves.</div>'; return; }
+  document.getElementById('todayQueue').innerHTML = `<ol class="list" style="padding-left:18px;list-style:decimal">${final.map((i,idx)=>`
+    <li style="padding:10px 0">
+      <div><b>${esc(i.kind)}:</b> <span class="dot ${i.topic.area}"></span>${esc(i.topic.name)}</div>
+      <div class="small">${esc(AREA_SHORT[i.topic.area])} • ${prioTag(i.topic.priority)} • ${esc(i.reason)}</div>
+      <div style="margin-top:6px"><button class="btn sm sec" onclick="prefillLog('${i.topic.id}','${i.kind==='Revisão'?'revisao':'estudo'}')">Registrar</button></div>
+    </li>`).join('')}</ol>`;
+}
+
+function renderWeeklyPlan(){
+  const plan=[
+    {day:'Segunda', foco:'Técnicos (Estabelecimento/Setor) + questões', rev:'Revisar 1 tópico de Português (15-20 min)'},
+    {day:'Terça', foco:'Português (Interpretação + gramática) + questões', rev:'Revisar 1 tópico de Técnicos (15-20 min)'},
+    {day:'Quarta', foco:'Técnicos (Situações especiais/Instrumentos/Endereço)', rev:'Revisar 1 tópico de Matemática (15-20 min)'},
+    {day:'Quinta', foco:'Matemática (Porcentagem/Medidas/Gráficos) + questões', rev:'Revisar 1 tópico de Técnicos (15-20 min)'},
+    {day:'Sexta', foco:'Técnicos (PCTs, Navegação, Estrutura, IBGE)', rev:'Revisar 1 tópico de Português (15-20 min)'},
+    {day:'Sábado', foco:'Simulado/questões mistas (60 questões quando possível)', rev:'Revisar erros do simulado (todas as matérias)'},
+    {day:'Domingo', foco:'Revisão leve + tópicos fracos da semana', rev:'Planejar a próxima semana (10 min)'},
+  ];
+  document.getElementById('weeklyPlan').innerHTML = plan.map(p=>`<tr><td><b>${p.day}</b></td><td>${p.foco}</td><td>${p.rev}</td></tr>`).join('');
+}
+
+function renderReviews(){
+  const ref=todayISO();
+  const filter=document.getElementById('reviewFilter').value;
+  let items=getDueReviews(ref);
+  if(filter==='pendentes') items = items.filter(x=>x.daysLate>= -7);
+  else if(filter==='atrasadas') items = items.filter(x=>x.daysLate>0);
+  else if(filter==='hoje') items = items.filter(x=>x.daysLate===0);
+  else if(filter==='futuras') items = items.filter(x=>x.daysLate<0);
+  // sort: for future view, nearest first
+  if(filter==='futuras') items.sort((a,b)=>a.daysLate-b.daysLate);
+  const el=document.getElementById('reviewSchedule');
+  if(!items.length){
+    const msg = state.logs.length ? 'Nada neste filtro. Bom sinal.' : 'Nenhuma revisão agendada ainda. Registre seus estudos para gerar o cronograma.';
+    el.innerHTML = `<div class="empty" style="margin-top:10px">${esc(msg)}</div>`;
+    return;
+  }
+  el.innerHTML = `<div style="margin-top:10px">${items.map(x=>{
+    const t=x.topic, st=x.st; const late=x.daysLate;
+    let whenClass='future', label=`Em ${Math.abs(late)} dia(s) — ${fmtDate(st.nextReview)}`;
+    if(late>0){ whenClass='overdue'; label=`Atrasada ${late} dia(s) — era ${fmtDate(st.nextReview)}`; }
+    else if(late===0){ whenClass='today'; label=`Hoje — ${fmtDate(st.nextReview)}`; }
+    return `<div class="review-item">
+      <div class="when ${whenClass}">${esc(label)}</div>
+      <div style="flex:1">
+        <div><span class="dot ${t.area}"></span><b>${esc(t.name)}</b></div>
+        <div class="small">${esc(AREA_SHORT[t.area])} • ${prioTag(t.priority)} ${statusTag(st.status)} • último: ${fmtDate(st.lastStudied)} • repetições: ${st.reps||0}</div>
+        <div class="small">Próxima ação sugerida: ${late>=0 ? '<b>revisar agora</b>' : 'aguardar (ou adiantar se quiser)'}</div>
+      </div>
+      <div class="row" style="gap:6px">
+        <button class="btn sm green" onclick="prefillReview('${t.id}')">Registrar revisão</button>
+        <button class="btn sm ghost" onclick="snoozeReview('${t.id}',1)">+1d</button>
+      </div>
+    </div>`;
+  }).join('')}</div>`;
+}
+
+function snoozeReview(topicId, days){
+  const st=getTS(topicId); if(!st || !st.nextReview) return;
+  st.nextReview = addDays(todayISO(), days);
+  saveState(); renderAll();
+}
+
+
+function renderTopics(){
+  const area=document.getElementById('fArea').value;
+  const prio=document.getElementById('fPrio').value;
+  const status=document.getElementById('fStatus').value;
+  const q=(document.getElementById('fSearch').value||'').toLowerCase().trim();
+  let list=TOPICS.filter(t=>{
+    if(area && t.area!==area) return false;
+    if(prio && t.priority!==prio) return false;
+    if(status && getTS(t.id).status!==status) return false;
+    if(q){
+      const hay=(t.name+' '+t.details+' '+t.area).toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  list.sort((a,b)=>{
+    const pa=PRIO_WEIGHT[a.priority], pb=PRIO_WEIGHT[b.priority];
+    if(pb!==pa) return pb-pa;
+    const oa=AREA_SHORT[a.area], ob=AREA_SHORT[b.area];
+    if(a.area!==b.area){
+      const order={Tecnicos:0,Portugues:1,Matematica:2}; return order[a.area]-order[b.area];
+    }
+    return a.id.localeCompare(b.id, 'pt-BR', {numeric:true});
+  });
+  document.getElementById('topicsCount').textContent = `${list.length} tópico(s)`;
+  const el=document.getElementById('topicsList');
+  if(!list.length){ el.innerHTML='<div class="empty">Nenhum tópico com esses filtros.</div>'; return; }
+  el.innerHTML = list.map(t=>{
+    const st=getTS(t.id);
+    return `<div class="topic-card" id="topic-${t.id}">
+      <div class="row between">
+        <div style="flex:1">
+          <div class="topic-title"><span class="dot ${t.area}"></span>${esc(t.name)}</div>
+          <div class="small">${esc(AREA_LABEL[t.area])} ${t.pages!=='-'?`• apostila: ${esc(t.pages)} pág.`:''} ${t.est?`• estimativa: ~${esc(t.est)} questão(ões)`:''}</div>
+        </div>
+        <div class="row" style="gap:6px">${prioTag(t.priority)} ${statusTag(st.status)}</div>
+      </div>
+      <div class="small" style="margin-top:8px">${esc(t.details)}</div>
+      <div class="topic-meta">
+        <span class="small">Último estudo: <b>${fmtDate(st.lastStudied)}</b></span>
+        <span class="small">Próxima revisão: <b>${st.nextReview?fmtDate(st.nextReview):'—'}</b></span>
+        <span class="small">Repetições: ${st.reps||0}</span>
+        ${st.totalMinutes?`<span class="small">Minutos: ${st.totalMinutes}</span>`:''}
+      </div>
+      <div class="row">
+        <button class="btn sm" onclick="prefillLog('${t.id}')">Registrar estudo</button>
+        <button class="btn sm sec" onclick="prefillReview('${t.id}')">Registrar revisão</button>
+        <button class="btn sm ghost" onclick="setStatus('${t.id}','Dominado')">Marcar dominado</button>
+        <button class="btn sm ghost" onclick="setStatus('${t.id}','Novo')">Resetar</button>
+      </div>
+      ${lessonBox(t.id,false)}
+      ${videoBox(t,false)}
+    </div>`;
+  }).join('');
+}
+
+function setStatus(id, status){
+  const st=getTS(id); if(!st) return;
+  st.status=status;
+  if(status==='Novo'){ st.nextReview=null; st.lastStudied=null; st.level=0; st.reps=0; st.lastPerf=null; }
+  if(status==='Dominado' && !st.nextReview){ st.nextReview=addDays(todayISO(), 14); }
+  saveState(); renderAll();
+}
+
+function showTopic(id){
+  showTab('topicos');
+  document.getElementById('fSearch').value='';
+  document.getElementById('fArea').value='';
+  document.getElementById('fPrio').value='';
+  document.getElementById('fStatus').value='';
+  renderTopics();
+  setTimeout(()=>{
+    const el=document.getElementById('topic-'+id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'center'}); el.style.boxShadow='0 0 0 2px #7fb3ea'; setTimeout(()=>el.style.boxShadow='', 1800); }
+  }, 50);
+}
+
+
+function syncTopicSelect(){
+  const area=document.getElementById('logArea').value;
+  const sel=document.getElementById('logTopic');
+  const current=sel.value;
+  const list=TOPICS.filter(t=>t.area===area).sort((a,b)=>PRIO_WEIGHT[b.priority]-PRIO_WEIGHT[a.priority] || STATUS_ORDER[getTS(a.id).status]-STATUS_ORDER[getTS(b.id).status]);
+  sel.innerHTML = list.map(t=>{
+    const st=getTS(t.id);
+    const mark = st.status==='Novo'?'[NOVO] ': st.status==='Dominado'?'[DOMINADO] ': st.status==='Estudando'?'[ESTUDANDO] ':'';
+    return `<option value="${t.id}">${mark}${t.name} — ${t.priority}</option>`;
+  }).join('');
+  // keep selection if possible
+  if(current && list.find(t=>t.id===current)) sel.value=current;
+}
+
+function prefillLog(topicId, kind){
+  const t=getTopic(topicId); if(!t) return;
+  showTab('registrar');
+  document.getElementById('logDate').value=todayISO();
+  document.getElementById('logArea').value=t.area;
+  syncTopicSelect();
+  document.getElementById('logTopic').value=topicId;
+  if(kind) document.getElementById('logKind').value=kind;
+  document.getElementById('saveMsg').innerHTML='';
+  window.scrollTo({top:0,behavior:'smooth'});
 }
 function prefillReview(topicId){
   prefillLog(topicId,'revisao');
