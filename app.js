@@ -1862,14 +1862,15 @@ function buildCoachPlan(){
     }));
   }
 
-  state.coach = {date:ref, steps, current:0, lastBuilt:new Date().toISOString()};
+  state.coach = {date:ref, steps, current:0, lastBuilt:new Date().toISOString(), version:2};
   saveState();
   renderCoach();
 }
 
 function ensureCoachPlan(){
-  if(!state.coach) state.coach = {date:todayISO(), steps:[], current:0, lastBuilt:null};
-  if(state.coach.date !== todayISO() || !Array.isArray(state.coach.steps) || state.coach.steps.length===0){
+  if(!state.coach) state.coach = {date:todayISO(), steps:[], current:0, lastBuilt:null, version:2};
+  const outdated = state.coach.version !== 2;
+  if(outdated || state.coach.date !== todayISO() || !Array.isArray(state.coach.steps) || state.coach.steps.length===0){
     buildCoachPlan();
   }
 }
