@@ -1738,63 +1738,128 @@ function pickQuestionsForTopic(topicId, n){
   return out;
 }
 
+function topicPriorityRank(t){
+  // Ordem global para estudo rápido: prioridade do ranking, depois peso da prova, depois status.
+  const pr = PRIO_WEIGHT[t.priority] || 0;
+  const areaW = t.area==='Tecnicos' ? 3 : (t.area==='Portugues' ? 2 : 1);
+  const st = STATUS_ORDER[(getTS(t.id).status||'Novo')] ?? 9;
+  return {pr, areaW, st};
+}
+
+function nextTopicsByPriority(limit, excludeIds){
+  const ex = new Set(excludeIds||[]);
+  const cand = TOPICS.filter(t=>!ex.has(t.id) && getTS(t.id).status!=='Dominado');
+  cand.sort((a,b)=>{
+    const A=topicPriorityRank(a), B=topicPriorityRank(b);
+    if(B.pr!==A.pr) return B.pr-A.pr;      // Altíssima -> Baixa
+    if(A.st!==B.st) return A.st-B.st;      // Novo/Estudando antes
+    if(B.areaW!==A.areaW) return B.areaW-A.areaW; // desempate: peso na prova
+    const da=getTS(a.id).lastStudied||'0000-00-00', db=getTS(b.id).lastStudied||'0000-00-00';
+    if(da!==db) return da<db?-1:1;
+    return (a.id||'').localeCompare(b.id||'');
+  });
+  return cand.slice(0, limit||99);
+}
+
+function nextNewTopicForArea(area){
+  // Mantém nome usado no app, mas respeita prioridade global dentro da área.
+  const cand = TOPICS.filter(t=>t.area===area && getTS(t.id).status!=='Dominado');
+  cand.sort((a,b)=>{
+    const A=topicPriorityRank(a), B=topicPriorityRank(b);
+    if(B.pr!==A.pr) return B.pr-A.pr;
+    if(A.st!==B.st) return A.st-B.st;
+    const da=getTS(a.id).lastStudied||'0000-00-00', db=getTS(b.id).lastStudied||'0000-00-00';
+    if(da!==db) return da<db?-1:1;
+    return 0;
+  });
+  return cand[0] || null;
+}
+
 function buildCoachPlan(){
   const ref = todayISO();
   const steps = [];
   let idc=0; const mk=(obj)=>Object.assign({id:'S'+(Date.now())+'_'+(++idc), done:false}, obj);
-  // 1) warmup due review
-  const due = getDueNow(ref).filter(x=>x.st && x.st.status!=='Novo');
+
+  // 1) Revisão vencida (curta) - só se houver, priorizando maior prioridade
+  const due = getDueNow(ref).filter(x=>x.st && x.st.status!=='Novo').sort((a,b)=>{
+    const pa=PRIO_WEIGHT[a.topic.priority]||0, pb=PRIO_WEIGHT[b.topic.priority]||0;
+    if(pb!==pa) return pb-pa;
+    return (b.daysLate||0)-(a.daysLate||0);
+  });
   if(due.length){
     const r = due[0];
     steps.push(mk({
       type:'review', area:r.topic.area, topicId:r.topic.id,
-      title:`Revisão rápida: ${r.topic.name}`,
-      minutes:15,
-      instruction:`Revise por 15 min usando a aula escrita/resumo (rápido, sem vídeo). Depois responda 3 questões para confirmar.`,
+      title:`Revisão rápida (atrasada): ${r.topic.name}`,
+      minutes:10,
+      instruction:`Revise 10 min pela aula escrita (só os pontos-chave/pegadinhas) e faça 3 questões para destravar a revisão.`,
       questionIds: pickQuestionsForTopic(r.topic.id, 3),
-      reason: r.daysLate>0?`Revisão atrasada (${r.daysLate} dia(s))`:'Revisão de hoje'
+      reason: r.daysLate>0?`Revisão atrasada (${r.daysLate} dia(s)) • prioridade ${r.topic.priority}`:`Revisão do dia • prioridade ${r.topic.priority}`
     }));
   }
-  // 2) main study topic (priority, alternate by last logs)
-  const lastArea = (state.logs && state.logs[0] && state.logs[0].area) || null;
-  const preferredOrder = lastArea==='Tecnicos' ? ['Portugues','Matematica','Tecnicos'] : (lastArea==='Portugues'?['Matematica','Tecnicos','Portugues'] : ['Tecnicos','Portugues','Matematica']);
-  // but keep 50% weight tendency by inserting Tecnicos as first main if not in review
-  const mainOrder = ['Tecnicos','Portugues','Matematica'];
-  const mainTopic = nextNewTopicForArea('Tecnicos') || nextNewTopicForArea('Portugues') || nextNewTopicForArea('Matematica');
+
+  // 2) Sequência principal: SEMPRE por prioridade mais alta -> mais baixa (misturando matérias)
+  const main = nextTopicsByPriority(3, []);
+  const mainTopic = main[0] || null;
   if(mainTopic){
-    const qCount = mainTopic.area==='Tecnicos'?8:6;
+    const qCount = mainTopic.priority==='Altíssima' ? 8 : 6;
     steps.push(mk({
       type:'study', area:mainTopic.area, topicId:mainTopic.id,
-      title:`Estudo guiado: ${mainTopic.name}`,
-      minutes:40,
-      instruction:`1) Leia a aula escrita (ou assista vídeo, se preferir) por 25 min. 2) Faça anotações curtas (5 min). 3) Responda ${qCount} questões agora (10-15 min).`,
+      title:`Foco principal (maior prioridade): ${mainTopic.name}`,
+      minutes:35,
+      instruction:`1) Leia a aula escrita por 20-25 min (vá direto em resumo, pontos-chave e pegadinhas). 2) Faça ${qCount} questões agora. 3) Errou? leia o comentário e anote o erro.`,
       questionIds: pickQuestionsForTopic(mainTopic.id, qCount),
-      reason:`Próximo assunto por prioridade (${AREA_LABEL[mainTopic.area]})`
+      reason:`Ordem do ranking: ${mainTopic.priority} (${AREA_LABEL[mainTopic.area]})`
     }));
   }
-  // 3) after-study review in different area
-  const reviewOther = getDueNow(ref).find(x=>!mainTopic || x.topic.area!==mainTopic.area) || null;
-  if(reviewOther){
-    steps.push(mk({type:'review', area:reviewOther.topic.area, topicId:reviewOther.topic.id, title:`Revisão de outra matéria: ${reviewOther.topic.name}`, minutes:15, instruction:`Faça revisão de 15 min pela aula escrita (matéria diferente) e responda 3 questões.`, questionIds: pickQuestionsForTopic(reviewOther.topic.id,3), reason:'Alternância para fixar memória'}));
-  } else {
-    // pick a studied topic from other area
-    const other = TOPICS.filter(t=>(!mainTopic || t.area!==mainTopic.area) && getTS(t.id).status!=='Novo')
-      .sort((a,b)=> (getTS(a.id).nextReview||'9999') < (getTS(b.id).nextReview||'9999') ? -1:1)[0];
-    if(other){
-      steps.push(mk({type:'review', area:other.area, topicId:other.id, title:`Revisão de outra matéria: ${other.name}`, minutes:15, instruction:`Revisão rápida (15 min) pela aula escrita + 3 questões para não esquecer.`, questionIds: pickQuestionsForTopic(other.id,3), reason:'Alternância entre matérias'}));
-    }
+
+  // 3) Segundo assunto por prioridade (próximo do ranking) - para avançar rápido
+  const second = main[1] || null;
+  if(second && (!mainTopic || second.id!==mainTopic.id)){
+    steps.push(mk({
+      type:'study', area:second.area, topicId:second.id,
+      title:`Próximo do ranking: ${second.name}`,
+      minutes:25,
+      instruction:`Estudo rápido: 15-20 min na aula escrita + 5 questões. Se estiver curto de tempo, faça só resumo + 5 questões.`,
+      questionIds: pickQuestionsForTopic(second.id,5),
+      reason:`Sequência por prioridade: ${second.priority}`
+    }));
   }
-  // 4) secondary study topic different area
-  const secondAreaOrder = mainTopic ? (mainTopic.area==='Tecnicos' ? ['Portugues','Matematica'] : ['Tecnicos']) : ['Portugues','Matematica'];
-  let second=null;
-  for(const a of secondAreaOrder){ const cand = nextNewTopicForArea(a); if(cand && (!mainTopic || cand.id!==mainTopic.id)){ second=cand; break; } }
-  if(second){
-    steps.push(mk({type:'study', area:second.area, topicId:second.id, title:`Segundo bloco: ${second.name}`, minutes:35, instruction:`Leia a aula escrita por 20-25 min e depois faça 6 questões deste assunto.`, questionIds: pickQuestionsForTopic(second.id,6), reason:`Rodízio de matérias (peso da prova)`}));
+
+  // 4) Terceiro assunto por prioridade OU prática do principal (se pouco tempo)
+  const third = main[2] || null;
+  if(third && (!mainTopic || third.id!==mainTopic.id) && (!second || third.id!==second.id)){
+    steps.push(mk({
+      type:'practice', area:third.area, topicId:third.id,
+      title:`Avanço rápido: ${third.name}`,
+      minutes:20,
+      instruction:`Bloco curto (modo pouco tempo): leia o resumo e faça 5 questões deste assunto.`,
+      questionIds: pickQuestionsForTopic(third.id,5),
+      reason:`Continuação da ordem por prioridade: ${third.priority}`
+    }));
+  } else if(mainTopic){
+    steps.push(mk({
+      type:'practice', area:mainTopic.area, topicId:mainTopic.id,
+      title:`Prática extra (reforço): ${mainTopic.name}`,
+      minutes:15,
+      instruction:`Faça mais 5 questões do assunto principal para fixar (modo prova).`,
+      questionIds: pickQuestionsForTopic(mainTopic.id,5),
+      reason:'Reforço do assunto de maior prioridade'
+    }));
   }
-  // 5) quick practice block (prova)
-  const practiceTopic = nextNewTopicForArea('Matematica') || nextNewTopicForArea('Portugues') || nextNewTopicForArea('Tecnicos');
-  if(practiceTopic && (!second || practiceTopic.id!==second.id) && (!mainTopic || practiceTopic.id!==mainTopic.id)){
-    steps.push(mk({type:'practice', area:practiceTopic.area, topicId:practiceTopic.id, title:`Prática de prova: ${practiceTopic.name}`, minutes:20, instruction:`Faça 5 questões em 20 min (simulando prova). Se errar, leia o comentário e volte na aula escrita do tópico.`, questionIds: pickQuestionsForTopic(practiceTopic.id,5), reason:'Fechamento do dia no formato da prova'}));
+
+  // 5) Revisão rápida do que acabou de estudar (fixação) - só se já houver algo estudado
+  const recent = (state.logs||[]).find(l=>l && l.topicId && l.topicId!==(mainTopic&&mainTopic.id));
+  const recentTopic = recent ? getTopic(recent.topicId) : null;
+  if(recentTopic && getTS(recentTopic.id).status!=='Novo'){
+    steps.push(mk({
+      type:'review', area:recentTopic.area, topicId:recentTopic.id,
+      title:`Revisão relâmpago (fixação): ${recentTopic.name}`,
+      minutes:10,
+      instruction:`Revisão de 10 min: releia pontos-chave/pegadinhas e faça 3 questões.`,
+      questionIds: pickQuestionsForTopic(recentTopic.id,3),
+      reason:'Fixação rápida para não esquecer'
+    }));
   }
 
   state.coach = {date:ref, steps, current:0, lastBuilt:new Date().toISOString()};
