@@ -257,6 +257,21 @@
   .fc-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
   .fc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
   .fc-good{background:#1f8f5f}.fc-hard{background:#d97706}.fc-again{background:#dc2626}.fc-easy{background:#2563eb}
+    @media print{
+      header,.tabs,.no-print,.foc-fab,.foc-overlay,.foc-pip,.timer-float,#timerFloatBtn,.modal-backdrop{display:none !important;}
+      body{background:#fff !important;}
+      .wrap{max-width:100% !important;padding:0 !important;margin:0 !important;}
+      .section{display:none !important;}
+      .section.print-active{display:block !important;}
+      .card{box-shadow:none !important;border:1px solid #ccc !important;}
+      .question-card{break-inside:avoid; page-break-inside:avoid;}
+      .q-expl{display:block !important;}
+      .q-opt{border:1px solid #bbb !important;}
+      .filters{display:none !important;}
+      .btn,button{display:none !important;}
+      .q-opt{display:block !important;}
+      a.link-btn{display:none !important;}
+    }
   </style>
 </head>
 <body>
@@ -697,10 +712,11 @@
             <div><label>Dificuldade</label><select id="qDiff" onchange="renderQuestions()"><option value="">Todas</option><option value="Fácil">Fácil</option><option value="Média">Média</option><option value="Difícil">Difícil</option></select></div>
             <div><label>Status</label><select id="qStatus" onchange="renderQuestions()"><option value="">Todas</option><option value="nao">Não respondidas</option><option value="errei">Errei</option><option value="acertei">Acertei</option></select></div>
           </div>
-          <div class="row" style="margin-bottom:10px">
+          <div class="row no-print" style="margin-bottom:10px">
             <button class="btn sm" onclick="shuffleQuestions()">Embaralhar</button>
             <button class="btn sm sec" onclick="resetQuestionFilters()">Limpar filtros</button>
             <button class="btn sm ghost" onclick="showTab('desempenho')">Ver desempenho</button>
+            <button class="btn sm ghost" onclick="printQuestions()">🖨️ Imprimir questões</button>
           </div>
           <div id="questionStats" class="notice blue"></div>
         </div>
@@ -953,10 +969,10 @@
       <div class="small footer-right">Prova objetiva: 31/01/2027 • Banca Cesgranrio</div>
     </div>
   </footer>
-  <script src="topics.js?v=20261225fix1"></script>
-  <script src="lessons.js?v=20261225fix1"></script>
-  <script src="questions.js?v=20261225fix1"></script>
-  <script src="app.js?v=20261225fix1"></script>
+  <script src="topics.js?v=20261225fix2"></script>
+  <script src="lessons.js?v=20261225fix2"></script>
+  <script src="questions.js?v=20261225fix2"></script>
+  <script src="app.js?v=20261225fix2"></script>
 </body>
 </html>
 

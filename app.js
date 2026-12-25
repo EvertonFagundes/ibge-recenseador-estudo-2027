@@ -957,6 +957,62 @@ window.updateExamCountdown = updateExamCountdown;
 document.addEventListener('DOMContentLoaded', init);
 
 
+
+function printQuestions(){
+  const list = (typeof getFilteredQuestions==='function') ? getFilteredQuestions(true) : [];
+  if(!list.length){ alert('Não há questões para imprimir com os filtros atuais.'); return; }
+  const area = (document.getElementById('qArea')||{}).value || '';
+  const topic = (document.getElementById('qTopic')||{}).value || '';
+  const diff = (document.getElementById('qDiff')||{}).value || '';
+  const status = (document.getElementById('qStatus')||{}).value || '';
+  const areaLabel = {Tecnicos:'Conhecimentos Técnicos',Portugues:'Língua Portuguesa',Matematica:'Matemática'}[area] || 'Todas as matérias';
+  const tName = topic ? ((typeof getTopic==='function' && getTopic(topic)||{}).name || topic) : 'Todos os assuntos';
+  const meta = [areaLabel, 'Assunto: '+tName, diff?('Dificuldade: '+diff):null, status?('Status: '+status):null, 'Total: '+list.length+' questão(ões)'].filter(Boolean).join(' • ');
+  const win = window.open('', '_blank');
+  if(!win){ alert('Pop-up bloqueado. Permita pop-ups para imprimir.'); return; }
+  const escH = (s)=> (typeof esc==='function'?esc(s==null?'':String(s)):String(s==null?'':s).replace(/[&<>"']/g, m=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m])));
+  const letters = ['A','B','C','D','E'];
+  const items = list.map((q,idx)=>{
+    const optsObj = q.options || {};
+    const opts = letters.map(L=>{
+      const txt = Array.isArray(optsObj) ? optsObj[letters.indexOf(L)] : optsObj[L];
+      return txt ? `<div class="opt"><span class="let">${L})</span><span>${escH(txt)}</span></div>` : '';
+    }).join('');
+    const topicName = (typeof getTopic==='function' && getTopic(q.topicId)||{}).name || q.topicId || '';
+    return `<div class="q">
+      <div class="qhead"><span class="tag">${escH((typeof AREA_SHORT!=='undefined'&&AREA_SHORT[q.area])||q.area||'')}</span><span class="tag">${escH(topicName)}</span><span class="tag">${escH(q.difficulty||'')}</span></div>
+      <div class="enun"><b>${idx+1}.</b> ${escH(q.prompt||q.stem||q.question||'')}</div>
+      <div class="opts">${opts}</div>
+    </div>`;
+  }).join('');
+  const answerKey = list.map((q,idx)=>`<span class="ak"><b>${idx+1}</b>: ${escH(q.answer||q.correct||'-')}</span>`).join('');
+  win.document.write(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Questões IBGE - Impressão</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;color:#111;margin:20px;line-height:1.45}
+    h1{font-size:20px;margin:0 0 4px} .meta{color:#444;font-size:12px;margin-bottom:16px}
+    .q{border:1px solid #ccc;border-radius:8px;padding:12px;margin:0 0 12px;break-inside:avoid;page-break-inside:avoid}
+    .qhead{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+    .tag{font-size:10px;border:1px solid #bbb;border-radius:999px;padding:2px 8px;color:#333}
+    .enun{margin-bottom:8px;font-size:14px}
+    .opt{display:flex;gap:8px;margin:4px 0;font-size:13px}
+    .let{font-weight:700;min-width:18px}
+    .gabarito{margin-top:18px;border-top:2px solid #333;padding-top:10px;break-inside:avoid}
+    .gabarito h2{font-size:16px;margin:0 0 8px}
+    .ak{display:inline-block;margin:3px 10px 3px 0;font-size:12px}
+    .no-print{margin:10px 0 16px}
+    @media print{.no-print{display:none}}
+    @page{margin:14mm}
+  </style></head><body>
+  <h1>Banco de Questões - IBGE Recenseador 2027</h1>
+  <div class="meta">${escH(meta)} • Gerado em ${new Date().toLocaleString('pt-BR')}</div>
+  <div class="no-print"><button onclick="window.print()" style="padding:10px 16px;font-size:14px;cursor:pointer">Imprimir / Salvar em PDF</button></div>
+  ${items}
+  <div class="gabarito"><h2>Gabarito</h2>${answerKey}</div>
+  </body></html>`);
+  win.document.close();
+  win.focus();
+  setTimeout(()=>{ try{ win.print(); }catch(e){} }, 350);
+}
 // ===== FLASHCARDS =====
 let fcSession = {ids:[], idx:0, show:false};
 
