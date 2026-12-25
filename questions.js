@@ -3,433 +3,433 @@ const QUESTION_BANK = [
     "id": "T1G1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Confundir subsist├¬ncia com horta de lazer: subsist├¬ncia pode ser recense├ível; lazer n├úo.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Confundir subsistência com horta de lazer: subsistência pode ser recenseável; lazer não.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Confundir subsist├¬ncia com horta de lazer: subsist├¬ncia pode ser recense├ível; lazer n├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir subsistência com horta de lazer: subsistência pode ser recenseável; lazer não.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1G2",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Achar que tamanho pequeno n├úo conta: conta sim.",
+      "A": "Achar que tamanho pequeno não conta: conta sim.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Achar que tamanho pequeno n├úo conta: conta sim.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que tamanho pequeno não conta: conta sim.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1G3",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Achar que precisa CNPJ: n├úo precisa."
+      "E": "Achar que precisa CNPJ: não precisa."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Achar que precisa CNPJ: n├úo precisa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que precisa CNPJ: não precisa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1G4",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Pesque-pague sem cria├º├úo/engorda: N├âO entra.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Pesque-pague sem criação/engorda: NÃO entra.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Pesque-pague sem cria├º├úo/engorda: N├âO entra.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Pesque-pague sem criação/engorda: NÃO entra.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P10",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Data de refer├¬ncia: 31/12/2025.",
-      "B": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "C": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-      "D": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "E": "Propriedade rural Ôëá estabelecimento agropecu├írio (propriedade ├® do dono; estabelecimento ├® unidade de produ├º├úo)."
+      "A": "Data de referência: 31/12/2025.",
+      "B": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "C": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+      "D": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "E": "Propriedade rural ≠ estabelecimento agropecuário (propriedade é do dono; estabelecimento é unidade de produção)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Propriedade rural Ôëá estabelecimento agropecu├írio (propriedade ├® do dono; estabelecimento ├® unidade de produ├º├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Propriedade rural ≠ estabelecimento agropecuário (propriedade é do dono; estabelecimento é unidade de produção).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P7",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "B": "Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.",
-      "C": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos).",
-      "D": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
-      "E": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível."
+      "A": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "B": "Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.",
+      "C": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos).",
+      "D": "Período de referência: 01/01/2025 a 31/12/2025.",
+      "E": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P8",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Pesque-pague: s├│ ├® recense├ível se houver cria├º├úo/engorda de peixes. S├│ aluguel para pesca esportiva = N├âO.",
-      "B": "5.569 munic├¡pios.",
-      "C": "27 Superintend├¬ncias Estaduais (SES): 26 capitais + DF.",
-      "D": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "E": "Investiga atividades agropecu├írias, florestais e aqu├¡colas."
+      "A": "Pesque-pague: só é recenseável se houver criação/engorda de peixes. Só aluguel para pesca esportiva = NÃO.",
+      "B": "5.569 municípios.",
+      "C": "27 Superintendências Estaduais (SES): 26 capitais + DF.",
+      "D": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "E": "Investiga atividades agropecuárias, florestais e aquícolas."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Pesque-pague: s├│ ├® recense├ível se houver cria├º├úo/engorda de peixes. S├│ aluguel para pesca esportiva = N├âO.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Pesque-pague: só é recenseável se houver criação/engorda de peixes. Só aluguel para pesca esportiva = NÃO.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P9",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "B": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "C": "N├úo recense├ível: c├úes/gatos/aves ornamentais, animais de laborat├│rio; produ├º├úo apenas de lazer.",
-      "D": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "E": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios)."
+      "A": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "B": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "C": "Não recenseável: cães/gatos/aves ornamentais, animais de laboratório; produção apenas de lazer.",
+      "D": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "E": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: N├úo recense├ível: c├úes/gatos/aves ornamentais, animais de laborat├│rio; produ├º├úo apenas de lazer.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Não recenseável: cães/gatos/aves ornamentais, animais de laboratório; produção apenas de lazer.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "5.569 munic├¡pios.",
-      "B": "Agropecu├íria = agricultura + pecu├íria.",
-      "C": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-      "D": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-      "E": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro."
+      "A": "5.569 municípios.",
+      "B": "Agropecuária = agricultura + pecuária.",
+      "C": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+      "D": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+      "E": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P2",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
       "A": "PCTs = Povos e Comunidades Tradicionais.",
-      "B": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "C": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "D": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "E": "Pertencimento ├® por autodeclara├º├úo."
+      "B": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "C": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "D": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "E": "Pertencimento é por autodeclaração."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Precisa caracterizar unidade de produção (não é qualquer quintal).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P3",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-      "B": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "C": "Question├írio: instrumento de coleta das informa├º├Áes.",
-      "D": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "E": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo."
+      "A": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+      "B": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "C": "Questionário: instrumento de coleta das informações.",
+      "D": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "E": "Produção de subsistência: É recenseável quando configura unidade de produção."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Produção de subsistência: É recenseável quando configura unidade de produção.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1R1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Estabelecimento Agropecu├írio\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Estabelecimento Agropecuário\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Estabelecimento agropecu├írio ├® a unidade de produ├º├úo/explora├º├úo de atividades agropecu├írias, florestais ou aqu├¡colas. A banca cobra muito a defini├º├úo e os casos-limite: o que entra, o que n├úo entra, e por qu├¬.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Estabelecimento agropecuário é a unidade de produção/exploração de atividades agropecuárias, florestais ou aquícolas. A banca cobra muito a definição e os casos-limite: o que entra, o que não entra, e por quê.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Estabelecimento agropecu├írio ├® a unidade de produ├º├úo/explora├º├úo de atividades agropecu├írias, florestais ou aqu├¡colas. A banca cobra muito a defini├º├úo e os casos-limite: o que entra, o que n├úo entra, e por qu├¬.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Estabelecimento agropecuário é a unidade de produção/exploração de atividades agropecuárias, florestais ou aquícolas. A banca cobra muito a definição e os casos-limite: o que entra, o que não entra, e por quê.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1A1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Estabelecimento Agropecu├írio\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Estabelecimento Agropecuário\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Cesgranrio gosta de situa├º├úo pr├ítica: descreve um caso e pergunta se ├® recense├ível. Responda pela defini├º├úo da apostila.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal."
+      "C": "Cesgranrio gosta de situação prática: descreve um caso e pergunta se é recenseável. Responda pela definição da apostila.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Evita situações práticas e cobra somente legislação municipal."
     },
     "answer": "C",
-    "explanation": "Cesgranrio gosta de situa├º├úo pr├ítica: descreve um caso e pergunta se ├® recense├ível. Responda pela defini├º├úo da apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Cesgranrio gosta de situação prática: descreve um caso e pergunta se é recenseável. Responda pela definição da apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1M1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "Para acertar quest├Áes sobre \"Estabelecimento Agropecu├írio\", a conduta MAIS adequada ├®:",
+    "difficulty": "Média",
+    "stem": "Para acertar questões sobre \"Estabelecimento Agropecuário\", a conduta MAIS adequada é:",
     "options": {
-      "A": "Responder por opini├úo pessoal, sem usar o conceito oficial.",
-      "B": "Escolher a alternativa que cita tecnologia, pois sempre ├® a correta.",
-      "C": "Ignorar a defini├º├úo da apostila e marcar a alternativa mais longa.",
-      "D": "Pergunte-se: (1) tem atividade agro/florestal/aqu├¡cola? (2) ├® unidade de produ├º├úo? (3) n├úo ├® exce├º├úo (lazer/animal de estima├º├úo)? Se sim, sim, n├úo -> recense├ível.",
-      "E": "Considerar que toda propriedade rural ├® automaticamente um ├║nico estabelecimento, sem analisar a produ├º├úo."
+      "A": "Responder por opinião pessoal, sem usar o conceito oficial.",
+      "B": "Escolher a alternativa que cita tecnologia, pois sempre é a correta.",
+      "C": "Ignorar a definição da apostila e marcar a alternativa mais longa.",
+      "D": "Pergunte-se: (1) tem atividade agro/florestal/aquícola? (2) é unidade de produção? (3) não é exceção (lazer/animal de estimação)? Se sim, sim, não -> recenseável.",
+      "E": "Considerar que toda propriedade rural é automaticamente um único estabelecimento, sem analisar a produção."
     },
     "answer": "D",
-    "explanation": "Pergunte-se: (1) tem atividade agro/florestal/aqu├¡cola? (2) ├® unidade de produ├º├úo? (3) n├úo ├® exce├º├úo (lazer/animal de estima├º├úo)? Se sim, sim, n├úo -> recense├ível.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Pergunte-se: (1) tem atividade agro/florestal/aquícola? (2) é unidade de produção? (3) não é exceção (lazer/animal de estimação)? Se sim, sim, não -> recenseável.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1M4",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "A cria├º├úo de animais silvestres em cativeiro, com autoriza├º├úo, para fins econ├┤micos, enquadra-se no Censo Agro como:",
+    "difficulty": "Média",
+    "stem": "A criação de animais silvestres em cativeiro, com autorização, para fins econômicos, enquadra-se no Censo Agro como:",
     "options": {
-      "A": "atividade n├úo recense├ível",
-      "B": "atividade agropecu├íria/florestal recense├ível conforme o caso",
-      "C": "apenas pesquisa cient├¡fica, nunca recense├ível",
-      "D": "produtor sem ├írea sempre",
+      "A": "atividade não recenseável",
+      "B": "atividade agropecuária/florestal recenseável conforme o caso",
+      "C": "apenas pesquisa científica, nunca recenseável",
+      "D": "produtor sem área sempre",
       "E": "atividade urbana obrigatoriamente"
     },
     "answer": "B",
-    "explanation": "Explora├º├Áes econ├┤micas agro/florestais/aqu├¡colas podem ser recense├íveis; silvicultura/animais silvestres podem se enquadrar conforme defini├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Explorações econômicas agro/florestais/aquícolas podem ser recenseáveis; silvicultura/animais silvestres podem se enquadrar conforme definição.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P4",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Investiga atividades agropecu├írias, florestais e aqu├¡colas.",
-      "B": "Quintal/horta de lazer (s├│ lazer/consumo eventual, sem unidade de produ├º├úo): N├âO recense├ível.",
-      "C": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-      "D": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-      "E": "Geoc├│digo do setor (ordem): UF + Munic├¡pio + Distrito + Subdistrito + Setor."
+      "A": "Investiga atividades agropecuárias, florestais e aquícolas.",
+      "B": "Quintal/horta de lazer (só lazer/consumo eventual, sem unidade de produção): NÃO recenseável.",
+      "C": "Subdistritos: cerca de 645 (referência operacional).",
+      "D": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+      "E": "Geocódigo do setor (ordem): UF + Município + Distrito + Subdistrito + Setor."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Quintal/horta de lazer (s├│ lazer/consumo eventual, sem unidade de produ├º├úo): N├âO recense├ível.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Quintal/horta de lazer (só lazer/consumo eventual, sem unidade de produção): NÃO recenseável.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P5",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
       "A": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
-      "B": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
+      "B": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
       "C": "Brasil: 26 estados + DF = 27 UFs.",
-      "D": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "E": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta)."
+      "D": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "E": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1P6",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estabelecimento Agropecu├írio\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estabelecimento Agropecuário\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro.",
-      "B": "Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.",
-      "C": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "D": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "E": "Horticultura/floricultura: recense├ível quando produ├º├úo organizada."
+      "A": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro.",
+      "B": "Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.",
+      "C": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "D": "Abrangência nacional: todos os municípios.",
+      "E": "Horticultura/floricultura: recenseável quando produção organizada."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Horticultura/floricultura: recense├ível quando produ├º├úo organizada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Horticultura/floricultura: recenseável quando produção organizada.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T1X1",
     "area": "Tecnicos",
     "topicId": "T1",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Estabelecimento Agropecu├írio\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Estabelecimento Agropecuário\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "PCTs = Povos e Comunidades Tradicionais.",
-      "B": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta).",
-      "C": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "D": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-      "E": "Propriedade rural Ôëá estabelecimento agropecu├írio (propriedade ├® do dono; estabelecimento ├® unidade de produ├º├úo)."
+      "B": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta).",
+      "C": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "D": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+      "E": "Propriedade rural ≠ estabelecimento agropecuário (propriedade é do dono; estabelecimento é unidade de produção)."
     },
     "answer": "A",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"PCTs = Povos e Comunidades Tradicionais.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"PCTs = Povos e Comunidades Tradicionais.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2G1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Trocar ordem do geoc├│digo (UF vem primeiro).",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "B": "Trocar ordem do geocódigo (UF vem primeiro).",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Trocar ordem do geoc├│digo (UF vem primeiro).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Trocar ordem do geocódigo (UF vem primeiro).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2G2",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "Marcar que situa├º├úo e tipo s├úo a mesma coisa.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "Marcar que situação e tipo são a mesma coisa.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Marcar que situa├º├úo e tipo s├úo a mesma coisa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Marcar que situação e tipo são a mesma coisa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2G3",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "Esquecer o crit├®rio duplo do aglomerado rural (50 m entre domic├¡lios + >1 km da cidade/vila).",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "C": "Esquecer o critério duplo do aglomerado rural (50 m entre domicílios + >1 km da cidade/vila).",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Esquecer o crit├®rio duplo do aglomerado rural (50 m entre domic├¡lios + >1 km da cidade/vila).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Esquecer o critério duplo do aglomerado rural (50 m entre domicílios + >1 km da cidade/vila).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P5",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "B": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "C": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila.",
-      "D": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "E": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta)."
+      "A": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "B": "Abrangência nacional: todos os municípios.",
+      "C": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila.",
+      "D": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "E": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P6",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Apicultor com colmeias em ├íreas de terceiros, sem ├írea pr├│pria: produtor sem ├írea.",
-      "B": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "C": "Geoc├│digo do setor (ordem): UF + Munic├¡pio + Distrito + Subdistrito + Setor.",
-      "D": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "E": "Produtor sem ├írea: produz sem ├írea pr├│pria delimitada do estabelecimento (ex.: mel sem ├írea, cria├º├úo em via p├║blica, extrativismo sem ├írea delimitada, arrendou toda a terra e saiu mas segue com produ├º├úo sem ├írea conform..."
+      "A": "Apicultor com colmeias em áreas de terceiros, sem área própria: produtor sem área.",
+      "B": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "C": "Geocódigo do setor (ordem): UF + Município + Distrito + Subdistrito + Setor.",
+      "D": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "E": "Produtor sem área: produz sem área própria delimitada do estabelecimento (ex.: mel sem área, criação em via pública, extrativismo sem área delimitada, arrendou toda a terra e saiu mas segue com produção sem área conform..."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Geoc├│digo do setor (ordem): UF + Munic├¡pio + Distrito + Subdistrito + Setor.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Geocódigo do setor (ordem): UF + Município + Distrito + Subdistrito + Setor.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P7",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos).",
-      "B": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-      "C": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "D": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "E": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo."
+      "A": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos).",
+      "B": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+      "C": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "D": "Florestal/silvicultura = produção/exploração florestal.",
+      "E": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2E3",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "F├ícil",
-    "stem": "O geoc├│digo do setor censit├írio permite:",
+    "difficulty": "Fácil",
+    "stem": "O geocódigo do setor censitário permite:",
     "options": {
       "A": "identificar unicamente o setor dentro da hierarquia territorial",
       "B": "calcular a renda do produtor",
@@ -438,1698 +438,1698 @@ const QUESTION_BANK = [
       "E": "dispensar o descritivo"
     },
     "answer": "A",
-    "explanation": "Geoc├│digo identifica unicamente o setor na hierarquia territorial.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Geocódigo identifica unicamente o setor na hierarquia territorial.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "B": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-      "C": "Apicultor com colmeias em ├íreas de terceiros, sem ├írea pr├│pria: produtor sem ├írea.",
-      "D": "Propriedade rural Ôëá estabelecimento agropecu├írio (propriedade ├® do dono; estabelecimento ├® unidade de produ├º├úo).",
-      "E": "Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo."
+      "A": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "B": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+      "C": "Apicultor com colmeias em áreas de terceiros, sem área própria: produtor sem área.",
+      "D": "Propriedade rural ≠ estabelecimento agropecuário (propriedade é do dono; estabelecimento é unidade de produção).",
+      "E": "Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P2",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-      "B": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "C": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "D": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-      "E": "Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias."
+      "A": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+      "B": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "C": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "D": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+      "E": "Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2R1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Setor censit├írio ├® a menor unidade territorial de trabalho do recenseador. A prova confunde situa├º├úo com tipo e cobra o geoc├│digo na ordem certa."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Setor censitário é a menor unidade territorial de trabalho do recenseador. A prova confunde situação com tipo e cobra o geocódigo na ordem certa."
     },
     "answer": "E",
-    "explanation": "Resumo correto: Setor censit├írio ├® a menor unidade territorial de trabalho do recenseador. A prova confunde situa├º├úo com tipo e cobra o geoc├│digo na ordem certa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Setor censitário é a menor unidade territorial de trabalho do recenseador. A prova confunde situação com tipo e cobra o geocódigo na ordem certa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2A1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Estruturas Territoriais (setor, tipos, geocódigo)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Quest├Áes diretas: 'o que ├® setor censit├írio?' e situa├º├Áes: 'como classificar este local?'."
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Questões diretas: 'o que é setor censitário?' e situações: 'como classificar este local?'."
     },
     "answer": "E",
-    "explanation": "Quest├Áes diretas: 'o que ├® setor censit├írio?' e situa├º├Áes: 'como classificar este local?'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questões diretas: 'o que é setor censitário?' e situações: 'como classificar este local?'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2M1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "M├®dia",
-    "stem": "Para acertar quest├Áes sobre \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", a conduta MAIS adequada ├®:",
+    "difficulty": "Média",
+    "stem": "Para acertar questões sobre \"Estruturas Territoriais (setor, tipos, geocódigo)\", a conduta MAIS adequada é:",
     "options": {
-      "A": "Ignorar a defini├º├úo da apostila e marcar a alternativa mais longa.",
-      "B": "Responder por opini├úo pessoal, sem usar o conceito oficial.",
-      "C": "Escolher a alternativa que cita tecnologia, pois sempre ├® a correta.",
+      "A": "Ignorar a definição da apostila e marcar a alternativa mais longa.",
+      "B": "Responder por opinião pessoal, sem usar o conceito oficial.",
+      "C": "Escolher a alternativa que cita tecnologia, pois sempre é a correta.",
       "D": "Decore: UF-MUN-DISTR-SUBDISTR-SETOR. E lembre: 50 m / 1 km.",
-      "E": "Considerar que toda propriedade rural ├® automaticamente um ├║nico estabelecimento, sem analisar a produ├º├úo."
+      "E": "Considerar que toda propriedade rural é automaticamente um único estabelecimento, sem analisar a produção."
     },
     "answer": "D",
     "explanation": "Decore: UF-MUN-DISTR-SUBDISTR-SETOR. E lembre: 50 m / 1 km.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P3",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "B": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "C": "Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.",
-      "D": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "E": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.)."
+      "A": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "B": "Florestal/silvicultura = produção/exploração florestal.",
+      "C": "Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.",
+      "D": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "E": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2P4",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Arrendamento: ├írea arrendada explorada pelo arrendat├írio com meios pr├│prios = estabelecimento separado do arrendat├írio.",
-      "B": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "C": "Situa├º├úo Ôëá tipo (n├úo s├úo sin├┤nimos).",
-      "D": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
-      "E": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios."
+      "A": "Arrendamento: área arrendada explorada pelo arrendatário com meios próprios = estabelecimento separado do arrendatário.",
+      "B": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "C": "Situação ≠ tipo (não são sinônimos).",
+      "D": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
+      "E": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Situa├º├úo Ôëá tipo (n├úo s├úo sin├┤nimos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Situação ≠ tipo (não são sinônimos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T2X1",
     "area": "Tecnicos",
     "topicId": "T2",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Estruturas Territoriais (setor, tipos, geoc├│digo)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Estruturas Territoriais (setor, tipos, geocódigo)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo.",
+      "A": "Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo.",
       "B": "PCTs = Povos e Comunidades Tradicionais.",
-      "C": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "D": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "E": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.)."
+      "C": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "D": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "E": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.)."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"PCTs = Povos e Comunidades Tradicionais.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"PCTs = Povos e Comunidades Tradicionais.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3G1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Confundir 'mesmo dono' com as 4 condi├º├Áes de ├íreas n├úo cont├¡nuas.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "B": "Confundir 'mesmo dono' com as 4 condições de áreas não contínuas.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confundir 'mesmo dono' com as 4 condi├º├Áes de ├íreas n├úo cont├¡nuas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir 'mesmo dono' com as 4 condições de áreas não contínuas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3G2",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Boitel que s├│ engorda gado de terceiros: n├úo ├® do boitel.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Boitel que só engorda gado de terceiros: não é do boitel.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Boitel que s├│ engorda gado de terceiros: n├úo ├® do boitel.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Boitel que só engorda gado de terceiros: não é do boitel.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3G3",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Esquecer a regra da sede quando cruza munic├¡pio."
+      "E": "Esquecer a regra da sede quando cruza município."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Esquecer a regra da sede quando cruza munic├¡pio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Esquecer a regra da sede quando cruza município.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P6",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Situa├º├úo Ôëá tipo (n├úo s├úo sin├┤nimos).",
-      "B": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "C": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-      "D": "GPS no DMC ajuda localiza├º├úo; coordenadas identificam pontos.",
-      "E": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo."
+      "A": "Situação ≠ tipo (não são sinônimos).",
+      "B": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "C": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+      "D": "GPS no DMC ajuda localização; coordenadas identificam pontos.",
+      "E": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P7",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-      "B": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "C": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
-      "D": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "E": "Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias."
+      "A": "Subdistritos: cerca de 645 (referência operacional).",
+      "B": "Abrangência nacional: todos os municípios.",
+      "C": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
+      "D": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "E": "Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P8",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Horticultura/floricultura: recense├ível quando produ├º├úo organizada.",
+      "A": "Horticultura/floricultura: recenseável quando produção organizada.",
       "B": "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "C": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "D": "Question├írio: instrumento de coleta das informa├º├Áes.",
-      "E": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural)."
+      "C": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "D": "Questionário: instrumento de coleta das informações.",
+      "E": "Captura/registro conforme procedimento (especial atenção em área rural)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "B": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-      "C": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
-      "D": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-      "E": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal."
+      "A": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "B": "Subdistritos: cerca de 645 (referência operacional).",
+      "C": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
+      "D": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+      "E": "Florestal/silvicultura = produção/exploração florestal."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P2",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "ACS orienta, acompanha e recebe relat├│rios; repassa material/orienta├º├úo ao recenseador.",
-      "B": "Propriedade rural Ôëá estabelecimento agropecu├írio (propriedade ├® do dono; estabelecimento ├® unidade de produ├º├úo).",
-      "C": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "D": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "E": "├üreas n├úo cont├¡nuas = um ├║nico estabelecimento s├│ se TODAS as 4 condi├º├Áes: mesmo munic├¡pio; mesmos recursos t├®cnicos; mesmos recursos humanos; ├║nica administra├º├úo."
+      "A": "ACS orienta, acompanha e recebe relatórios; repassa material/orientação ao recenseador.",
+      "B": "Propriedade rural ≠ estabelecimento agropecuário (propriedade é do dono; estabelecimento é unidade de produção).",
+      "C": "Abrangência nacional: todos os municípios.",
+      "D": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "E": "Áreas não contínuas = um único estabelecimento só se TODAS as 4 condições: mesmo município; mesmos recursos técnicos; mesmos recursos humanos; única administração."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: ├üreas n├úo cont├¡nuas = um ├║nico estabelecimento s├│ se TODAS as 4 condi├º├Áes: mesmo munic├¡pio; mesmos recursos t├®cnicos; mesmos recursos humanos; ├║nica administra├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Áreas não contínuas = um único estabelecimento só se TODAS as 4 condições: mesmo município; mesmos recursos técnicos; mesmos recursos humanos; única administração.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3R1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Situa├º├Áes Especiais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Situações Especiais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "C": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Situa├º├Áes especiais s├úo casos que confundem na coleta. A chave ├® aplicar as regras da apostila, n├úo o senso comum."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "C": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Situações especiais são casos que confundem na coleta. A chave é aplicar as regras da apostila, não o senso comum."
     },
     "answer": "E",
-    "explanation": "Resumo correto: Situa├º├Áes especiais s├úo casos que confundem na coleta. A chave ├® aplicar as regras da apostila, n├úo o senso comum.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Situações especiais são casos que confundem na coleta. A chave é aplicar as regras da apostila, não o senso comum.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3A1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Situa├º├Áes Especiais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Situações Especiais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "A banca descreve um cen├írio e pede a conduta correta. Procure as 4 condi├º├Áes (├íreas n├úo cont├¡nuas) e a regra da sede.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "A banca descreve um cenário e pede a conduta correta. Procure as 4 condições (áreas não contínuas) e a regra da sede.",
       "D": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "C",
-    "explanation": "A banca descreve um cen├írio e pede a conduta correta. Procure as 4 condi├º├Áes (├íreas n├úo cont├¡nuas) e a regra da sede.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A banca descreve um cenário e pede a conduta correta. Procure as 4 condições (áreas não contínuas) e a regra da sede.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3M1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "Para acertar quest├Áes sobre \"Situa├º├Áes Especiais\", a conduta MAIS adequada ├®:",
+    "difficulty": "Média",
+    "stem": "Para acertar questões sobre \"Situações Especiais\", a conduta MAIS adequada é:",
     "options": {
-      "A": "Responder por opini├úo pessoal, sem usar o conceito oficial.",
-      "B": "Checklist mental: cruzou munic├¡pio? -> sede. ├üreas separadas? -> 4 condi├º├Áes. Comunidade? -> coletiva 1 / individual 1 por fam├¡lia.",
-      "C": "Escolher a alternativa que cita tecnologia, pois sempre ├® a correta.",
-      "D": "Considerar que toda propriedade rural ├® automaticamente um ├║nico estabelecimento, sem analisar a produ├º├úo.",
-      "E": "Ignorar a defini├º├úo da apostila e marcar a alternativa mais longa."
+      "A": "Responder por opinião pessoal, sem usar o conceito oficial.",
+      "B": "Checklist mental: cruzou município? -> sede. Áreas separadas? -> 4 condições. Comunidade? -> coletiva 1 / individual 1 por família.",
+      "C": "Escolher a alternativa que cita tecnologia, pois sempre é a correta.",
+      "D": "Considerar que toda propriedade rural é automaticamente um único estabelecimento, sem analisar a produção.",
+      "E": "Ignorar a definição da apostila e marcar a alternativa mais longa."
     },
     "answer": "B",
-    "explanation": "Checklist mental: cruzou munic├¡pio? -> sede. ├üreas separadas? -> 4 condi├º├Áes. Comunidade? -> coletiva 1 / individual 1 por fam├¡lia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Checklist mental: cruzou município? -> sede. Áreas separadas? -> 4 condições. Comunidade? -> coletiva 1 / individual 1 por família.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3M4",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "Quando o estabelecimento est├í em mais de um setor censit├írio, mas no mesmo munic├¡pio, a entrevista deve:",
+    "difficulty": "Média",
+    "stem": "Quando o estabelecimento está em mais de um setor censitário, mas no mesmo município, a entrevista deve:",
     "options": {
-      "A": "ser duplicada em todos os setores sem crit├®rio",
+      "A": "ser duplicada em todos os setores sem critério",
       "B": "seguir a regra da sede (ou maior parte das terras), vinculando corretamente a coleta",
       "C": "ser feita apenas no setor urbano",
       "D": "ser ignorada no setor rural",
-      "E": "ser transferida para outro munic├¡pio"
+      "E": "ser transferida para outro município"
     },
     "answer": "B",
     "explanation": "Aplica-se a regra de sede/maior parte das terras e o controle territorial adequado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P3",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Arrendamento: ├írea arrendada explorada pelo arrendat├írio com meios pr├│prios = estabelecimento separado do arrendat├írio.",
-      "B": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta).",
-      "C": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "D": "Agropecu├íria = agricultura + pecu├íria.",
-      "E": "Investiga atividades agropecu├írias, florestais e aqu├¡colas."
+      "A": "Arrendamento: área arrendada explorada pelo arrendatário com meios próprios = estabelecimento separado do arrendatário.",
+      "B": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta).",
+      "C": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "D": "Agropecuária = agricultura + pecuária.",
+      "E": "Investiga atividades agropecuárias, florestais e aquícolas."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Arrendamento: ├írea arrendada explorada pelo arrendat├írio com meios pr├│prios = estabelecimento separado do arrendat├írio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Arrendamento: área arrendada explorada pelo arrendatário com meios próprios = estabelecimento separado do arrendatário.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P4",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "B": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila.",
-      "C": "Confinamento/boitel: recense├ível para o respons├ível se os animais s├úo pr├│prios. S├│ servi├ºo para terceiros = n├úo ├® estabelecimento do boitel.",
-      "D": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
-      "E": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos)."
+      "A": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "B": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila.",
+      "C": "Confinamento/boitel: recenseável para o responsável se os animais são próprios. Só serviço para terceiros = não é estabelecimento do boitel.",
+      "D": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
+      "E": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Confinamento/boitel: recense├ível para o respons├ível se os animais s├úo pr├│prios. S├│ servi├ºo para terceiros = n├úo ├® estabelecimento do boitel.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Confinamento/boitel: recenseável para o responsável se os animais são próprios. Só serviço para terceiros = não é estabelecimento do boitel.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3P5",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Situa├º├Áes Especiais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Situações Especiais\", assinale a alternativa correta.",
     "options": {
-      "A": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-      "B": "Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio.",
+      "A": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+      "B": "Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário.",
       "C": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
-      "D": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "E": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.)."
+      "D": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "E": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T3X1",
     "area": "Tecnicos",
     "topicId": "T3",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Situa├º├Áes Especiais\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Situações Especiais\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "B": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "C": "Confinamento/boitel: recense├ível para o respons├ível se os animais s├úo pr├│prios. S├│ servi├ºo para terceiros = n├úo ├® estabelecimento do boitel.",
-      "D": "Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio.",
-      "E": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia."
+      "A": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "B": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "C": "Confinamento/boitel: recenseável para o responsável se os animais são próprios. Só serviço para terceiros = não é estabelecimento do boitel.",
+      "D": "Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário.",
+      "E": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4D1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
-    "stem": "Ao chegar a um endere├ºo que n├úo consta na lista pr├®via do DMC, mas onde existe estabelecimento agropecu├írio, o recenseador deve:",
+    "difficulty": "Difícil",
+    "stem": "Ao chegar a um endereço que não consta na lista prévia do DMC, mas onde existe estabelecimento agropecuário, o recenseador deve:",
     "options": {
-      "A": "ignorar o endere├ºo, pois n├úo est├í na lista",
-      "B": "incluir o endere├ºo/estabelecimento no DMC e realizar a coleta",
-      "C": "aguardar autoriza├º├úo do coordenador para retornar outro dia",
-      "D": "registrar apenas em papel, sem lan├ºar no DMC",
-      "E": "excluir um endere├ºo da lista para substituir"
+      "A": "ignorar o endereço, pois não está na lista",
+      "B": "incluir o endereço/estabelecimento no DMC e realizar a coleta",
+      "C": "aguardar autorização do coordenador para retornar outro dia",
+      "D": "registrar apenas em papel, sem lançar no DMC",
+      "E": "excluir um endereço da lista para substituir"
     },
     "answer": "B",
     "explanation": "A lista deve ser atualizada em campo: confirmar, incluir ou excluir conforme a realidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4D2",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
-    "stem": "Durante a coleta, o DMC apresenta falha e o recenseador n├úo consegue sincronizar. A atitude mais adequada ├®:",
+    "difficulty": "Difícil",
+    "stem": "Durante a coleta, o DMC apresenta falha e o recenseador não consegue sincronizar. A atitude mais adequada é:",
     "options": {
       "A": "desistir da coleta do dia",
-      "B": "seguir os procedimentos de conting├¬ncia/orienta├º├úo do supervisor, preservando os dados",
+      "B": "seguir os procedimentos de contingência/orientação do supervisor, preservando os dados",
       "C": "apagar os registros anteriores",
-      "D": "alterar o question├írio em papel comum sem controle",
+      "D": "alterar o questionário em papel comum sem controle",
       "E": "inventar os dados para cumprir prazo"
     },
     "answer": "B",
-    "explanation": "Em falhas operacionais, segue-se procedimento de conting├¬ncia e orienta├º├úo do ACS/coordena├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Em falhas operacionais, segue-se procedimento de contingência e orientação do ACS/coordenação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4G1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Achar que pode alterar o per├¡metro do setor (n├úo pode).",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Achar que pode alterar o perímetro do setor (não pode).",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Achar que pode alterar o per├¡metro do setor (n├úo pode).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que pode alterar o perímetro do setor (não pode).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4G2",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Confundir MME (munic├¡pio, fixado no posto) com mapa do setor (setor espec├¡fico).",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Confundir MME (município, fixado no posto) com mapa do setor (setor específico).",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Confundir MME (munic├¡pio, fixado no posto) com mapa do setor (setor espec├¡fico).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir MME (município, fixado no posto) com mapa do setor (setor específico).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4G3",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "C": "Ignorar endere├ºo que n├úo est├í na lista (deve incluir).",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "C": "Ignorar endereço que não está na lista (deve incluir).",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Ignorar endere├ºo que n├úo est├í na lista (deve incluir).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Ignorar endereço que não está na lista (deve incluir).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P5",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
+    "difficulty": "Difícil",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Horticultura/floricultura: recense├ível quando produ├º├úo organizada.",
-      "B": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-      "C": "Lista de endere├ºos: confirmar, incluir ou excluir conforme a realidade de campo.",
-      "D": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
-      "E": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal)."
+      "A": "Horticultura/floricultura: recenseável quando produção organizada.",
+      "B": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+      "C": "Lista de endereços: confirmar, incluir ou excluir conforme a realidade de campo.",
+      "D": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
+      "E": "Precisa caracterizar unidade de produção (não é qualquer quintal)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Lista de endere├ºos: confirmar, incluir ou excluir conforme a realidade de campo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Lista de endereços: confirmar, incluir ou excluir conforme a realidade de campo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P6",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
+    "difficulty": "Difícil",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "B": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta).",
-      "C": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "D": "Question├írio: instrumento de coleta das informa├º├Áes.",
+      "A": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "B": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta).",
+      "C": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "D": "Questionário: instrumento de coleta das informações.",
       "E": "Posto de coleta: base operacional da equipe de campo."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Question├írio: instrumento de coleta das informa├º├Áes.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Questionário: instrumento de coleta das informações.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P7",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "Dif├¡cil",
+    "difficulty": "Difícil",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Apicultor com colmeias em ├íreas de terceiros, sem ├írea pr├│pria: produtor sem ├írea.",
-      "B": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
+      "A": "Apicultor com colmeias em áreas de terceiros, sem área própria: produtor sem área.",
+      "B": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
       "C": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
       "D": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "E": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.)."
+      "E": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.)."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: Manual do recenseador: orienta conceitos e procedimentos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4E1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "F├ícil",
-    "stem": "O DMC (Dispositivo M├│vel de Coleta) utilizado pelo recenseador ├®:",
+    "difficulty": "Fácil",
+    "stem": "O DMC (Dispositivo Móvel de Coleta) utilizado pelo recenseador é:",
     "options": {
-      "A": "um GPS automotivo sem acesso a question├írios",
-      "B": "um tablet com mapas, lista de endere├ºos, question├írios e manual",
+      "A": "um GPS automotivo sem acesso a questionários",
+      "B": "um tablet com mapas, lista de endereços, questionários e manual",
       "C": "um aparelho exclusivo para tirar fotos do setor",
       "D": "um telefone celular pessoal do recenseador",
       "E": "um computador de mesa instalado no posto de coleta"
     },
     "answer": "B",
-    "explanation": "O DMC ├® o tablet de coleta com mapa digital, lista de endere├ºos, question├írios eletr├┤nicos e manual.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O DMC é o tablet de coleta com mapa digital, lista de endereços, questionários eletrônicos e manual.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4E2",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "F├ícil",
-    "stem": "A lista de endere├ºos no DMC serve para:",
+    "difficulty": "Fácil",
+    "stem": "A lista de endereços no DMC serve para:",
     "options": {
       "A": "cobrar taxas dos produtores",
-      "B": "apoiar a identifica├º├úo dos locais a serem recenseados, permitindo confirmar, incluir ou excluir endere├ºos",
-      "C": "substituir o question├írio",
-      "D": "registrar apenas endere├ºos urbanos",
-      "E": "definir o sal├írio do recenseador"
+      "B": "apoiar a identificação dos locais a serem recenseados, permitindo confirmar, incluir ou excluir endereços",
+      "C": "substituir o questionário",
+      "D": "registrar apenas endereços urbanos",
+      "E": "definir o salário do recenseador"
     },
     "answer": "B",
-    "explanation": "A lista de endere├ºos orienta o trabalho e deve ser atualizada (confirmar/incluir/excluir).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A lista de endereços orienta o trabalho e deve ser atualizada (confirmar/incluir/excluir).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro.",
-      "B": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "C": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia.",
-      "D": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
-      "E": "Abrang├¬ncia nacional: todos os munic├¡pios."
+      "A": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro.",
+      "B": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "C": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família.",
+      "D": "Produção de subsistência: É recenseável quando configura unidade de produção.",
+      "E": "Abrangência nacional: todos os municípios."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P2",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Data de refer├¬ncia: 31/12/2025.",
-      "B": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "C": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "D": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "E": "Explora├º├úo comunit├íria individual (cada fam├¡lia explora sua ├írea): 1 question├írio por fam├¡lia."
+      "A": "Data de referência: 31/12/2025.",
+      "B": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "C": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "D": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "E": "Exploração comunitária individual (cada família explora sua área): 1 questionário por família."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4R1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Sobre \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Instrumentos s├úo o kit do recenseador. A prova cobra finalidade de cada instrumento e conduta correta."
+      "A": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Instrumentos são o kit do recenseador. A prova cobra finalidade de cada instrumento e conduta correta."
     },
     "answer": "E",
-    "explanation": "Resumo correto: Instrumentos s├úo o kit do recenseador. A prova cobra finalidade de cada instrumento e conduta correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Instrumentos são o kit do recenseador. A prova cobra finalidade de cada instrumento e conduta correta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4A1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Como o tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "C": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "D": "Perguntas de 'para que serve' e 'qual conduta correta com o DMC/lista/mapa'.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "D",
     "explanation": "Perguntas de 'para que serve' e 'qual conduta correta com o DMC/lista/mapa'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4M1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
-    "stem": "Sobre o mapa do setor censit├írio, assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "Sobre o mapa do setor censitário, assinale a alternativa correta.",
     "options": {
-      "A": "├ë apenas ilustrativo e n├úo deve ser usado para navega├º├úo",
-      "B": "Mostra a representa├º├úo gr├ífica do setor e, no verso, cont├®m a descri├º├úo do per├¡metro",
-      "C": "Deve ser alterado pelo recenseador quando houver erro no per├¡metro",
+      "A": "É apenas ilustrativo e não deve ser usado para navegação",
+      "B": "Mostra a representação gráfica do setor e, no verso, contém a descrição do perímetro",
+      "C": "Deve ser alterado pelo recenseador quando houver erro no perímetro",
       "D": "Substitui completamente o descritivo do setor",
-      "E": "├ë utilizado apenas pelo supervisor, n├úo pelo recenseador"
+      "E": "É utilizado apenas pelo supervisor, não pelo recenseador"
     },
     "answer": "B",
-    "explanation": "O mapa traz a representa├º├úo gr├ífica; o verso traz o descritivo. O recenseador n├úo altera o per├¡metro.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O mapa traz a representação gráfica; o verso traz o descritivo. O recenseador não altera o perímetro.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4M2",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
-    "stem": "O MME (Mapa Municipal Estat├¡stico) tem como finalidade principal:",
+    "difficulty": "Média",
+    "stem": "O MME (Mapa Municipal Estatístico) tem como finalidade principal:",
     "options": {
-      "A": "substituir o mapa do setor no trabalho di├írio",
-      "B": "fornecer vis├úo geral do munic├¡pio e ser fixado no posto de coleta",
+      "A": "substituir o mapa do setor no trabalho diário",
+      "B": "fornecer visão geral do município e ser fixado no posto de coleta",
       "C": "registrar as coordenadas GPS de cada estabelecimento",
       "D": "ser preenchido pelo informante durante a entrevista",
-      "E": "indicar apenas as ├íreas urbanas do munic├¡pio"
+      "E": "indicar apenas as áreas urbanas do município"
     },
     "answer": "B",
-    "explanation": "O MME d├í vis├úo geral do munic├¡pio e fica fixado no posto de coleta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O MME dá visão geral do município e fica fixado no posto de coleta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4M3",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "O manual do recenseador serve para:",
     "options": {
       "A": "substituir o DMC",
       "B": "orientar procedimentos e conceitos para a coleta",
-      "C": "definir sal├írios",
+      "C": "definir salários",
       "D": "registrar respostas dos produtores",
       "E": "mapear os limites municipais"
     },
     "answer": "B",
     "explanation": "Manual orienta conceitos e procedimentos de coleta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P3",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "B": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "C": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "D": "MME (Mapa Municipal Estat├¡stico): vis├úo geral do munic├¡pio; fica fixado no posto de coleta.",
-      "E": "N├âO alterar per├¡metro do setor."
+      "A": "Florestal/silvicultura = produção/exploração florestal.",
+      "B": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "C": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "D": "MME (Mapa Municipal Estatístico): visão geral do município; fica fixado no posto de coleta.",
+      "E": "NÃO alterar perímetro do setor."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: MME (Mapa Municipal Estat├¡stico): vis├úo geral do munic├¡pio; fica fixado no posto de coleta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: MME (Mapa Municipal Estatístico): visão geral do município; fica fixado no posto de coleta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4P4",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa correta.",
     "options": {
-      "A": "DMC (Dispositivo M├│vel de Coleta): tablet com mapa digital, lista de endere├ºos, question├írios e manual.",
-      "B": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "C": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-      "D": "Arrendamento: ├írea arrendada explorada pelo arrendat├írio com meios pr├│prios = estabelecimento separado do arrendat├írio.",
-      "E": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.)."
+      "A": "DMC (Dispositivo Móvel de Coleta): tablet com mapa digital, lista de endereços, questionários e manual.",
+      "B": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "C": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+      "D": "Arrendamento: área arrendada explorada pelo arrendatário com meios próprios = estabelecimento separado do arrendatário.",
+      "E": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.)."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: DMC (Dispositivo M├│vel de Coleta): tablet com mapa digital, lista de endere├ºos, question├írios e manual.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: DMC (Dispositivo Móvel de Coleta): tablet com mapa digital, lista de endereços, questionários e manual.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T4X1",
     "area": "Tecnicos",
     "topicId": "T4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Sobre \"Instrumentos de Trabalho (mapa, DMC, descritivo)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Lista de endere├ºos: confirmar, incluir ou excluir conforme a realidade de campo.",
-      "B": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "C": "MME (Mapa Municipal Estat├¡stico): vis├úo geral do munic├¡pio; fica fixado no posto de coleta.",
-      "D": "Question├írio: instrumento de coleta das informa├º├Áes.",
-      "E": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro."
+      "A": "Lista de endereços: confirmar, incluir ou excluir conforme a realidade de campo.",
+      "B": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "C": "MME (Mapa Municipal Estatístico): visão geral do município; fica fixado no posto de coleta.",
+      "D": "Questionário: instrumento de coleta das informações.",
+      "E": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Descritivo: ponto inicial, sequência do perímetro e referências.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5D1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "Dif├¡cil",
-    "stem": "O recenseador precisa registrar um estabelecimento em ├írea rural sem nome de rua e sem n├║mero. A melhor conduta ├®:",
+    "difficulty": "Difícil",
+    "stem": "O recenseador precisa registrar um estabelecimento em área rural sem nome de rua e sem número. A melhor conduta é:",
     "options": {
-      "A": "deixar o endere├ºo em branco",
-      "B": "usar localidade, ponto de refer├¬ncia e demais elementos dispon├¡veis, sem identificar pessoas",
-      "C": "inventar um n├║mero sequencial",
+      "A": "deixar o endereço em branco",
+      "B": "usar localidade, ponto de referência e demais elementos disponíveis, sem identificar pessoas",
+      "C": "inventar um número sequencial",
       "D": "registrar o nome do produtor como logradouro",
-      "E": "usar apenas as coordenadas e dispensar o endere├ºo"
+      "E": "usar apenas as coordenadas e dispensar o endereço"
     },
     "answer": "B",
-    "explanation": "Usar elementos dispon├¡veis (localidade, refer├¬ncia etc.), sem identificar pessoas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Usar elementos disponíveis (localidade, referência etc.), sem identificar pessoas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5D2",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "Dif├¡cil",
-    "stem": "O recenseador anotou no complemento do endere├ºo: \"casa do Sr. Jo├úo, perto da venda do Pedro\". Essa pr├ítica est├í:",
+    "difficulty": "Difícil",
+    "stem": "O recenseador anotou no complemento do endereço: \"casa do Sr. João, perto da venda do Pedro\". Essa prática está:",
     "options": {
       "A": "correta, pois facilita localizar",
       "B": "incorreta, pois identifica pessoas, violando o sigilo",
       "C": "correta, desde que o produtor autorize",
       "D": "incorreta apenas se o nome estiver completo",
-      "E": "obrigat├│ria em ├írea rural"
+      "E": "obrigatória em área rural"
     },
     "answer": "B",
-    "explanation": "N├úo se deve identificar pessoas nos componentes do endere├ºo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Não se deve identificar pessoas nos componentes do endereço.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5G1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "Escrever 'casa do Sr. Jo├úo' como refer├¬ncia (identifica pessoa = errado).",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "Escrever 'casa do Sr. João' como referência (identifica pessoa = errado).",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Escrever 'casa do Sr. Jo├úo' como refer├¬ncia (identifica pessoa = errado).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Escrever 'casa do Sr. João' como referência (identifica pessoa = errado).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5G2",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "B": "Confundir logradouro com localidade.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confundir logradouro com localidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir logradouro com localidade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5E1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "F├ícil",
-    "stem": "├ë componente do endere├ºo utilizado no Censo Agropecu├írio:",
+    "difficulty": "Fácil",
+    "stem": "É componente do endereço utilizado no Censo Agropecuário:",
     "options": {
       "A": "nome do produtor",
       "B": "CPF do informante",
-      "C": "logradouro, n├║mero, complemento e ponto de refer├¬ncia",
-      "D": "valor da produ├º├úo anual",
-      "E": "n├║mero da matr├¡cula do im├│vel"
+      "C": "logradouro, número, complemento e ponto de referência",
+      "D": "valor da produção anual",
+      "E": "número da matrícula do imóvel"
     },
     "answer": "C",
-    "explanation": "Componentes incluem logradouro, localidade, CEP, n├║mero, modificador, complemento e ponto de refer├¬ncia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Componentes incluem logradouro, localidade, CEP, número, modificador, complemento e ponto de referência.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5E2",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "F├ícil",
-    "stem": "O CEP ├® um componente do:",
+    "difficulty": "Fácil",
+    "stem": "O CEP é um componente do:",
     "options": {
-      "A": "question├írio econ├┤mico",
-      "B": "endere├ºo",
+      "A": "questionário econômico",
+      "B": "endereço",
       "C": "mapa municipal",
-      "D": "geoc├│digo do setor",
-      "E": "per├¡metro do setor"
+      "D": "geocódigo do setor",
+      "E": "perímetro do setor"
     },
     "answer": "B",
-    "explanation": "CEP comp├Áe o endere├ºo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "CEP compõe o endereço.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5P1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa correta.",
     "options": {
-      "A": "N├âO alterar per├¡metro do setor.",
-      "B": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "C": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
-      "D": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "E": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais)."
+      "A": "NÃO alterar perímetro do setor.",
+      "B": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "C": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
+      "D": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "E": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5P2",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "B": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "C": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "D": "ACS orienta, acompanha e recebe relat├│rios; repassa material/orienta├º├úo ao recenseador.",
-      "E": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas."
+      "A": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "B": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "C": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "D": "ACS orienta, acompanha e recebe relatórios; repassa material/orientação ao recenseador.",
+      "E": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5R1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Endere├ºo (componentes + sigilo)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Endereço (componentes + sigilo)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "C": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "D": "Endere├ºo parece simples, mas cai: componentes corretos e proibi├º├úo de identificar pessoas (sigilo).",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "C": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "D": "Endereço parece simples, mas cai: componentes corretos e proibição de identificar pessoas (sigilo).",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Endere├ºo parece simples, mas cai: componentes corretos e proibi├º├úo de identificar pessoas (sigilo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Endereço parece simples, mas cai: componentes corretos e proibição de identificar pessoas (sigilo).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5A1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Endere├ºo (componentes + sigilo)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Endereço (componentes + sigilo)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Situa├º├úo pr├ítica: 'como registrar o endere├ºo?' -> escolha a op├º├úo sem nome de pessoa e com componentes adequados."
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Situação prática: 'como registrar o endereço?' -> escolha a opção sem nome de pessoa e com componentes adequados."
     },
     "answer": "E",
-    "explanation": "Situa├º├úo pr├ítica: 'como registrar o endere├ºo?' -> escolha a op├º├úo sem nome de pessoa e com componentes adequados.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Situação prática: 'como registrar o endereço?' -> escolha a opção sem nome de pessoa e com componentes adequados.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5M1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "Sobre o sigilo estat├¡stico no registro do endere├ºo, ├® correto afirmar que:",
+    "difficulty": "Média",
+    "stem": "Sobre o sigilo estatístico no registro do endereço, é correto afirmar que:",
     "options": {
-      "A": "o nome do morador deve constar no campo complemento para facilitar a localiza├º├úo",
-      "B": "├® proibido identificar pessoas nos componentes do endere├ºo",
+      "A": "o nome do morador deve constar no campo complemento para facilitar a localização",
+      "B": "é proibido identificar pessoas nos componentes do endereço",
       "C": "o CPF pode ser usado como identificador do estabelecimento",
-      "D": "o ponto de refer├¬ncia deve conter o nome completo do vizinho",
-      "E": "o sigilo se aplica apenas aos dados econ├┤micos, n├úo ao endere├ºo"
+      "D": "o ponto de referência deve conter o nome completo do vizinho",
+      "E": "o sigilo se aplica apenas aos dados econômicos, não ao endereço"
     },
     "answer": "B",
-    "explanation": "├ë proibido identificar pessoas nos componentes do endere├ºo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "É proibido identificar pessoas nos componentes do endereço.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5M2",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "O ponto de refer├¬ncia no endere├ºo tem a fun├º├úo de:",
+    "difficulty": "Média",
+    "stem": "O ponto de referência no endereço tem a função de:",
     "options": {
       "A": "substituir o logradouro",
-      "B": "ajudar a localizar o endere├ºo, sem identificar pessoas",
-      "C": "informar o nome do propriet├írio",
-      "D": "indicar o valor do im├│vel",
+      "B": "ajudar a localizar o endereço, sem identificar pessoas",
+      "C": "informar o nome do proprietário",
+      "D": "indicar o valor do imóvel",
       "E": "definir o CEP"
     },
     "answer": "B",
-    "explanation": "Auxilia a localiza├º├úo, sem identificar pessoas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Auxilia a localização, sem identificar pessoas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5P3",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "B": "Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo.",
-      "C": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "D": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-      "E": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila."
+      "A": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "B": "Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo.",
+      "C": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "D": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+      "E": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5P4",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Endere├ºo (componentes + sigilo)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Endereço (componentes + sigilo)\", assinale a alternativa correta.",
     "options": {
-      "A": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "B": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "C": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-      "D": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "E": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas."
+      "A": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "B": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "C": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+      "D": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "E": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T5X1",
     "area": "Tecnicos",
     "topicId": "T5",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Endere├ºo (componentes + sigilo)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Endereço (componentes + sigilo)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
-      "B": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-      "C": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-      "D": "Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.",
-      "E": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos)."
+      "A": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
+      "B": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+      "C": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+      "D": "Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.",
+      "E": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos)."
     },
     "answer": "D",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6D1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "O Recenseador recebe do ACS uma instru├º├úo que conflita com o procedimento descrito no manual. Diante disso, a conduta adequada ├®:",
+    "difficulty": "Difícil",
+    "stem": "O Recenseador recebe do ACS uma instrução que conflita com o procedimento descrito no manual. Diante disso, a conduta adequada é:",
     "options": {
-      "A": "seguir a instru├º├úo do ACS, pois ele ├® o superior imediato",
-      "B": "ignorar o ACS e fazer por conta pr├│pria",
-      "C": "esclarecer a d├║vida com o ACS com base no manual/procedimento, buscando a orienta├º├úo correta",
+      "A": "seguir a instrução do ACS, pois ele é o superior imediato",
+      "B": "ignorar o ACS e fazer por conta própria",
+      "C": "esclarecer a dúvida com o ACS com base no manual/procedimento, buscando a orientação correta",
       "D": "registrar os dados como achar melhor",
       "E": "suspender a coleta definitivamente"
     },
     "answer": "C",
-    "explanation": "Deve seguir procedimentos oficiais e esclarecer d├║vidas com o ACS com base no manual.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Deve seguir procedimentos oficiais e esclarecer dúvidas com o ACS com base no manual.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6G1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Trocar ACS com ACM.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Trocar ACS com ACM.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Trocar ACS com ACM.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6G2",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "Achar que posto de coleta ├® estrutura permanente."
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "Achar que posto de coleta é estrutura permanente."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Achar que posto de coleta ├® estrutura permanente.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que posto de coleta é estrutura permanente.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6G3",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
       "D": "Esquecer: Recenseador -> ACS.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Esquecer: Recenseador -> ACS.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Esquecer: Recenseador -> ACS.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P5",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
-      "A": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "B": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
-      "C": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-      "D": "Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio.",
+      "A": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "B": "Produção de subsistência: É recenseável quando configura unidade de produção.",
+      "C": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+      "D": "Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário.",
       "E": "Posto de coleta: base operacional da equipe de campo."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Posto de coleta: base operacional da equipe de campo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P6",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
-      "A": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "B": "Produtor sem ├írea: produz sem ├írea pr├│pria delimitada do estabelecimento (ex.: mel sem ├írea, cria├º├úo em via p├║blica, extrativismo sem ├írea delimitada, arrendou toda a terra e saiu mas segue com produ├º├úo sem ├írea conform...",
-      "C": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
-      "D": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "E": "Quintal/horta de lazer (s├│ lazer/consumo eventual, sem unidade de produ├º├úo): N├âO recense├ível."
+      "A": "Abrangência nacional: todos os municípios.",
+      "B": "Produtor sem área: produz sem área própria delimitada do estabelecimento (ex.: mel sem área, criação em via pública, extrativismo sem área delimitada, arrendou toda a terra e saiu mas segue com produção sem área conform...",
+      "C": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
+      "D": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "E": "Quintal/horta de lazer (só lazer/consumo eventual, sem unidade de produção): NÃO recenseável."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6E1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Na estrutura organizacional do Censo Agro, o Recenseador se reporta diretamente ao:",
     "options": {
       "A": "Presidente do IBGE",
-      "B": "Agente Censit├írio Supervisor (ACS)",
-      "C": "Agente Censit├írio Municipal (ACM)",
+      "B": "Agente Censitário Supervisor (ACS)",
+      "C": "Agente Censitário Municipal (ACM)",
       "D": "Coordenador Nacional da Qualidade (CNQ)",
       "E": "Informante"
     },
     "answer": "B",
-    "explanation": "O Recenseador ├® supervisionado pelo ACS.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O Recenseador é supervisionado pelo ACS.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6E2",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "F├ícil",
-    "stem": "O posto de coleta ├® o local onde:",
+    "difficulty": "Fácil",
+    "stem": "O posto de coleta é o local onde:",
     "options": {
-      "A": "o produtor entrega a produ├º├úo",
-      "B": "a equipe censit├íria se apoia para organiza├º├úo e execu├º├úo do trabalho",
+      "A": "o produtor entrega a produção",
+      "B": "a equipe censitária se apoia para organização e execução do trabalho",
       "C": "apenas o coordenador estadual trabalha",
-      "D": "s├úo armazenados produtos agropecu├írios",
+      "D": "são armazenados produtos agropecuários",
       "E": "o IBGE vende mapas"
     },
     "answer": "B",
-    "explanation": "Posto de coleta ├® base operacional da equipe de campo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Posto de coleta é base operacional da equipe de campo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
       "A": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "B": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "C": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-      "D": "Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias.",
-      "E": "Abrang├¬ncia nacional: todos os munic├¡pios."
+      "B": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "C": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+      "D": "Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências.",
+      "E": "Abrangência nacional: todos os municípios."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P2",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
-      "A": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "B": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
+      "A": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "B": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
       "C": "PCTs = Povos e Comunidades Tradicionais.",
-      "D": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
+      "D": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
       "E": "Manual do recenseador: orienta conceitos e procedimentos."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6R1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Estrutura Organizacional Censit├íria\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Estrutura Organizacional Censitária\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "B": "A prova pede fun├º├Áes e hierarquia. Para Recenseador, o essencial ├® a rela├º├úo com o ACS e a diferen├ºa permanente x tempor├íria.",
-      "C": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio."
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "B": "A prova pede funções e hierarquia. Para Recenseador, o essencial é a relação com o ACS e a diferença permanente x temporária.",
+      "C": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário."
     },
     "answer": "B",
-    "explanation": "Resumo correto: A prova pede fun├º├Áes e hierarquia. Para Recenseador, o essencial ├® a rela├º├úo com o ACS e a diferen├ºa permanente x tempor├íria.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: A prova pede funções e hierarquia. Para Recenseador, o essencial é a relação com o ACS e a diferença permanente x temporária.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6A1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Estrutura Organizacional Censit├íria\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Estrutura Organizacional Censitária\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Quest├úo direta de hierarquia/sigla ou situa├º├úo: 'diante de d├║vida com o ACS, o que fazer?'.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal."
+      "C": "Questão direta de hierarquia/sigla ou situação: 'diante de dúvida com o ACS, o que fazer?'.",
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Evita situações práticas e cobra somente legislação municipal."
     },
     "answer": "C",
-    "explanation": "Quest├úo direta de hierarquia/sigla ou situa├º├úo: 'diante de d├║vida com o ACS, o que fazer?'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questão direta de hierarquia/sigla ou situação: 'diante de dúvida com o ACS, o que fazer?'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6M1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa que distingue corretamente estrutura permanente e tempor├íria do IBGE na opera├º├úo censit├íria.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa que distingue corretamente estrutura permanente e temporária do IBGE na operação censitária.",
     "options": {
-      "A": "Permanente: postos de coleta; Tempor├íria: Sede e SES",
-      "B": "Permanente: Sede e Superintend├¬ncias Estaduais (SES); Tempor├íria: coordena├º├Áes/postos criados para a opera├º├úo",
-      "C": "Permanente: apenas a Sede; Tempor├íria: SES e postos",
-      "D": "Ambas s├úo tempor├írias durante o Censo",
-      "E": "Permanente: ACS e Recenseador; Tempor├íria: Presidente e diretores"
+      "A": "Permanente: postos de coleta; Temporária: Sede e SES",
+      "B": "Permanente: Sede e Superintendências Estaduais (SES); Temporária: coordenações/postos criados para a operação",
+      "C": "Permanente: apenas a Sede; Temporária: SES e postos",
+      "D": "Ambas são temporárias durante o Censo",
+      "E": "Permanente: ACS e Recenseador; Temporária: Presidente e diretores"
     },
     "answer": "B",
-    "explanation": "Permanente: Sede e SES/ag├¬ncias. Tempor├íria: estrutura montada para a opera├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Permanente: Sede e SES/agências. Temporária: estrutura montada para a operação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6M2",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "Os postos de coleta s├úo parte da estrutura:",
+    "difficulty": "Média",
+    "stem": "Os postos de coleta são parte da estrutura:",
     "options": {
       "A": "permanente do IBGE",
-      "B": "tempor├íria da opera├º├úo censit├íria",
-      "C": "da administra├º├úo municipal",
-      "D": "do Minist├®rio da Agricultura",
-      "E": "das SES, sem rela├º├úo com o Censo"
+      "B": "temporária da operação censitária",
+      "C": "da administração municipal",
+      "D": "do Ministério da Agricultura",
+      "E": "das SES, sem relação com o Censo"
     },
     "answer": "B",
-    "explanation": "Postos de coleta fazem parte da estrutura tempor├íria.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Postos de coleta fazem parte da estrutura temporária.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6M3",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "A sigla ACS, na estrutura do Censo Agro, significa:",
     "options": {
-      "A": "Agente Censit├írio de Setor",
-      "B": "Agente Censit├írio Supervisor",
+      "A": "Agente Censitário de Setor",
+      "B": "Agente Censitário Supervisor",
       "C": "Analista de Coleta Setorial",
       "D": "Agente de Controle Social",
-      "E": "Ag├¬ncia Censit├íria Estadual"
+      "E": "Agência Censitária Estadual"
     },
     "answer": "B",
-    "explanation": "ACS = Agente Censit├írio Supervisor.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "ACS = Agente Censitário Supervisor.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P3",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
-      "A": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "B": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
-      "C": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-      "D": "N├âO alterar per├¡metro do setor.",
-      "E": "Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo."
+      "A": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "B": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
+      "C": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+      "D": "NÃO alterar perímetro do setor.",
+      "E": "Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6P4",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estrutura Organizacional Censit├íria\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estrutura Organizacional Censitária\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro.",
-      "B": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos).",
-      "C": "ACS orienta, acompanha e recebe relat├│rios; repassa material/orienta├º├úo ao recenseador.",
-      "D": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
-      "E": "MME (Mapa Municipal Estat├¡stico): vis├úo geral do munic├¡pio; fica fixado no posto de coleta."
+      "A": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro.",
+      "B": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos).",
+      "C": "ACS orienta, acompanha e recebe relatórios; repassa material/orientação ao recenseador.",
+      "D": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
+      "E": "MME (Mapa Municipal Estatístico): visão geral do município; fica fixado no posto de coleta."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: ACS orienta, acompanha e recebe relat├│rios; repassa material/orienta├º├úo ao recenseador.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: ACS orienta, acompanha e recebe relatórios; repassa material/orientação ao recenseador.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T6X1",
     "area": "Tecnicos",
     "topicId": "T6",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Estrutura Organizacional Censit├íria\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Estrutura Organizacional Censitária\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Posto de coleta: base operacional da equipe de campo.",
-      "B": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
-      "C": "ACS orienta, acompanha e recebe relat├│rios; repassa material/orienta├º├úo ao recenseador.",
-      "D": "Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias.",
-      "E": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais)."
+      "B": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
+      "C": "ACS orienta, acompanha e recebe relatórios; repassa material/orientação ao recenseador.",
+      "D": "Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências.",
+      "E": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais)."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7D1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "Dif├¡cil",
-    "stem": "Os AIOs (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais) s├úo:",
+    "difficulty": "Difícil",
+    "stem": "Os AIOs (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais) são:",
     "options": {
-      "A": "id├¬nticos aos setores censit├írios urbanos",
-      "B": "recortes territoriais espec├¡ficos, independentes dos setores censit├írios",
+      "A": "idênticos aos setores censitários urbanos",
+      "B": "recortes territoriais específicos, independentes dos setores censitários",
       "C": "criados apenas por lei municipal",
-      "D": "utilizados somente no Censo Demogr├ífico, n├úo no Agro",
-      "E": "subdivis├Áes obrigat├│rias de todo munic├¡pio"
+      "D": "utilizados somente no Censo Demográfico, não no Agro",
+      "E": "subdivisões obrigatórias de todo município"
     },
     "answer": "B",
-    "explanation": "AIOs s├úo recortes territoriais espec├¡ficos e independentes dos setores censit├írios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "AIOs são recortes territoriais específicos e independentes dos setores censitários.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7G1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"PCTs / AIOs\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"PCTs / AIOs\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Confundir AIO com setor censit├írio (s├úo independentes)."
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Confundir AIO com setor censitário (são independentes)."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Confundir AIO com setor censit├írio (s├úo independentes).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir AIO com setor censitário (são independentes).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7G2",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"PCTs / AIOs\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"PCTs / AIOs\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Achar que precisa documento judicial para pertencimento (├® autodeclara├º├úo).",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Achar que precisa documento judicial para pertencimento (é autodeclaração).",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Achar que precisa documento judicial para pertencimento (├® autodeclara├º├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que precisa documento judicial para pertencimento (é autodeclaração).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7P5",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "Dif├¡cil",
+    "difficulty": "Difícil",
     "stem": "No tema \"PCTs / AIOs\", assinale a alternativa correta.",
     "options": {
-      "A": "N├âO alterar per├¡metro do setor.",
-      "B": "Agropecu├íria = agricultura + pecu├íria.",
-      "C": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
-      "D": "Guia-int├®rprete pode auxiliar comunica├º├úo/acesso culturalmente adequado; n├úo substitui procedimentos nem altera respostas.",
-      "E": "Pesque-pague: s├│ ├® recense├ível se houver cria├º├úo/engorda de peixes. S├│ aluguel para pesca esportiva = N├âO."
+      "A": "NÃO alterar perímetro do setor.",
+      "B": "Agropecuária = agricultura + pecuária.",
+      "C": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
+      "D": "Guia-intérprete pode auxiliar comunicação/acesso culturalmente adequado; não substitui procedimentos nem altera respostas.",
+      "E": "Pesque-pague: só é recenseável se houver criação/engorda de peixes. Só aluguel para pesca esportiva = NÃO."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Guia-int├®rprete pode auxiliar comunica├º├úo/acesso culturalmente adequado; n├úo substitui procedimentos nem altera respostas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Guia-intérprete pode auxiliar comunicação/acesso culturalmente adequado; não substitui procedimentos nem altera respostas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7E1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "F├ícil",
-    "stem": "A Conven├º├úo 169 da OIT, mencionada no contexto de PCTs, trata de:",
+    "difficulty": "Fácil",
+    "stem": "A Convenção 169 da OIT, mencionada no contexto de PCTs, trata de:",
     "options": {
-      "A": "tributa├º├úo rural",
-      "B": "consulta pr├®via a povos ind├¡genas e tribais",
-      "C": "pre├ºos m├¡nimos agr├¡colas",
+      "A": "tributação rural",
+      "B": "consulta prévia a povos indígenas e tribais",
+      "C": "preços mínimos agrícolas",
       "D": "controle de pragas",
-      "E": "hor├írio de trabalho do recenseador"
+      "E": "horário de trabalho do recenseador"
     },
     "answer": "B",
-    "explanation": "Conven├º├úo 169 da OIT trata da consulta pr├®via, livre e informada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Convenção 169 da OIT trata da consulta prévia, livre e informada.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7P1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"PCTs / AIOs\", assinale a alternativa correta.",
     "options": {
-      "A": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "B": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "C": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
+      "A": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "B": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "C": "Produção de subsistência: É recenseável quando configura unidade de produção.",
       "D": "PCTs = Povos e Comunidades Tradicionais.",
-      "E": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras."
+      "E": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: PCTs = Povos e Comunidades Tradicionais.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7P2",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"PCTs / AIOs\", assinale a alternativa correta.",
     "options": {
-      "A": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "B": "Lista de endere├ºos: confirmar, incluir ou excluir conforme a realidade de campo.",
-      "C": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "D": "Pertencimento ├® por autodeclara├º├úo.",
-      "E": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias."
+      "A": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "B": "Lista de endereços: confirmar, incluir ou excluir conforme a realidade de campo.",
+      "C": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "D": "Pertencimento é por autodeclaração.",
+      "E": "Descritivo: ponto inicial, sequência do perímetro e referências."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Pertencimento ├® por autodeclara├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Pertencimento é por autodeclaração.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7R1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Sobre \"PCTs / AIOs\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "C": "Tema de alta prioridade. Cai conceito, autodeclara├º├úo e o que ├® AIO.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "C": "Tema de alta prioridade. Cai conceito, autodeclaração e o que é AIO.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "C",
-    "explanation": "Resumo correto: Tema de alta prioridade. Cai conceito, autodeclara├º├úo e o que ├® AIO.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Tema de alta prioridade. Cai conceito, autodeclaração e o que é AIO.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7A1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Como o tema \"PCTs / AIOs\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Quest├Áes conceituais curtas: sigla, autodeclara├º├úo, AIO.",
+      "A": "Questões conceituais curtas: sigla, autodeclaração, AIO.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico."
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Cobra apenas datas históricas sem relação com o conteúdo técnico."
     },
     "answer": "A",
-    "explanation": "Quest├Áes conceituais curtas: sigla, autodeclara├º├úo, AIO.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questões conceituais curtas: sigla, autodeclaração, AIO.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7M1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No contexto do Censo Agro, PCTs refere-se a:",
     "options": {
       "A": "Postos de Coleta Territoriais",
       "B": "Povos e Comunidades Tradicionais",
       "C": "Programas de Cadastro de Terras",
-      "D": "Planos Censit├írios de Trabalho",
-      "E": "Produtores com T├¡tulo de Terra"
+      "D": "Planos Censitários de Trabalho",
+      "E": "Produtores com Título de Terra"
     },
     "answer": "B",
     "explanation": "PCTs = Povos e Comunidades Tradicionais.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7M2",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
-    "stem": "A identifica├º├úo do pertencimento a Povos e Comunidades Tradicionais, para fins censit├írios, baseia-se em:",
+    "difficulty": "Média",
+    "stem": "A identificação do pertencimento a Povos e Comunidades Tradicionais, para fins censitários, baseia-se em:",
     "options": {
       "A": "laudo da FUNAI exclusivamente",
-      "B": "autodeclara├º├úo",
-      "C": "decis├úo judicial",
-      "D": "registro em cart├│rio",
-      "E": "indica├º├úo do prefeito"
+      "B": "autodeclaração",
+      "C": "decisão judicial",
+      "D": "registro em cartório",
+      "E": "indicação do prefeito"
     },
     "answer": "B",
-    "explanation": "O pertencimento ├® autodeclarat├│rio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O pertencimento é autodeclaratório.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7M3",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
-    "stem": "O guia-int├®rprete pode ser utilizado na coleta em PCTs para:",
+    "difficulty": "Média",
+    "stem": "O guia-intérprete pode ser utilizado na coleta em PCTs para:",
     "options": {
       "A": "substituir o recenseador na entrevista",
-      "B": "auxiliar a comunica├º├úo e o acesso culturalmente adequado",
-      "C": "alterar respostas do question├írio",
-      "D": "definir o geoc├│digo",
-      "E": "dispensar a autoriza├º├úo de entrada"
+      "B": "auxiliar a comunicação e o acesso culturalmente adequado",
+      "C": "alterar respostas do questionário",
+      "D": "definir o geocódigo",
+      "E": "dispensar a autorização de entrada"
     },
     "answer": "B",
-    "explanation": "Auxilia comunica├º├úo e media├º├úo cultural, sem substituir procedimentos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Auxilia comunicação e mediação cultural, sem substituir procedimentos.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7P3",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"PCTs / AIOs\", assinale a alternativa correta.",
     "options": {
-      "A": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
-      "B": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-      "C": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
-      "D": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "E": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas."
+      "A": "Período de referência: 01/01/2025 a 31/12/2025.",
+      "B": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+      "C": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
+      "D": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "E": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7P4",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"PCTs / AIOs\", assinale a alternativa correta.",
     "options": {
-      "A": "Data de refer├¬ncia: 31/12/2025.",
-      "B": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos).",
-      "C": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-      "D": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
-      "E": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias."
+      "A": "Data de referência: 31/12/2025.",
+      "B": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos).",
+      "C": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+      "D": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro).",
+      "E": "Descritivo: ponto inicial, sequência do perímetro e referências."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T7X1",
     "area": "Tecnicos",
     "topicId": "T7",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Sobre \"PCTs / AIOs\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Guia-int├®rprete pode auxiliar comunica├º├úo/acesso culturalmente adequado; n├úo substitui procedimentos nem altera respostas.",
-      "B": "Pertencimento ├® por autodeclara├º├úo.",
-      "C": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
+      "A": "Guia-intérprete pode auxiliar comunicação/acesso culturalmente adequado; não substitui procedimentos nem altera respostas.",
+      "B": "Pertencimento é por autodeclaração.",
+      "C": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
       "D": "PCTs = Povos e Comunidades Tradicionais.",
-      "E": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios."
+      "E": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8D1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "O descritivo do setor censit├írio ├® um instrumento que:",
+    "difficulty": "Difícil",
+    "stem": "O descritivo do setor censitário é um instrumento que:",
     "options": {
-      "A": "substitui o mapa e dispensa sua utiliza├º├úo",
-      "B": "descreve o per├¡metro e pontos de refer├¬ncia, auxiliando a identifica├º├úo dos limites do setor",
-      "C": "├® preenchido pelo produtor rural",
+      "A": "substitui o mapa e dispensa sua utilização",
+      "B": "descreve o perímetro e pontos de referência, auxiliando a identificação dos limites do setor",
+      "C": "é preenchido pelo produtor rural",
       "D": "serve apenas para setores urbanos",
-      "E": "cont├®m os microdados dos estabelecimentos"
+      "E": "contém os microdados dos estabelecimentos"
     },
     "answer": "B",
-    "explanation": "O descritivo detalha per├¡metro/limites e refer├¬ncias, complementando o mapa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O descritivo detalha perímetro/limites e referências, complementando o mapa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8D2",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No descritivo do setor, a identifica├º├úo do ponto inicial e da sequ├¬ncia do per├¡metro serve para:",
+    "difficulty": "Difícil",
+    "stem": "No descritivo do setor, a identificação do ponto inicial e da sequência do perímetro serve para:",
     "options": {
       "A": "cobrar taxa do informante",
       "B": "orientar o reconhecimento dos limites do setor em campo",
-      "C": "definir a renda do munic├¡pio",
+      "C": "definir a renda do município",
       "D": "substituir a entrevista",
       "E": "dispensar o mapa"
     },
     "answer": "B",
-    "explanation": "Ponto inicial e per├¡metro orientam o recenseador a reconhecer os limites do setor.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Ponto inicial e perímetro orientam o recenseador a reconhecer os limites do setor.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8G1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Errar convers├úo da escala (1:50.000 -> 500 m, n├úo 50 m).",
+      "A": "Errar conversão da escala (1:50.000 -> 500 m, não 50 m).",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Errar convers├úo da escala (1:50.000 -> 500 m, n├úo 50 m).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Errar conversão da escala (1:50.000 -> 500 m, não 50 m).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8G2",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Achar que GPS manda mais que per├¡metro oficial.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Achar que GPS manda mais que perímetro oficial.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Achar que GPS manda mais que per├¡metro oficial.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que GPS manda mais que perímetro oficial.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P5",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "B": "MME (Mapa Municipal Estat├¡stico): vis├úo geral do munic├¡pio; fica fixado no posto de coleta.",
-      "C": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "D": "Situa├º├úo Ôëá tipo (n├úo s├úo sin├┤nimos).",
-      "E": "Conven├º├úo 169 da OIT: consulta pr├®via, livre e informada (contexto de direitos)."
+      "A": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "B": "MME (Mapa Municipal Estatístico): visão geral do município; fica fixado no posto de coleta.",
+      "C": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "D": "Situação ≠ tipo (não são sinônimos).",
+      "E": "Convenção 169 da OIT: consulta prévia, livre e informada (contexto de direitos)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Descritivo: ponto inicial, sequência do perímetro e referências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P6",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "B": "Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.",
-      "C": "N├âO alterar per├¡metro do setor.",
-      "D": "Setor censit├írio = menor ├írea/unidade territorial de coleta; base do trabalho de campo.",
-      "E": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo."
+      "A": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "B": "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
+      "C": "NÃO alterar perímetro do setor.",
+      "D": "Setor censitário = menor área/unidade territorial de coleta; base do trabalho de campo.",
+      "E": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: N├âO alterar per├¡metro do setor.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: NÃO alterar perímetro do setor.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P7",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-      "B": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-      "C": "Confinamento/boitel: recense├ível para o respons├ível se os animais s├úo pr├│prios. S├│ servi├ºo para terceiros = n├úo ├® estabelecimento do boitel.",
-      "D": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
-      "E": "Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio."
+      "A": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+      "B": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+      "C": "Confinamento/boitel: recenseável para o responsável se os animais são próprios. Só serviço para terceiros = não é estabelecimento do boitel.",
+      "D": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
+      "E": "Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8E1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "F├ícil",
-    "stem": "Em um mapa com escala 1:50.000, 1 cent├¡metro no mapa corresponde a quantos metros no terreno?",
+    "difficulty": "Fácil",
+    "stem": "Em um mapa com escala 1:50.000, 1 centímetro no mapa corresponde a quantos metros no terreno?",
     "options": {
       "A": "50 m",
       "B": "500 m",
@@ -2139,286 +2139,286 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "1:50.000 significa 1 cm = 50.000 cm = 500 m.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8E2",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "F├ícil",
-    "stem": "A imagem de sat├®lite no trabalho de campo ajuda principalmente a:",
+    "difficulty": "Fácil",
+    "stem": "A imagem de satélite no trabalho de campo ajuda principalmente a:",
     "options": {
-      "A": "identificar forma, localiza├º├úo e refer├¬ncias do territ├│rio",
-      "B": "calcular automaticamente a produ├º├úo",
+      "A": "identificar forma, localização e referências do território",
+      "B": "calcular automaticamente a produção",
       "C": "substituir toda entrevista",
       "D": "definir o nome do produtor",
-      "E": "preencher o question├írio"
+      "E": "preencher o questionário"
     },
     "answer": "A",
-    "explanation": "Ajuda na orienta├º├úo espacial: forma, tamanho, localiza├º├úo, refer├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Ajuda na orientação espacial: forma, tamanho, localização, referências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "B": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "C": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-      "D": "Situa├º├úo Ôëá tipo (n├úo s├úo sin├┤nimos).",
-      "E": "Data de refer├¬ncia: 31/12/2025."
+      "A": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "B": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "C": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+      "D": "Situação ≠ tipo (não são sinônimos).",
+      "E": "Data de referência: 31/12/2025."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P2",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-      "B": "Data de refer├¬ncia: 31/12/2025.",
-      "C": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "D": "Produtor sem ├írea: produz sem ├írea pr├│pria delimitada do estabelecimento (ex.: mel sem ├írea, cria├º├úo em via p├║blica, extrativismo sem ├írea delimitada, arrendou toda a terra e saiu mas segue com produ├º├úo sem ├írea conform...",
+      "A": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+      "B": "Data de referência: 31/12/2025.",
+      "C": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "D": "Produtor sem área: produz sem área própria delimitada do estabelecimento (ex.: mel sem área, criação em via pública, extrativismo sem área delimitada, arrendou toda a terra e saiu mas segue com produção sem área conform...",
       "E": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8R1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "C": "Cai escala (conta) e conduta de campo (n├úo confiar s├│ no GPS, n├úo alterar per├¡metro).",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "C": "Cai escala (conta) e conduta de campo (não confiar só no GPS, não alterar perímetro).",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "C",
-    "explanation": "Resumo correto: Cai escala (conta) e conduta de campo (n├úo confiar s├│ no GPS, n├úo alterar per├¡metro).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai escala (conta) e conduta de campo (não confiar só no GPS, não alterar perímetro).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8A1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Navegação em campo (escala, legenda, satélite)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "C": "Conta de escala e situa├º├úo de navega├º├úo.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
+      "C": "Conta de escala e situação de navegação.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "C",
-    "explanation": "Conta de escala e situa├º├úo de navega├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conta de escala e situação de navegação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8M1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "Durante o deslocamento em campo, o recenseador percebe que o GPS indica um caminho que contradiz o mapa do setor e a descri├º├úo do per├¡metro. O procedimento correto ├®:",
+    "difficulty": "Média",
+    "stem": "Durante o deslocamento em campo, o recenseador percebe que o GPS indica um caminho que contradiz o mapa do setor e a descrição do perímetro. O procedimento correto é:",
     "options": {
-      "A": "confiar apenas no GPS, que ├® mais preciso",
-      "B": "alterar o per├¡metro do setor no DMC",
-      "C": "n├úo confiar apenas no GPS; utilizar mapa, descritivo e refer├¬ncias locais, seguindo o per├¡metro oficial",
-      "D": "desconsiderar o setor e passar para o pr├│ximo",
-      "E": "usar somente imagem de sat├®lite e ignorar o descritivo"
+      "A": "confiar apenas no GPS, que é mais preciso",
+      "B": "alterar o perímetro do setor no DMC",
+      "C": "não confiar apenas no GPS; utilizar mapa, descritivo e referências locais, seguindo o perímetro oficial",
+      "D": "desconsiderar o setor e passar para o próximo",
+      "E": "usar somente imagem de satélite e ignorar o descritivo"
     },
     "answer": "C",
-    "explanation": "N├úo confiar s├│ no GPS nem alterar o per├¡metro. Usar mapa, descritivo e refer├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Não confiar só no GPS nem alterar o perímetro. Usar mapa, descritivo e referências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8M2",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "A legenda de um mapa censit├írio serve para:",
+    "difficulty": "Média",
+    "stem": "A legenda de um mapa censitário serve para:",
     "options": {
-      "A": "decorar o mapa sem fun├º├úo pr├ítica",
-      "B": "explicar os s├¡mbolos e conven├º├Áes usados na representa├º├úo",
+      "A": "decorar o mapa sem função prática",
+      "B": "explicar os símbolos e convenções usados na representação",
       "C": "alterar os limites do setor",
       "D": "indicar o nome do recenseador",
       "E": "substituir a escala"
     },
     "answer": "B",
-    "explanation": "Legenda explica s├¡mbolos/cores/linhas usados no mapa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Legenda explica símbolos/cores/linhas usados no mapa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P3",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "B": "Legenda: explica s├¡mbolos/cores/linhas do mapa.",
-      "C": "Estrutura permanente: Sede e SES (Superintend├¬ncias Estaduais) + ag├¬ncias.",
-      "D": "5.569 munic├¡pios.",
-      "E": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos)."
+      "A": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "B": "Legenda: explica símbolos/cores/linhas do mapa.",
+      "C": "Estrutura permanente: Sede e SES (Superintendências Estaduais) + agências.",
+      "D": "5.569 municípios.",
+      "E": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Legenda: explica s├¡mbolos/cores/linhas do mapa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Legenda: explica símbolos/cores/linhas do mapa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8P4",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa correta.",
     "options": {
-      "A": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "B": "Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.",
-      "C": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
-      "D": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "E": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado."
+      "A": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "B": "Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.",
+      "C": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
+      "D": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "E": "Estabelecimento novo ou sem produção no período: deve ser recenseado."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T8X1",
     "area": "Tecnicos",
     "topicId": "T8",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Navega├º├úo em campo (escala, legenda, sat├®lite)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Navegação em campo (escala, legenda, satélite)\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
-      "B": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "C": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "D": "Legenda: explica s├¡mbolos/cores/linhas do mapa.",
-      "E": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias."
+      "B": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "C": "Florestal/silvicultura = produção/exploração florestal.",
+      "D": "Legenda: explica símbolos/cores/linhas do mapa.",
+      "E": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Florestal/silvicultura = produção/exploração florestal.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9D1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "Sobre o hist├│rico dos Censos Agropecu├írios no Brasil, ├® correto afirmar que:",
+    "difficulty": "Difícil",
+    "stem": "Sobre o histórico dos Censos Agropecuários no Brasil, é correto afirmar que:",
     "options": {
-      "A": "o primeiro ocorreu em 1940 e sempre foi decenal sem interrup├º├Áes",
-      "B": "o primeiro foi em 1920; houve edi├º├Áes decenais at├® 1970, depois intervalos menores, com exce├º├Áes como a n├úo realiza├º├úo em 1990",
-      "C": "o IBGE realizou o primeiro censo agro em 1920, antes mesmo de sua cria├º├úo",
+      "A": "o primeiro ocorreu em 1940 e sempre foi decenal sem interrupções",
+      "B": "o primeiro foi em 1920; houve edições decenais até 1970, depois intervalos menores, com exceções como a não realização em 1990",
+      "C": "o IBGE realizou o primeiro censo agro em 1920, antes mesmo de sua criação",
       "D": "os censos agro ocorreram apenas em 2006 e 2017",
-      "E": "n├úo houve censo agropecu├írio entre 1970 e 2006"
+      "E": "não houve censo agropecuário entre 1970 e 2006"
     },
     "answer": "B",
-    "explanation": "Primeiro em 1920. Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). IBGE foi criado em 1936.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Primeiro em 1920. Decenais até 1970; depois 5 em 5 (com exceções). IBGE foi criado em 1936.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9G1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Confundir data de refer├¬ncia (31/12/2025) com per├¡odo de refer├¬ncia (ano de 2025).",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Confundir data de referência (31/12/2025) com período de referência (ano de 2025).",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confundir data de refer├¬ncia (31/12/2025) com per├¡odo de refer├¬ncia (ano de 2025).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir data de referência (31/12/2025) com período de referência (ano de 2025).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9G2",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Achar que foi todo ano sem falhas (1990 n├úo houve).",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Achar que foi todo ano sem falhas (1990 não houve).",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Achar que foi todo ano sem falhas (1990 n├úo houve).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que foi todo ano sem falhas (1990 não houve).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P5",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "B": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
+      "A": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "B": "Subdistritos: cerca de 645 (referência operacional).",
       "C": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "D": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "E": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites."
+      "D": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "E": "Descritivo do setor: descreve perímetro e referências para reconhecer limites."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P6",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "B": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila.",
-      "C": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "D": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "E": "Geoc├│digo do setor (ordem): UF + Munic├¡pio + Distrito + Subdistrito + Setor."
+      "A": "Abrangência nacional: todos os municípios.",
+      "B": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila.",
+      "C": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "D": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "E": "Geocódigo do setor (ordem): UF + Município + Distrito + Subdistrito + Setor."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Abrang├¬ncia nacional: todos os munic├¡pios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Abrangência nacional: todos os municípios.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P7",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.",
-      "B": "Endere├ºo rural sem rua/n├║mero: usar elementos dispon├¡veis (localidade, refer├¬ncia, coordenadas conforme procedimento) sem identificar pessoas.",
-      "C": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
-      "D": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
-      "E": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias."
+      "A": "Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.",
+      "B": "Endereço rural sem rua/número: usar elementos disponíveis (localidade, referência, coordenadas conforme procedimento) sem identificar pessoas.",
+      "C": "Produção de subsistência: É recenseável quando configura unidade de produção.",
+      "D": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
+      "E": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Objetivo: retratar estrutura/produ├º├úo agropecu├íria, florestal e aqu├¡cola para pol├¡ticas p├║blicas e conhecimento da realidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9E1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "F├ícil",
-    "stem": "O 12┬║ Censo Agropecu├írio, Florestal e Aqu├¡cola tem como data de refer├¬ncia:",
+    "difficulty": "Fácil",
+    "stem": "O 12º Censo Agropecuário, Florestal e Aquícola tem como data de referência:",
     "options": {
       "A": "31/12/2024",
       "B": "01/01/2025",
@@ -2427,15 +2427,15 @@ const QUESTION_BANK = [
       "E": "01/01/2027"
     },
     "answer": "C",
-    "explanation": "Data de refer├¬ncia: 31/12/2025.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Data de referência: 31/12/2025.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9E2",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "F├ícil",
-    "stem": "O primeiro Censo Agropecu├írio no Brasil foi realizado em:",
+    "difficulty": "Fácil",
+    "stem": "O primeiro Censo Agropecuário no Brasil foi realizado em:",
     "options": {
       "A": "1872",
       "B": "1920",
@@ -2445,82 +2445,82 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "Primeiro Censo Agro: 1920.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "B": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "C": "Data de refer├¬ncia: 31/12/2025.",
-      "D": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-      "E": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila."
+      "A": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "B": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "C": "Data de referência: 31/12/2025.",
+      "D": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+      "E": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Data de refer├¬ncia: 31/12/2025.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Data de referência: 31/12/2025.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P2",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
-      "B": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
-      "C": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-      "D": "Estrutura tempor├íria: montada para a opera├º├úo (postos, coordena├º├Áes, cargos tempor├írios).",
-      "E": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania."
+      "A": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
+      "B": "Período de referência: 01/01/2025 a 31/12/2025.",
+      "C": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+      "D": "Estrutura temporária: montada para a operação (postos, coordenações, cargos temporários).",
+      "E": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Período de referência: 01/01/2025 a 31/12/2025.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9R1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "D": "Quest├Áes f├íceis de garantir se voc├¬ decorar datas/objetivos.",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "D": "Questões fáceis de garantir se você decorar datas/objetivos.",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Quest├Áes f├íceis de garantir se voc├¬ decorar datas/objetivos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Questões fáceis de garantir se você decorar datas/objetivos.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9A1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"12º Censo (objetivos, histórico, abrangência)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Data/per├¡odo de refer├¬ncia e hist├│rico (primeiro censo/IBGE).",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Data/período de referência e histórico (primeiro censo/IBGE).",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "C",
-    "explanation": "Data/per├¡odo de refer├¬ncia e hist├│rico (primeiro censo/IBGE).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Data/período de referência e histórico (primeiro censo/IBGE).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9M1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "O per├¡odo de refer├¬ncia do 12┬║ Censo Agropecu├írio (para dados de produ├º├úo, por exemplo) ├®:",
+    "difficulty": "Média",
+    "stem": "O período de referência do 12º Censo Agropecuário (para dados de produção, por exemplo) é:",
     "options": {
       "A": "01/01/2024 a 31/12/2024",
       "B": "01/01/2025 a 31/12/2025",
@@ -2529,134 +2529,134 @@ const QUESTION_BANK = [
       "E": "31/12/2025 apenas"
     },
     "answer": "B",
-    "explanation": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Período de referência: 01/01/2025 a 31/12/2025.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9M2",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "O Censo Agropecu├írio investiga estabelecimentos em todo o territ├│rio nacional. Isso significa que sua abrang├¬ncia ├®:",
+    "difficulty": "Média",
+    "stem": "O Censo Agropecuário investiga estabelecimentos em todo o território nacional. Isso significa que sua abrangência é:",
     "options": {
       "A": "apenas em capitais",
-      "B": "apenas em ├íreas rurais de alguns estados",
-      "C": "municipal, alcan├ºando todos os munic├¡pios",
-      "D": "restrita ├á Regi├úo Sudeste",
-      "E": "somente onde h├í produ├º├úo de gr├úos"
+      "B": "apenas em áreas rurais de alguns estados",
+      "C": "municipal, alcançando todos os municípios",
+      "D": "restrita à Região Sudeste",
+      "E": "somente onde há produção de grãos"
     },
     "answer": "C",
-    "explanation": "Abrang├¬ncia nacional, alcan├ºando todos os munic├¡pios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Abrangência nacional, alcançando todos os municípios.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P3",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila.",
-      "B": "Mapa do setor: representa├º├úo gr├ífica do setor; verso com descri├º├úo/per├¡metro. N├úo alterar per├¡metro.",
-      "C": "Arrendamento: ├írea arrendada explorada pelo arrendat├írio com meios pr├│prios = estabelecimento separado do arrendat├írio.",
-      "D": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
+      "A": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila.",
+      "B": "Mapa do setor: representação gráfica do setor; verso com descrição/perímetro. Não alterar perímetro.",
+      "C": "Arrendamento: área arrendada explorada pelo arrendatário com meios próprios = estabelecimento separado do arrendatário.",
+      "D": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
       "E": "Primeiro Censo Agro: 1920. IBGE criado em 1936."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9P4",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.",
+      "A": "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
       "B": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "C": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias.",
-      "D": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-      "E": "5.569 munic├¡pios."
+      "C": "Descritivo: ponto inicial, sequência do perímetro e referências.",
+      "D": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+      "E": "5.569 municípios."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T9X1",
     "area": "Tecnicos",
     "topicId": "T9",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"12┬║ Censo (objetivos, hist├│rico, abrang├¬ncia)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"12º Censo (objetivos, histórico, abrangência)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025.",
+      "A": "Período de referência: 01/01/2025 a 31/12/2025.",
       "B": "Brasil: 26 estados + DF = 27 UFs.",
       "C": "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "D": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "E": "Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve."
+      "D": "Abrangência nacional: todos os municípios.",
+      "E": "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Brasil: 26 estados + DF = 27 UFs.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Brasil: 26 estados + DF = 27 UFs.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10D1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "Dif├¡cil",
-    "stem": "Os distritos, na divis├úo pol├¡tico-administrativa brasileira, s├úo criados por:",
+    "difficulty": "Difícil",
+    "stem": "Os distritos, na divisão político-administrativa brasileira, são criados por:",
     "options": {
       "A": "lei federal",
-      "B": "lei municipal, conforme legisla├º├úo estadual",
+      "B": "lei municipal, conforme legislação estadual",
       "C": "decreto do IBGE",
       "D": "portaria do recenseador",
-      "E": "resolu├º├úo do CNQ"
+      "E": "resolução do CNQ"
     },
     "answer": "B",
-    "explanation": "Distritos s├úo criados por lei municipal, sem autonomia pol├¡tica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Distritos são criados por lei municipal, sem autonomia política.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10G1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Confundir 27 UFs com 27 estados (s├úo 26 estados + DF).",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Confundir 27 UFs com 27 estados (são 26 estados + DF).",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Confundir 27 UFs com 27 estados (s├úo 26 estados + DF).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir 27 UFs com 27 estados (são 26 estados + DF).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10G2",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "C": "Achar que distrito tem autonomia pol├¡tica.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "C": "Achar que distrito tem autonomia política.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Achar que distrito tem autonomia pol├¡tica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que distrito tem autonomia política.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10E1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "F├ícil",
-    "stem": "O Brasil possui quantos munic├¡pios, segundo a refer├¬ncia usada na opera├º├úo censit├íria?",
+    "difficulty": "Fácil",
+    "stem": "O Brasil possui quantos municípios, segundo a referência usada na operação censitária?",
     "options": {
       "A": "5.570",
       "B": "5.568",
@@ -2665,1358 +2665,1358 @@ const QUESTION_BANK = [
       "E": "5.465"
     },
     "answer": "C",
-    "explanation": "S├úo 5.569 munic├¡pios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "São 5.569 municípios.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10P1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa correta.",
     "options": {
-      "A": "Sigilo estat├¡stico: proibido identificar pessoas nos componentes do endere├ºo (nome no complemento/refer├¬ncia etc.).",
+      "A": "Sigilo estatístico: proibido identificar pessoas nos componentes do endereço (nome no complemento/referência etc.).",
       "B": "Brasil: 26 estados + DF = 27 UFs.",
-      "C": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "D": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "E": "Per├¡odo de refer├¬ncia: 01/01/2025 a 31/12/2025."
+      "C": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "D": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "E": "Período de referência: 01/01/2025 a 31/12/2025."
     },
     "answer": "B",
     "explanation": "Conforme a apostila: Brasil: 26 estados + DF = 27 UFs.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10P2",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa correta.",
     "options": {
-      "A": "GPS no DMC ajuda localiza├º├úo; coordenadas identificam pontos.",
-      "B": "5.569 munic├¡pios.",
-      "C": "Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.",
-      "D": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "E": "566 ag├¬ncias."
+      "A": "GPS no DMC ajuda localização; coordenadas identificam pontos.",
+      "B": "5.569 municípios.",
+      "C": "Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.",
+      "D": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "E": "566 agências."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: 5.569 munic├¡pios.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: 5.569 municípios.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10R1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Divisão político-administrativa\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "D": "Memorizar n├║meros que caem direto.",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "D": "Memorizar números que caem direto.",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Memorizar n├║meros que caem direto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Memorizar números que caem direto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10A1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Divis├úo pol├¡tico-administrativa\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Divisão político-administrativa\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Quest├úo direta de n├║mero/conceito.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Questão direta de número/conceito.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "A",
-    "explanation": "Quest├úo direta de n├║mero/conceito.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questão direta de número/conceito.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10M1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "A divis├úo pol├¡tico-administrativa do Brasil compreende:",
+    "difficulty": "Média",
+    "stem": "A divisão político-administrativa do Brasil compreende:",
     "options": {
       "A": "26 estados e 1 Distrito Federal",
       "B": "27 estados, incluindo o Distrito Federal",
-      "C": "25 estados e 2 territ├│rios federais",
+      "C": "25 estados e 2 territórios federais",
       "D": "26 estados, sem Distrito Federal",
-      "E": "24 estados e 3 territ├│rios"
+      "E": "24 estados e 3 territórios"
     },
     "answer": "A",
     "explanation": "26 estados + DF (27 UFs).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10M2",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "O Distrito Federal, na divis├úo pol├¡tico-administrativa, possui situa├º├úo especial porque:",
+    "difficulty": "Média",
+    "stem": "O Distrito Federal, na divisão político-administrativa, possui situação especial porque:",
     "options": {
-      "A": "├® um munic├¡pio agr├¡cola",
-      "B": "n├úo ├® estado nem munic├¡pio, mas UF com caracter├¡sticas pr├│prias",
-      "C": "n├úo participa do Censo Agro",
-      "D": "├® dividido em munic├¡pios",
-      "E": "├® subordinado a Goi├ís"
+      "A": "é um município agrícola",
+      "B": "não é estado nem município, mas UF com características próprias",
+      "C": "não participa do Censo Agro",
+      "D": "é dividido em municípios",
+      "E": "é subordinado a Goiás"
     },
     "answer": "B",
-    "explanation": "DF ├® UF com natureza jur├¡dica pr├│pria.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "DF é UF com natureza jurídica própria.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10P3",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa correta.",
     "options": {
-      "A": "Explora├º├úo comunit├íria coletiva (todos trabalham juntos, sem divis├úo): 1 question├írio.",
-      "B": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "C": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "D": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "E": "Guia-int├®rprete pode auxiliar comunica├º├úo/acesso culturalmente adequado; n├úo substitui procedimentos nem altera respostas."
+      "A": "Exploração comunitária coletiva (todos trabalham juntos, sem divisão): 1 questionário.",
+      "B": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "C": "Florestal/silvicultura = produção/exploração florestal.",
+      "D": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "E": "Guia-intérprete pode auxiliar comunicação/acesso culturalmente adequado; não substitui procedimentos nem altera respostas."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10P4",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Divisão político-administrativa\", assinale a alternativa correta.",
     "options": {
-      "A": "Componentes: logradouro, localidade, CEP, n├║mero, modificador, complemento, ponto de refer├¬ncia (entre outros previstos).",
-      "B": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-      "C": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "D": "Agropecu├íria = agricultura + pecu├íria.",
-      "E": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor)."
+      "A": "Componentes: logradouro, localidade, CEP, número, modificador, complemento, ponto de referência (entre outros previstos).",
+      "B": "Subdistritos: cerca de 645 (referência operacional).",
+      "C": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "D": "Agropecuária = agricultura + pecuária.",
+      "E": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Subdistritos: cerca de 645 (referência operacional).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T10X1",
     "area": "Tecnicos",
     "topicId": "T10",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Divis├úo pol├¡tico-administrativa\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Divisão político-administrativa\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Brasil: 26 estados + DF = 27 UFs.",
-      "B": "Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.",
-      "C": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica.",
-      "D": "Subdistritos: cerca de 645 (refer├¬ncia operacional).",
-      "E": "5.569 munic├¡pios."
+      "B": "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
+      "C": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política.",
+      "D": "Subdistritos: cerca de 645 (referência operacional).",
+      "E": "5.569 municípios."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11D1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "Dif├¡cil",
-    "stem": "A frase que melhor expressa a miss├úo do IBGE ├® retratar o Brasil com informa├º├Áes necess├írias ao conhecimento da sua realidade e ao:",
+    "difficulty": "Difícil",
+    "stem": "A frase que melhor expressa a missão do IBGE é retratar o Brasil com informações necessárias ao conhecimento da sua realidade e ao:",
     "options": {
-      "A": "controle tribut├írio federal",
-      "B": "exerc├¡cio da cidadania",
-      "C": "aumento da produ├º├úo agr├¡cola",
+      "A": "controle tributário federal",
+      "B": "exercício da cidadania",
+      "C": "aumento da produção agrícola",
       "D": "planejamento militar",
-      "E": "cadastro de im├│veis rurais"
+      "E": "cadastro de imóveis rurais"
     },
     "answer": "B",
-    "explanation": "... e ao exerc├¡cio da cidadania.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "... e ao exercício da cidadania.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11G1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"O IBGE (missão, rede 27/566)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Trocar a miss├úo por 'fiscalizar' ou 'controlar pre├ºos'."
+      "E": "Trocar a missão por 'fiscalizar' ou 'controlar preços'."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Trocar a miss├úo por 'fiscalizar' ou 'controlar pre├ºos'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Trocar a missão por 'fiscalizar' ou 'controlar preços'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11G2",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"O IBGE (missão, rede 27/566)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Confundir 27 SES com 27 ag├¬ncias."
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Confundir 27 SES com 27 agências."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Confundir 27 SES com 27 ag├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir 27 SES com 27 agências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11E1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "F├ícil",
-    "stem": "A rede do IBGE conta com Superintend├¬ncias Estaduais (SES) e ag├¬ncias. Os n├║meros de refer├¬ncia s├úo:",
+    "difficulty": "Fácil",
+    "stem": "A rede do IBGE conta com Superintendências Estaduais (SES) e agências. Os números de referência são:",
     "options": {
-      "A": "26 SES e 500 ag├¬ncias",
-      "B": "27 SES (26 capitais + DF) e 566 ag├¬ncias",
-      "C": "27 SES e 645 ag├¬ncias",
-      "D": "1 SES por regi├úo e 5.569 ag├¬ncias",
-      "E": "10 SES e 566 ag├¬ncias"
+      "A": "26 SES e 500 agências",
+      "B": "27 SES (26 capitais + DF) e 566 agências",
+      "C": "27 SES e 645 agências",
+      "D": "1 SES por região e 5.569 agências",
+      "E": "10 SES e 566 agências"
     },
     "answer": "B",
-    "explanation": "27 SES (26 capitais + DF) e 566 ag├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "27 SES (26 capitais + DF) e 566 agências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11P1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"O IBGE (missão, rede 27/566)\", assinale a alternativa correta.",
     "options": {
-      "A": "Decenais at├® 1970; depois 5 em 5 (com exce├º├Áes). 1990 n├úo houve.",
-      "B": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "C": "Agropecu├íria = agricultura + pecu├íria.",
+      "A": "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
+      "B": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "C": "Agropecuária = agricultura + pecuária.",
       "D": "Posto de coleta: base operacional da equipe de campo.",
-      "E": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios."
+      "E": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11P2",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"O IBGE (missão, rede 27/566)\", assinale a alternativa correta.",
     "options": {
-      "A": "27 Superintend├¬ncias Estaduais (SES): 26 capitais + DF.",
+      "A": "27 Superintendências Estaduais (SES): 26 capitais + DF.",
       "B": "Posto de coleta: base operacional da equipe de campo.",
-      "C": "Horticultura/floricultura: recense├ível quando produ├º├úo organizada.",
-      "D": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias.",
-      "E": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal."
+      "C": "Horticultura/floricultura: recenseável quando produção organizada.",
+      "D": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências.",
+      "E": "Florestal/silvicultura = produção/exploração florestal."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: 27 Superintend├¬ncias Estaduais (SES): 26 capitais + DF.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: 27 Superintendências Estaduais (SES): 26 capitais + DF.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11R1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"O IBGE (missão, rede 27/566)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Mais uma quest├úo f├ícil de 'decoreba ├║til'."
+      "A": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Mais uma questão fácil de 'decoreba útil'."
     },
     "answer": "E",
-    "explanation": "Resumo correto: Mais uma quest├úo f├ícil de 'decoreba ├║til'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Mais uma questão fácil de 'decoreba útil'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11A1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"O IBGE (miss├úo, rede 27/566)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"O IBGE (missão, rede 27/566)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Literalidade: miss├úo pode vir quase id├¬ntica.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "C": "Literalidade: missão pode vir quase idêntica.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "C",
-    "explanation": "Literalidade: miss├úo pode vir quase id├¬ntica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Literalidade: missão pode vir quase idêntica.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11M1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "M├®dia",
-    "stem": "A miss├úo institucional do IBGE est├í relacionada a:",
+    "difficulty": "Média",
+    "stem": "A missão institucional do IBGE está relacionada a:",
     "options": {
-      "A": "fiscalizar a produ├º├úo agropecu├íria brasileira",
-      "B": "retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania",
-      "C": "executar pol├¡ticas agr├¡colas do governo federal",
+      "A": "fiscalizar a produção agropecuária brasileira",
+      "B": "retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania",
+      "C": "executar políticas agrícolas do governo federal",
       "D": "realizar apenas a contagem populacional",
-      "E": "controlar pre├ºos de produtos agropecu├írios"
+      "E": "controlar preços de produtos agropecuários"
     },
     "answer": "B",
-    "explanation": "Miss├úo: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento da realidade e ao exerc├¡cio da cidadania.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Missão: retratar o Brasil com informações necessárias ao conhecimento da realidade e ao exercício da cidadania.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11M2",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "M├®dia",
-    "stem": "As ag├¬ncias do IBGE t├¬m papel importante porque:",
+    "difficulty": "Média",
+    "stem": "As agências do IBGE têm papel importante porque:",
     "options": {
-      "A": "apenas vendem publica├º├Áes",
-      "B": "apoiam a presen├ºa institucional e operacional do IBGE nos munic├¡pios",
-      "C": "substituem as SES em todas as fun├º├Áes legais",
-      "D": "realizam somente pesquisas agr├¡colas",
-      "E": "s├úo tempor├írias apenas no Censo"
+      "A": "apenas vendem publicações",
+      "B": "apoiam a presença institucional e operacional do IBGE nos municípios",
+      "C": "substituem as SES em todas as funções legais",
+      "D": "realizam somente pesquisas agrícolas",
+      "E": "são temporárias apenas no Censo"
     },
     "answer": "B",
-    "explanation": "Ag├¬ncias d├úo capilaridade ├á rede do IBGE.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Agências dão capilaridade à rede do IBGE.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11P3",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"O IBGE (missão, rede 27/566)\", assinale a alternativa correta.",
     "options": {
-      "A": "Abrang├¬ncia nacional: todos os munic├¡pios.",
-      "B": "Aquicultura (cria├º├úo de peixes/camar├Áes em tanques/viveiros): recense├ível.",
+      "A": "Abrangência nacional: todos os municípios.",
+      "B": "Aquicultura (criação de peixes/camarões em tanques/viveiros): recenseável.",
       "C": "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "D": "Produ├º├úo de subsist├¬ncia: ├ë recense├ível quando configura unidade de produ├º├úo.",
-      "E": "566 ag├¬ncias."
+      "D": "Produção de subsistência: É recenseável quando configura unidade de produção.",
+      "E": "566 agências."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: 566 ag├¬ncias.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: 566 agências.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T11X1",
     "area": "Tecnicos",
     "topicId": "T11",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"O IBGE (miss├úo, rede 27/566)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"O IBGE (missão, rede 27/566)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Miss├úo do IBGE: retratar o Brasil com informa├º├Áes necess├írias ao conhecimento de sua realidade e ao exerc├¡cio da cidadania.",
-      "B": "Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.",
+      "A": "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
+      "B": "Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.",
       "C": "Item correto do tema.",
-      "D": "566 ag├¬ncias.",
-      "E": "27 Superintend├¬ncias Estaduais (SES): 26 capitais + DF."
+      "D": "566 agências.",
+      "E": "27 Superintendências Estaduais (SES): 26 capitais + DF."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Imagem de sat├®lite: ajuda a ver forma, tamanho, localiza├º├úo e refer├¬ncias.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Imagem de satélite: ajuda a ver forma, tamanho, localização e referências.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12D1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "Dif├¡cil",
-    "stem": "Um apicultor mant├®m colmeias em ├íreas de terceiros, sem deter ├írea pr├│pria para a explora├º├úo, deslocando as colmeias conforme a flora├º├úo. No Censo Agro, ele deve ser tratado como:",
+    "difficulty": "Difícil",
+    "stem": "Um apicultor mantém colmeias em áreas de terceiros, sem deter área própria para a exploração, deslocando as colmeias conforme a floração. No Censo Agro, ele deve ser tratado como:",
     "options": {
-      "A": "n├úo recense├ível, por n├úo ter terra",
-      "B": "produtor sem ├írea",
-      "C": "empregado do propriet├írio da terra",
+      "A": "não recenseável, por não ter terra",
+      "B": "produtor sem área",
+      "C": "empregado do proprietário da terra",
       "D": "estabelecimento misto",
-      "E": "situa├º├úo especial de arrendamento"
+      "E": "situação especial de arrendamento"
     },
     "answer": "B",
-    "explanation": "Apicultor sem ├írea pr├│pria ├® produtor sem ├írea.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Apicultor sem área própria é produtor sem área.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12G1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Produtores sem ├írea\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Produtores sem área\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Achar que sem terra = n├úo recense├ível (pode ser produtor sem ├írea).",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Achar que sem terra = não recenseável (pode ser produtor sem área).",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Achar que sem terra = n├úo recense├ível (pode ser produtor sem ├írea).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que sem terra = não recenseável (pode ser produtor sem área).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12E1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "F├ícil",
-    "stem": "Quem cria animais em via p├║blica sem ├írea pr├│pria pode ser enquadrado como:",
+    "difficulty": "Fácil",
+    "stem": "Quem cria animais em via pública sem área própria pode ser enquadrado como:",
     "options": {
-      "A": "n├úo recense├ível",
-      "B": "produtor sem ├írea",
-      "C": "funcion├írio p├║blico",
-      "D": "arrendat├írio",
-      "E": "ind├║stria"
+      "A": "não recenseável",
+      "B": "produtor sem área",
+      "C": "funcionário público",
+      "D": "arrendatário",
+      "E": "indústria"
     },
     "answer": "B",
-    "explanation": "Caso t├¡pico de produtor sem ├írea.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Caso típico de produtor sem área.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12P1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Produtores sem ├írea\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Produtores sem área\", assinale a alternativa correta.",
     "options": {
-      "A": "5.569 munic├¡pios.",
-      "B": "Defini├º├úo independe de: tamanho da ├írea, forma jur├¡dica, localiza├º├úo (urbana/rural) e valor da produ├º├úo.",
-      "C": "Ponto de refer├¬ncia ajuda a localizar, mas N├âO pode identificar pessoas.",
-      "D": "Produtor sem ├írea: produz sem ├írea pr├│pria delimitada do estabelecimento (ex.: mel sem ├írea, cria├º├úo em via p├║blica, extrativismo sem ├írea delimitada, arrendou toda a terra e saiu mas segue com produ├º├úo sem ├írea conform...",
-      "E": "Aglomerado rural: domic├¡lios distantes entre si at├® 50 m e o conjunto a mais de 1 km da cidade/vila."
+      "A": "5.569 municípios.",
+      "B": "Definição independe de: tamanho da área, forma jurídica, localização (urbana/rural) e valor da produção.",
+      "C": "Ponto de referência ajuda a localizar, mas NÃO pode identificar pessoas.",
+      "D": "Produtor sem área: produz sem área própria delimitada do estabelecimento (ex.: mel sem área, criação em via pública, extrativismo sem área delimitada, arrendou toda a terra e saiu mas segue com produção sem área conform...",
+      "E": "Aglomerado rural: domicílios distantes entre si até 50 m e o conjunto a mais de 1 km da cidade/vila."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Produtor sem ├írea: produz sem ├írea pr├│pria delimitada do estabelecimento (ex.: mel sem ├írea, cria├º├úo em via p├║blica, extrativismo sem ├írea delimitada, arrendou toda a terra e saiu mas segue com produ├º├úo sem ├írea conform...",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Produtor sem área: produz sem área própria delimitada do estabelecimento (ex.: mel sem área, criação em via pública, extrativismo sem área delimitada, arrendou toda a terra e saiu mas segue com produção sem área conform...",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12P2",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Produtores sem ├írea\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Produtores sem área\", assinale a alternativa correta.",
     "options": {
-      "A": "Apicultor com colmeias em ├íreas de terceiros, sem ├írea pr├│pria: produtor sem ├írea.",
-      "B": "Recenseador se reporta diretamente ao ACS (Agente Censit├írio Supervisor).",
-      "C": "Lavoura tempor├íria: ciclo curto, precisa replantio (milho, feij├úo). Lavoura permanente: dura v├írios anos (caf├®, cacau, fruta).",
-      "D": "Estabelecimento em mais de um munic├¡pio: prevalece a SEDE; sem sede, local com maior parte das terras.",
-      "E": "Distritos: criados por lei municipal (conforme legisla├º├úo estadual), sem autonomia pol├¡tica."
+      "A": "Apicultor com colmeias em áreas de terceiros, sem área própria: produtor sem área.",
+      "B": "Recenseador se reporta diretamente ao ACS (Agente Censitário Supervisor).",
+      "C": "Lavoura temporária: ciclo curto, precisa replantio (milho, feijão). Lavoura permanente: dura vários anos (café, cacau, fruta).",
+      "D": "Estabelecimento em mais de um município: prevalece a SEDE; sem sede, local com maior parte das terras.",
+      "E": "Distritos: criados por lei municipal (conforme legislação estadual), sem autonomia política."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Apicultor com colmeias em ├íreas de terceiros, sem ├írea pr├│pria: produtor sem ├írea.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Apicultor com colmeias em áreas de terceiros, sem área própria: produtor sem área.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12R1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Produtores sem ├írea\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Produtores sem área\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Cai em cen├írio pr├ítico.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio."
+      "A": "Cai em cenário prático.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário."
     },
     "answer": "A",
-    "explanation": "Resumo correto: Cai em cen├írio pr├ítico.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai em cenário prático.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12A1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Produtores sem ├írea\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Produtores sem área\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "B": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "B": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Cen├írio: 'onde enquadrar?'."
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Cenário: 'onde enquadrar?'."
     },
     "answer": "E",
-    "explanation": "Cen├írio: 'onde enquadrar?'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Cenário: 'onde enquadrar?'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T12M1",
     "area": "Tecnicos",
     "topicId": "T12",
-    "difficulty": "M├®dia",
-    "stem": "├ë considerado produtor sem ├írea, para fins do Censo Agro:",
+    "difficulty": "Média",
+    "stem": "É considerado produtor sem área, para fins do Censo Agro:",
     "options": {
-      "A": "propriet├írio de fazenda que reside na cidade",
-      "B": "pessoa que cria animais em via p├║blica ou produz mel sem ├írea pr├│pria de estabelecimento",
+      "A": "proprietário de fazenda que reside na cidade",
+      "B": "pessoa que cria animais em via pública ou produz mel sem área própria de estabelecimento",
       "C": "agricultor familiar com menos de 1 hectare",
-      "D": "arrendat├írio de terras",
+      "D": "arrendatário de terras",
       "E": "produtor que deixou a terra em pousio"
     },
     "answer": "B",
-    "explanation": "Produtor sem ├írea inclui casos como mel sem ├írea pr├│pria, animais em via p├║blica, extrativismo sem ├írea delimitada etc.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Produtor sem área inclui casos como mel sem área própria, animais em via pública, extrativismo sem área delimitada etc.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13D1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "Dif├¡cil",
-    "stem": "A latitude 0┬░ corresponde a:",
+    "difficulty": "Difícil",
+    "stem": "A latitude 0° corresponde a:",
     "options": {
       "A": "Meridiano de Greenwich",
       "B": "Linha do Equador",
-      "C": "Tr├│pico de Capric├│rnio",
-      "D": "C├¡rculo Polar ├ürtico",
-      "E": "Tr├│pico de C├óncer"
+      "C": "Trópico de Capricórnio",
+      "D": "Círculo Polar Ártico",
+      "E": "Trópico de Câncer"
     },
     "answer": "B",
-    "explanation": "Latitude 0┬░ ├® a Linha do Equador; longitude 0┬░ ├® Greenwich.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Latitude 0° é a Linha do Equador; longitude 0° é Greenwich.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13G1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Coordenadas Geogr├íficas\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Coordenadas Geográficas\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Inverter faixas (latitude 180┬░ / longitude 90┬░) ÔÇö errado.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Inverter faixas (latitude 180° / longitude 90°) — errado.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Inverter faixas (latitude 180┬░ / longitude 90┬░) ÔÇö errado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Inverter faixas (latitude 180° / longitude 90°) — errado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13E1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "F├ícil",
-    "stem": "As coordenadas geogr├íficas s├úo usadas para:",
+    "difficulty": "Fácil",
+    "stem": "As coordenadas geográficas são usadas para:",
     "options": {
-      "A": "calcular o sal├írio do produtor",
-      "B": "localizar pontos na superf├¡cie terrestre",
+      "A": "calcular o salário do produtor",
+      "B": "localizar pontos na superfície terrestre",
       "C": "definir o tipo de solo",
-      "D": "medir a produ├º├úo em toneladas",
-      "E": "classificar o question├írio"
+      "D": "medir a produção em toneladas",
+      "E": "classificar o questionário"
     },
     "answer": "B",
-    "explanation": "Latitude e longitude localizam pontos na superf├¡cie terrestre.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Latitude e longitude localizam pontos na superfície terrestre.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13P1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Coordenadas Geogr├íficas\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Coordenadas Geográficas\", assinale a alternativa correta.",
     "options": {
-      "A": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║).",
-      "B": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-      "C": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "D": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "E": "Situa├º├úo do setor: urbano ou rural (prioritariamente rural no Censo Agro)."
+      "A": "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
+      "B": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+      "C": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "D": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "E": "Situação do setor: urbano ou rural (prioritariamente rural no Censo Agro)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13P2",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Coordenadas Geogr├íficas\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Coordenadas Geográficas\", assinale a alternativa correta.",
     "options": {
-      "A": "Geoc├│digo do setor (ordem): UF + Munic├¡pio + Distrito + Subdistrito + Setor.",
-      "B": "Legenda: explica s├¡mbolos/cores/linhas do mapa.",
-      "C": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "D": "Precisa caracterizar unidade de produ├º├úo (n├úo ├® qualquer quintal).",
-      "E": "Descritivo: ponto inicial, sequ├¬ncia do per├¡metro e refer├¬ncias."
+      "A": "Geocódigo do setor (ordem): UF + Município + Distrito + Subdistrito + Setor.",
+      "B": "Legenda: explica símbolos/cores/linhas do mapa.",
+      "C": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "D": "Precisa caracterizar unidade de produção (não é qualquer quintal).",
+      "E": "Descritivo: ponto inicial, sequência do perímetro e referências."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13R1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Coordenadas Geogr├íficas\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Coordenadas Geográficas\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
       "E": "Conceito simples, mas aparece."
     },
     "answer": "E",
     "explanation": "Resumo correto: Conceito simples, mas aparece.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13A1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Coordenadas Geogr├íficas\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Coordenadas Geográficas\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Quest├úo conceitual direta."
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Questão conceitual direta."
     },
     "answer": "E",
-    "explanation": "Quest├úo conceitual direta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questão conceitual direta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13M1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "M├®dia",
-    "stem": "Sobre coordenadas geogr├íficas, ├® correto afirmar que:",
+    "difficulty": "Média",
+    "stem": "Sobre coordenadas geográficas, é correto afirmar que:",
     "options": {
-      "A": "latitude varia de 0 a 180┬░ e longitude de 0 a 90┬░",
-      "B": "latitude varia de 0 a 90┬░ (N/S) e longitude de 0 a 180┬░ (L/O)",
-      "C": "ambas variam de 0 a 360┬░",
-      "D": "latitude indica posi├º├úo leste-oeste",
-      "E": "longitude indica posi├º├úo norte-sul"
+      "A": "latitude varia de 0 a 180° e longitude de 0 a 90°",
+      "B": "latitude varia de 0 a 90° (N/S) e longitude de 0 a 180° (L/O)",
+      "C": "ambas variam de 0 a 360°",
+      "D": "latitude indica posição leste-oeste",
+      "E": "longitude indica posição norte-sul"
     },
     "answer": "B",
-    "explanation": "Latitude: 0-90┬░ N/S. Longitude: 0-180┬░ L/O.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Latitude: 0-90° N/S. Longitude: 0-180° L/O.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13P3",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Coordenadas Geogr├íficas\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Coordenadas Geográficas\", assinale a alternativa correta.",
     "options": {
-      "A": "Agropecu├íria = agricultura + pecu├íria.",
-      "B": "Tipo do setor: caracter├¡sticas especiais (quartel, alojamento, pris├úo, agrovila, agrupamento ind├¡gena, agrupamento quilombola etc.).",
-      "C": "Quintal/horta de lazer (s├│ lazer/consumo eventual, sem unidade de produ├º├úo): N├âO recense├ível.",
-      "D": "Guia-int├®rprete pode auxiliar comunica├º├úo/acesso culturalmente adequado; n├úo substitui procedimentos nem altera respostas.",
-      "E": "GPS no DMC ajuda localiza├º├úo; coordenadas identificam pontos."
+      "A": "Agropecuária = agricultura + pecuária.",
+      "B": "Tipo do setor: características especiais (quartel, alojamento, prisão, agrovila, agrupamento indígena, agrupamento quilombola etc.).",
+      "C": "Quintal/horta de lazer (só lazer/consumo eventual, sem unidade de produção): NÃO recenseável.",
+      "D": "Guia-intérprete pode auxiliar comunicação/acesso culturalmente adequado; não substitui procedimentos nem altera respostas.",
+      "E": "GPS no DMC ajuda localização; coordenadas identificam pontos."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: GPS no DMC ajuda localiza├º├úo; coordenadas identificam pontos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: GPS no DMC ajuda localização; coordenadas identificam pontos.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13P4",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Coordenadas Geogr├íficas\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Coordenadas Geográficas\", assinale a alternativa correta.",
     "options": {
-      "A": "Sucess├úo/partilha/lit├¡gio com atividade em andamento: recensear normalmente (registrar situa├º├úo).",
-      "B": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
-      "C": "27 Superintend├¬ncias Estaduais (SES): 26 capitais + DF.",
+      "A": "Sucessão/partilha/litígio com atividade em andamento: recensear normalmente (registrar situação).",
+      "B": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
+      "C": "27 Superintendências Estaduais (SES): 26 capitais + DF.",
       "D": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "E": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural)."
+      "E": "Captura/registro conforme procedimento (especial atenção em área rural)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Captura/registro conforme procedimento (especial atenção em área rural).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T13X1",
     "area": "Tecnicos",
     "topicId": "T13",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Coordenadas Geogr├íficas\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Coordenadas Geográficas\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Captura/registro conforme procedimento (especial aten├º├úo em ├írea rural).",
-      "B": "Longitude: 0 a 180┬░, Leste ou Oeste (Greenwich = 0┬░).",
-      "C": "GPS no DMC ajuda localiza├º├úo; coordenadas identificam pontos.",
-      "D": "AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.",
-      "E": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░)."
+      "A": "Captura/registro conforme procedimento (especial atenção em área rural).",
+      "B": "Longitude: 0 a 180°, Leste ou Oeste (Greenwich = 0°).",
+      "C": "GPS no DMC ajuda localização; coordenadas identificam pontos.",
+      "D": "AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.",
+      "E": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°)."
     },
     "answer": "D",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"AIOs = recortes territoriais espec├¡ficos (Aglomerados Ind├¡genas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censit├írios.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"AIOs = recortes territoriais específicos (Aglomerados Indígenas, de Quilombolas e Outras comunidades tradicionais), independentes dos setores censitários.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14D1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "Dif├¡cil",
-    "stem": "A silvicultura (explora├º├úo florestal plantada) entra no Censo Agro porque:",
+    "difficulty": "Difícil",
+    "stem": "A silvicultura (exploração florestal plantada) entra no Censo Agro porque:",
     "options": {
-      "A": "├® atividade industrial",
-      "B": "├® atividade de produ├º├úo florestal no escopo agro/florestal/aqu├¡cola",
+      "A": "é atividade industrial",
+      "B": "é atividade de produção florestal no escopo agro/florestal/aquícola",
       "C": "substitui a agricultura",
-      "D": "ocorre s├│ em ├írea urbana",
-      "E": "n├úo envolve estabelecimento"
+      "D": "ocorre só em área urbana",
+      "E": "não envolve estabelecimento"
     },
     "answer": "B",
     "explanation": "O Censo Agro inclui atividades florestais.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14G1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "Achar que ├® s├│ agricultura.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "C": "Achar que é só agricultura.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Achar que ├® s├│ agricultura.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Achar que é só agricultura.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14G2",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "Confundir aqu├¡cola com pesca esportiva (pesca esportiva n├úo).",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "C": "Confundir aquícola com pesca esportiva (pesca esportiva não).",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Confundir aqu├¡cola com pesca esportiva (pesca esportiva n├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir aquícola com pesca esportiva (pesca esportiva não).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14E1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "F├ícil",
-    "stem": "O Censo Agropecu├írio, Florestal e Aqu├¡cola investiga, entre outras, atividades relacionadas a:",
+    "difficulty": "Fácil",
+    "stem": "O Censo Agropecuário, Florestal e Aquícola investiga, entre outras, atividades relacionadas a:",
     "options": {
-      "A": "apenas lavouras tempor├írias",
-      "B": "agropecu├íria, silvicultura/explora├º├úo florestal e aquicultura",
-      "C": "somente pecu├íria bovina",
+      "A": "apenas lavouras temporárias",
+      "B": "agropecuária, silvicultura/exploração florestal e aquicultura",
+      "C": "somente pecuária bovina",
       "D": "apenas agricultura familiar urbana",
-      "E": "ind├║stria de transforma├º├úo de alimentos"
+      "E": "indústria de transformação de alimentos"
     },
     "answer": "B",
-    "explanation": "O nome indica o escopo: agropecu├írio, florestal e aqu├¡cola.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O nome indica o escopo: agropecuário, florestal e aquícola.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14P1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa correta.",
     "options": {
       "A": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "B": "Massa d'├ígua pode servir como refer├¬ncia/limite quando indicada no mapa/descritivo.",
-      "C": "Data de refer├¬ncia: 31/12/2025.",
-      "D": "Investiga atividades agropecu├írias, florestais e aqu├¡colas.",
-      "E": "N├âO alterar per├¡metro do setor."
+      "B": "Massa d'água pode servir como referência/limite quando indicada no mapa/descritivo.",
+      "C": "Data de referência: 31/12/2025.",
+      "D": "Investiga atividades agropecuárias, florestais e aquícolas.",
+      "E": "NÃO alterar perímetro do setor."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Investiga atividades agropecu├írias, florestais e aqu├¡colas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Investiga atividades agropecuárias, florestais e aquícolas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14P2",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa correta.",
     "options": {
-      "A": "Agropecu├íria = agricultura + pecu├íria.",
-      "B": "Abrang├¬ncia nacional: todos os munic├¡pios.",
+      "A": "Agropecuária = agricultura + pecuária.",
+      "B": "Abrangência nacional: todos os municípios.",
       "C": "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "D": "Mapa + descritivo + imagem de sat├®lite + refer├¬ncias locais = navega├º├úo segura.",
-      "E": "N├âO confiar apenas no GPS; confirmar com mapa/descritivo/refer├¬ncias."
+      "D": "Mapa + descritivo + imagem de satélite + referências locais = navegação segura.",
+      "E": "NÃO confiar apenas no GPS; confirmar com mapa/descritivo/referências."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Agropecu├íria = agricultura + pecu├íria.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Agropecuária = agricultura + pecuária.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14R1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "C": "Serve para n├úo errar o b├ísico do escopo.",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "C": "Serve para não errar o básico do escopo.",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "C",
-    "explanation": "Resumo correto: Serve para n├úo errar o b├ísico do escopo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Serve para não errar o básico do escopo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14A1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Censo Agro — conceito (agro/florestal/aquícola)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Quest├úo f├ícil de defini├º├úo.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal."
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Questão fácil de definição.",
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Evita situações práticas e cobra somente legislação municipal."
     },
     "answer": "C",
-    "explanation": "Quest├úo f├ícil de defini├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Questão fácil de definição.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14M1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "M├®dia",
-    "stem": "A finalidade do Censo Agropecu├írio ├® principalmente:",
+    "difficulty": "Média",
+    "stem": "A finalidade do Censo Agropecuário é principalmente:",
     "options": {
       "A": "cobrar impostos dos produtores rurais",
-      "B": "produzir informa├º├Áes estat├¡sticas sobre a estrutura e produ├º├úo agropecu├íria, florestal e aqu├¡cola",
+      "B": "produzir informações estatísticas sobre a estrutura e produção agropecuária, florestal e aquícola",
       "C": "substituir o cadastro ambiental rural",
-      "D": "controlar pre├ºos de alimentos",
+      "D": "controlar preços de alimentos",
       "E": "fiscalizar o trabalho rural"
     },
     "answer": "B",
-    "explanation": "Censo produz informa├º├Áes estat├¡sticas para conhecimento da realidade e pol├¡ticas p├║blicas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Censo produz informações estatísticas para conhecimento da realidade e políticas públicas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14P3",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa correta.",
     "options": {
-      "A": "Estabelecimento novo ou sem produ├º├úo no per├¡odo: deve ser recenseado.",
+      "A": "Estabelecimento novo ou sem produção no período: deve ser recenseado.",
       "B": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno.",
-      "C": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
+      "C": "Florestal/silvicultura = produção/exploração florestal.",
       "D": "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "E": "Edi├º├Áes recentes: 1996, 2006, 2017, 2027 (12┬║)."
+      "E": "Edições recentes: 1996, 2006, 2017, 2027 (12º)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Florestal/silvicultura = produção/exploração florestal.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14P4",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa correta.",
     "options": {
-      "A": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
+      "A": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
       "B": "Manual do recenseador: orienta conceitos e procedimentos.",
-      "C": "Cargos/inst├óncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
-      "D": "Descritivo do setor: descreve per├¡metro e refer├¬ncias para reconhecer limites.",
+      "C": "Cargos/instâncias: CNQ, CEQ, ACM, ACS, ACR, ACA, ACI etc. (conhecer siglas principais).",
+      "D": "Descritivo do setor: descreve perímetro e referências para reconhecer limites.",
       "E": "Escala 1:50.000: 1 cm no mapa = 50.000 cm = 500 m no terreno."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "T14X1",
     "area": "Tecnicos",
     "topicId": "T14",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Censo Agro ÔÇö conceito (agro/florestal/aqu├¡cola)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Censo Agro — conceito (agro/florestal/aquícola)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Florestal/silvicultura = produ├º├úo/explora├º├úo florestal.",
-      "B": "Agropecu├íria = agricultura + pecu├íria.",
-      "C": "Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).",
-      "D": "Aqu├¡cola = cria├º├úo de organismos aqu├íticos (peixes, camar├Áes etc.).",
-      "E": "Investiga atividades agropecu├írias, florestais e aqu├¡colas."
+      "A": "Florestal/silvicultura = produção/exploração florestal.",
+      "B": "Agropecuária = agricultura + pecuária.",
+      "C": "Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).",
+      "D": "Aquícola = criação de organismos aquáticos (peixes, camarões etc.).",
+      "E": "Investiga atividades agropecuárias, florestais e aquícolas."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Latitude: 0 a 90┬░, Norte ou Sul (Equador = 0┬░).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Latitude: 0 a 90°, Norte ou Sul (Equador = 0°).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1D1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "Dif├¡cil",
-    "stem": "Assinale a alternativa em que a reescrita preserva o sentido de: \"Caso o informante n├úo esteja no local, o recenseador dever├í retornar em outro momento.\"",
+    "difficulty": "Difícil",
+    "stem": "Assinale a alternativa em que a reescrita preserva o sentido de: \"Caso o informante não esteja no local, o recenseador deverá retornar em outro momento.\"",
     "options": {
-      "A": "O recenseador dever├í retornar em outro momento, ainda que o informante esteja no local.",
-      "B": "Se o informante n├úo estiver no local, o recenseador dever├í retornar em outro momento.",
-      "C": "O recenseador n├úo dever├í retornar quando o informante estiver ausente.",
-      "D": "O informante n├úo estava no local porque o recenseador retornou depois.",
-      "E": "O recenseador retornar├í apenas quando o informante estiver no local."
+      "A": "O recenseador deverá retornar em outro momento, ainda que o informante esteja no local.",
+      "B": "Se o informante não estiver no local, o recenseador deverá retornar em outro momento.",
+      "C": "O recenseador não deverá retornar quando o informante estiver ausente.",
+      "D": "O informante não estava no local porque o recenseador retornou depois.",
+      "E": "O recenseador retornará apenas quando o informante estiver no local."
     },
     "answer": "B",
-    "explanation": "Mant├®m a rela├º├úo condicional caso/se.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Mantém a relação condicional caso/se.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1D2",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "Dif├¡cil",
-    "stem": "Assinale a infer├¬ncia adequada ao trecho: \"Apesar do treinamento, alguns recenseadores ainda tinham d├║vidas; por isso, o supervisor refor├ºou as orienta├º├Áes.\"",
+    "difficulty": "Difícil",
+    "stem": "Assinale a inferência adequada ao trecho: \"Apesar do treinamento, alguns recenseadores ainda tinham dúvidas; por isso, o supervisor reforçou as orientações.\"",
     "options": {
-      "A": "O treinamento eliminou todas as d├║vidas.",
-      "B": "O supervisor ignorou as d├║vidas da equipe.",
-      "C": "A persist├¬ncia de d├║vidas motivou uma a├º├úo adicional de orienta├º├úo.",
+      "A": "O treinamento eliminou todas as dúvidas.",
+      "B": "O supervisor ignorou as dúvidas da equipe.",
+      "C": "A persistência de dúvidas motivou uma ação adicional de orientação.",
       "D": "Os recenseadores se recusaram a participar do treinamento.",
-      "E": "N├úo houve treinamento antes da coleta."
+      "E": "Não houve treinamento antes da coleta."
     },
     "answer": "C",
-    "explanation": "\"Por isso\" indica consequ├¬ncia das d├║vidas persistentes.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "\"Por isso\" indica consequência das dúvidas persistentes.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1G1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Usar conhecimento de mundo que contradiz o texto.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Usar conhecimento de mundo que contradiz o texto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Usar conhecimento de mundo que contradiz o texto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1G2",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
       "D": "Cair em alternativa que usa palavras do texto mas distorce o sentido.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Cair em alternativa que usa palavras do texto mas distorce o sentido.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Cair em alternativa que usa palavras do texto mas distorce o sentido.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1P5",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa correta.",
     "options": {
-      "A": "Vocabul├írio em contexto: troque pela palavra testando no trecho.",
-      "B": "Ordem l├│gica: cronologia/causa-efeito.",
-      "C": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
-      "D": "Vocativo usa v├¡rgula (Recenseador, fa├ºa...).",
-      "E": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica)."
+      "A": "Vocabulário em contexto: troque pela palavra testando no trecho.",
+      "B": "Ordem lógica: cronologia/causa-efeito.",
+      "C": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
+      "D": "Vocativo usa vírgula (Recenseador, faça...).",
+      "E": "Pronome retoma termo anterior (referência anafórica)."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Vocabul├írio em contexto: troque pela palavra testando no trecho.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Vocabulário em contexto: troque pela palavra testando no trecho.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1E1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "Leia: \"O recenseador deve visitar todos os estabelecimentos do seu setor, mesmo os de dif├¡cil acesso, garantindo a cobertura completa da coleta.\" A ideia central do trecho ├®:",
+    "difficulty": "Fácil",
+    "stem": "Leia: \"O recenseador deve visitar todos os estabelecimentos do seu setor, mesmo os de difícil acesso, garantindo a cobertura completa da coleta.\" A ideia central do trecho é:",
     "options": {
-      "A": "a coleta pode excluir ├íreas dif├¡ceis",
+      "A": "a coleta pode excluir áreas difíceis",
       "B": "a cobertura completa depende de visitar todos os estabelecimentos do setor",
-      "C": "o recenseador deve priorizar apenas ├íreas urbanas",
-      "D": "a visita ├® opcional quando o acesso ├® dif├¡cil",
+      "C": "o recenseador deve priorizar apenas áreas urbanas",
+      "D": "a visita é opcional quando o acesso é difícil",
       "E": "o setor deve ser reduzido em caso de dificuldade"
     },
     "answer": "B",
     "explanation": "O texto enfatiza cobertura completa e visita a todos os estabelecimentos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1E2",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "Leia: \"A informa├º├úo estat├¡stica de qualidade ├® essencial para o planejamento de pol├¡ticas p├║blicas.\" O trecho afirma que:",
+    "difficulty": "Fácil",
+    "stem": "Leia: \"A informação estatística de qualidade é essencial para o planejamento de políticas públicas.\" O trecho afirma que:",
     "options": {
-      "A": "pol├¡ticas p├║blicas dispensam dados",
-      "B": "dados estat├¡sticos de qualidade ajudam no planejamento",
-      "C": "o planejamento deve ser feito sem informa├º├úo",
-      "D": "a estat├¡stica s├│ interessa a pesquisadores",
+      "A": "políticas públicas dispensam dados",
+      "B": "dados estatísticos de qualidade ajudam no planejamento",
+      "C": "o planejamento deve ser feito sem informação",
+      "D": "a estatística só interessa a pesquisadores",
       "E": "a qualidade dos dados atrapalha o planejamento"
     },
     "answer": "B",
-    "explanation": "Afirma a import├óncia dos dados para planejar pol├¡ticas p├║blicas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Afirma a importância dos dados para planejar políticas públicas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1E3",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "Leia: \"Antes de iniciar a entrevista, o recenseador deve se identificar e explicar o objetivo da coleta.\" A a├º├úo recomendada ├®:",
+    "difficulty": "Fácil",
+    "stem": "Leia: \"Antes de iniciar a entrevista, o recenseador deve se identificar e explicar o objetivo da coleta.\" A ação recomendada é:",
     "options": {
-      "A": "iniciar sem explica├º├Áes",
+      "A": "iniciar sem explicações",
       "B": "identificar-se e explicar o objetivo",
       "C": "pedir documentos antes de qualquer fala",
       "D": "delegar a entrevista ao informante",
       "E": "ocultar o objetivo da pesquisa"
     },
     "answer": "B",
-    "explanation": "O trecho recomenda identifica├º├úo e explica├º├úo do objetivo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "O trecho recomenda identificação e explicação do objetivo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1P1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa correta.",
     "options": {
-      "A": "Conectivos indicam rela├º├úo: por├®m (oposi├º├úo), portanto (conclus├úo), porque (causa), embora (concess├úo).",
-      "B": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
+      "A": "Conectivos indicam relação: porém (oposição), portanto (conclusão), porque (causa), embora (concessão).",
+      "B": "Pronome retoma termo anterior (referência anafórica).",
       "C": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "D": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
+      "D": "Oração explicativa entre vírgulas; restritiva sem.",
       "E": "Leia o enunciado antes e depois o texto (saiba o que procurar)."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Leia o enunciado antes e depois o texto (saiba o que procurar).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1P2",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa correta.",
     "options": {
-      "A": "Volte ao texto para justificar a alternativa: a prova ├® de texto, n├úo de opini├úo.",
-      "B": "Ordem l├│gica: cronologia/causa-efeito.",
-      "C": "Sin├┤nimo = sentido parecido no contexto.",
-      "D": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "E": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo."
+      "A": "Volte ao texto para justificar a alternativa: a prova é de texto, não de opinião.",
+      "B": "Ordem lógica: cronologia/causa-efeito.",
+      "C": "Sinônimo = sentido parecido no contexto.",
+      "D": "Olhe a função no contexto, não só a palavra isolada.",
+      "E": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Volte ao texto para justificar a alternativa: a prova ├® de texto, n├úo de opini├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Volte ao texto para justificar a alternativa: a prova é de texto, não de opinião.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1R1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Interpretação e compreensão de texto\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "├ë o tema que mais vale em Portugu├¬s (quase metade). Em Cesgranrio, geralmente texto curto com perguntas diretas de compreens├úo/infer├¬ncia.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "É o tema que mais vale em Português (quase metade). Em Cesgranrio, geralmente texto curto com perguntas diretas de compreensão/inferência.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "D",
-    "explanation": "Resumo correto: ├ë o tema que mais vale em Portugu├¬s (quase metade). Em Cesgranrio, geralmente texto curto com perguntas diretas de compreens├úo/infer├¬ncia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: É o tema que mais vale em Português (quase metade). Em Cesgranrio, geralmente texto curto com perguntas diretas de compreensão/inferência.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1A1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Interpreta├º├úo e compreens├úo de texto\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Interpretação e compreensão de texto\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Cesgranrio cobra: ideia central, finalidade, infer├¬ncia, sentido de palavra/express├úo.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "C": "Cesgranrio cobra: ideia central, finalidade, inferência, sentido de palavra/expressão.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "C",
-    "explanation": "Cesgranrio cobra: ideia central, finalidade, infer├¬ncia, sentido de palavra/express├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Cesgranrio cobra: ideia central, finalidade, inferência, sentido de palavra/expressão.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1M1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "No trecho \"Embora o acesso fosse dif├¡cil, a equipe concluiu a coleta no prazo\", a palavra \"Embora\" expressa ideia de:",
+    "difficulty": "Média",
+    "stem": "No trecho \"Embora o acesso fosse difícil, a equipe concluiu a coleta no prazo\", a palavra \"Embora\" expressa ideia de:",
     "options": {
       "A": "causa",
-      "B": "concess├úo",
-      "C": "consequ├¬ncia",
-      "D": "compara├º├úo",
-      "E": "adi├º├úo"
+      "B": "concessão",
+      "C": "consequência",
+      "D": "comparação",
+      "E": "adição"
     },
     "answer": "B",
-    "explanation": "Embora introduz concess├úo (contraste).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Embora introduz concessão (contraste).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1M2",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "Em \"Os dados do Censo s├úo fundamentais para planejar pol├¡ticas p├║blicas\", a finalidade do texto ├®:",
+    "difficulty": "Média",
+    "stem": "Em \"Os dados do Censo são fundamentais para planejar políticas públicas\", a finalidade do texto é:",
     "options": {
       "A": "narrar um fato passado",
-      "B": "defender a import├óncia dos dados do Censo",
+      "B": "defender a importância dos dados do Censo",
       "C": "descrever uma paisagem rural",
       "D": "ensinar a calcular porcentagem",
       "E": "criticar o trabalho do recenseador"
     },
     "answer": "B",
-    "explanation": "Defende a import├óncia dos dados.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Defende a importância dos dados.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1M3",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Assinale a alternativa em que a palavra \"como\" tem valor comparativo: ",
     "options": {
       "A": "Como chovia, a visita foi adiada.",
       "B": "O recenseador agiu como orienta o manual.",
-      "C": "Ele ├® t├úo dedicado como o supervisor.",
-      "D": "Como voc├¬ chegou cedo!",
+      "C": "Ele é tão dedicado como o supervisor.",
+      "D": "Como você chegou cedo!",
       "E": "Expliquei como fazer a coleta."
     },
     "answer": "C",
-    "explanation": "Em (C) h├í compara├º├úo (t├úo... como).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Em (C) há comparação (tão... como).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1M4",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "No per├¡odo \"O trabalho foi cansativo, mas produziu bons resultados\", a conjun├º├úo \"mas\" indica:",
+    "difficulty": "Média",
+    "stem": "No período \"O trabalho foi cansativo, mas produziu bons resultados\", a conjunção \"mas\" indica:",
     "options": {
       "A": "causa",
-      "B": "adi├º├úo",
-      "C": "oposi├º├úo",
-      "D": "conclus├úo",
-      "E": "condi├º├úo"
+      "B": "adição",
+      "C": "oposição",
+      "D": "conclusão",
+      "E": "condição"
     },
     "answer": "C",
-    "explanation": "Mas = adversidade/oposi├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Mas = adversidade/oposição.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1P3",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa correta.",
     "options": {
-      "A": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.",
-      "B": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "C": "Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos).",
-      "D": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-      "E": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo)."
+      "A": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente.",
+      "B": "Não separe sujeito e verbo com vírgula.",
+      "C": "Voz passiva analítica: ser + particípio (foram preenchidos).",
+      "D": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+      "E": "Verbo concorda com núcleo do sujeito (não com termo próximo)."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Compreensão: está dito. Inferência: está sugerido/decorre logicamente.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1P4",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Interpretação e compreensão de texto\", assinale a alternativa correta.",
     "options": {
       "A": "Confirme pelo sentido: quem 'ele' substitui?",
-      "B": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-      "C": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso.",
+      "B": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+      "C": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso.",
       "D": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "E": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada."
+      "E": "Olhe a função no contexto, não só a palavra isolada."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P1X1",
     "area": "Portugues",
     "topicId": "P1",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Interpreta├º├úo e compreens├úo de texto\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Interpretação e compreensão de texto\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
-      "B": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.",
-      "C": "Volte ao texto para justificar a alternativa: a prova ├® de texto, n├úo de opini├úo.",
+      "B": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente.",
+      "C": "Volte ao texto para justificar a alternativa: a prova é de texto, não de opinião.",
       "D": "Confirme pelo sentido: quem 'ele' substitui?",
-      "E": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso."
+      "E": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso."
     },
     "answer": "D",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Confirme pelo sentido: quem 'ele' substitui?\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Confirme pelo sentido: quem 'ele' substitui?\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2D1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "Dif├¡cil",
-    "stem": "Em \"A coleta foi interrompida em virtude da chuva\", a express├úo \"em virtude da\" pode ser substitu├¡da, sem altera├º├úo de sentido, por:",
+    "difficulty": "Difícil",
+    "stem": "Em \"A coleta foi interrompida em virtude da chuva\", a expressão \"em virtude da\" pode ser substituída, sem alteração de sentido, por:",
     "options": {
       "A": "apesar da",
       "B": "por causa da",
-      "C": "al├®m da",
+      "C": "além da",
       "D": "acerca da",
-      "E": "├á frente da"
+      "E": "à frente da"
     },
     "answer": "B",
     "explanation": "Em virtude de = por causa de (causa).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2G1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Ratificar (confirmar) x Retificar (corrigir).",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Ratificar (confirmar) x Retificar (corrigir).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Ratificar (confirmar) x Retificar (corrigir).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2G2",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Escolher sin├┤nimo 'de dicion├írio' que n├úo encaixa no contexto."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Escolher sinônimo 'de dicionário' que não encaixa no contexto."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Escolher sin├┤nimo 'de dicion├írio' que n├úo encaixa no contexto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Escolher sinônimo 'de dicionário' que não encaixa no contexto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2E1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "F├ícil",
-    "stem": "Assinale a alternativa em que a palavra destacada tem sentido equivalente ao de \"preciso\" em: \"├ë preciso conferir os dados.\"",
+    "difficulty": "Fácil",
+    "stem": "Assinale a alternativa em que a palavra destacada tem sentido equivalente ao de \"preciso\" em: \"É preciso conferir os dados.\"",
     "options": {
       "A": "exato",
-      "B": "necess├írio",
+      "B": "necessário",
       "C": "claro",
-      "D": "r├ípido",
-      "E": "pr├│ximo"
+      "D": "rápido",
+      "E": "próximo"
     },
     "answer": "B",
-    "explanation": "Preciso = necess├írio no contexto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Preciso = necessário no contexto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2P1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa correta.",
     "options": {
-      "A": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.",
-      "B": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
-      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "D": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "E": "Sin├┤nimo = sentido parecido no contexto."
+      "A": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente.",
+      "B": "Oração explicativa entre vírgulas; restritiva sem.",
+      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "D": "Olhe a função no contexto, não só a palavra isolada.",
+      "E": "Sinônimo = sentido parecido no contexto."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Sin├┤nimo = sentido parecido no contexto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Sinônimo = sentido parecido no contexto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2P2",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa correta.",
     "options": {
-      "A": "Ant├┤nimo = sentido oposto.",
-      "B": "Ordem l├│gica: cronologia/causa-efeito.",
+      "A": "Antônimo = sentido oposto.",
+      "B": "Ordem lógica: cronologia/causa-efeito.",
       "C": "Referir-se a; aspirar a (desejar).",
-      "D": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "E": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos."
+      "D": "Não separe sujeito e verbo com vírgula.",
+      "E": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Ant├┤nimo = sentido oposto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Antônimo = sentido oposto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2R1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Cai pouco, mas ├® r├ípido de ganhar ponto.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Cai pouco, mas é rápido de ganhar ponto.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "A",
-    "explanation": "Resumo correto: Cai pouco, mas ├® r├ípido de ganhar ponto.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai pouco, mas é rápido de ganhar ponto.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2A1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Significação das palavras (sinônimos/antônimos/homônimos)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Substitui├º├úo de palavra/express├úo mantendo sentido."
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Substituição de palavra/expressão mantendo sentido."
     },
     "answer": "E",
-    "explanation": "Substitui├º├úo de palavra/express├úo mantendo sentido.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Substituição de palavra/expressão mantendo sentido.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2M1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "No trecho \"O supervisor ratificou as informa├º├Áes\", o verbo \"ratificou\" significa:",
+    "difficulty": "Média",
+    "stem": "No trecho \"O supervisor ratificou as informações\", o verbo \"ratificou\" significa:",
     "options": {
       "A": "corrigiu",
       "B": "negou",
@@ -4026,813 +4026,813 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Ratificar = confirmar; retificar = corrigir.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2M2",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "A palavra \"cess├úo\" (ato de ceder) diferencia-se de \"se├º├úo\" por ser um caso de:",
+    "difficulty": "Média",
+    "stem": "A palavra \"cessão\" (ato de ceder) diferencia-se de \"seção\" por ser um caso de:",
     "options": {
-      "A": "sinon├¡mia",
-      "B": "anton├¡mia",
-      "C": "homon├¡mia/paron├¡mia (conforme classifica├º├úo tradicional)",
-      "D": "polissemia id├¬ntica",
-      "E": "deriva├º├úo impr├│pria"
+      "A": "sinonímia",
+      "B": "antonímia",
+      "C": "homonímia/paronímia (conforme classificação tradicional)",
+      "D": "polissemia idêntica",
+      "E": "derivação imprópria"
     },
     "answer": "C",
-    "explanation": "Cess├úo/se├º├úo/sess├úo s├úo palavras parecidas na pron├║ncia/grafia (hom├┤nimos/par├┤nimos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Cessão/seção/sessão são palavras parecidas na pronúncia/grafia (homônimos/parônimos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2P3",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa correta.",
     "options": {
-      "A": "Chegar/ir = a (n├úo em).",
-      "B": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "C": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso.",
-      "D": "Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar).",
+      "A": "Chegar/ir = a (não em).",
+      "B": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "C": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso.",
+      "D": "Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar).",
       "E": "Referir-se a; aspirar a (desejar)."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2P4",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa correta.",
     "options": {
-      "A": "Subjuntivo: d├║vida/condi├º├úo/hip├│tese (se eu mantiver, quando ele vier).",
-      "B": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-      "C": "Volte ao texto para justificar a alternativa: a prova ├® de texto, n├úo de opini├úo.",
-      "D": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
+      "A": "Subjuntivo: dúvida/condição/hipótese (se eu mantiver, quando ele vier).",
+      "B": "Pronome retoma termo anterior (referência anafórica).",
+      "C": "Volte ao texto para justificar a alternativa: a prova é de texto, não de opinião.",
+      "D": "Oração explicativa entre vírgulas; restritiva sem.",
       "E": "Sempre confirme pelo contexto da frase."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Sempre confirme pelo contexto da frase.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P2X1",
     "area": "Portugues",
     "topicId": "P2",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Significa├º├úo das palavras (sin├┤nimos/ant├┤nimos/hom├┤nimos)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Significação das palavras (sinônimos/antônimos/homônimos)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Ant├┤nimo = sentido oposto.",
-      "B": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.",
+      "A": "Antônimo = sentido oposto.",
+      "B": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente.",
       "C": "Sempre confirme pelo contexto da frase.",
-      "D": "Sin├┤nimo = sentido parecido no contexto.",
-      "E": "Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar)."
+      "D": "Sinônimo = sentido parecido no contexto.",
+      "E": "Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar)."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Compreensão: está dito. Inferência: está sugerido/decorre logicamente.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3D1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "Dif├¡cil",
-    "stem": "Assinale a alternativa em que a palavra N├âO recebe acento gr├ífico segundo a norma-padr├úo.",
+    "difficulty": "Difícil",
+    "stem": "Assinale a alternativa em que a palavra NÃO recebe acento gráfico segundo a norma-padrão.",
     "options": {
-      "A": "├│rg├úo",
-      "B": "├¡ndice",
-      "C": "c├┤njuge",
+      "A": "órgão",
+      "B": "índice",
+      "C": "cônjuge",
       "D": "heroico",
-      "E": "censit├írio"
+      "E": "censitário"
     },
     "answer": "D",
-    "explanation": "Heroico n├úo recebe acento pelo Acordo; os demais recebem.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Heroico não recebe acento pelo Acordo; os demais recebem.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3G1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Ortografia e acentuação gráfica\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Confiar no 'ouvido' para palavras com s/ss/├º/x/ch.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Confiar no 'ouvido' para palavras com s/ss/ç/x/ch.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confiar no 'ouvido' para palavras com s/ss/├º/x/ch.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confiar no 'ouvido' para palavras com s/ss/ç/x/ch.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3G2",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Ortografia e acentuação gráfica\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "Esquecer hiato acentuado (sa├║de, ba├║).",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "Esquecer hiato acentuado (saúde, baú).",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Esquecer hiato acentuado (sa├║de, ba├║).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Esquecer hiato acentuado (saúde, baú).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3E1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "F├ícil",
-    "stem": "Assinale a alternativa em que todas as palavras est├úo grafadas corretamente.",
+    "difficulty": "Fácil",
+    "stem": "Assinale a alternativa em que todas as palavras estão grafadas corretamente.",
     "options": {
-      "A": "excess├úo, pesquisa, an├ílise",
-      "B": "exce├º├úo, pesquisa, an├ílise",
-      "C": "exce├º├úo, pesquiza, an├ílise",
-      "D": "excess├úo, pesquiza, analize",
-      "E": "exce├º├úo, pesquisa, analize"
+      "A": "excessão, pesquisa, análise",
+      "B": "exceção, pesquisa, análise",
+      "C": "exceção, pesquiza, análise",
+      "D": "excessão, pesquiza, analize",
+      "E": "exceção, pesquisa, analize"
     },
     "answer": "B",
-    "explanation": "Grafia correta: exce├º├úo, pesquisa, an├ílise.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Grafia correta: exceção, pesquisa, análise.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3P1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Ortografia e acentuação gráfica\", assinale a alternativa correta.",
     "options": {
-      "A": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-      "B": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
+      "A": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+      "B": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
       "C": "Sempre confirme pelo contexto da frase.",
-      "D": "Chegar/ir = a (n├úo em).",
-      "E": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio."
+      "D": "Chegar/ir = a (não em).",
+      "E": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3P2",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Ortografia e acentuação gráfica\", assinale a alternativa correta.",
     "options": {
-      "A": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "B": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-      "C": "Ordem l├│gica: cronologia/causa-efeito.",
-      "D": "Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
-      "E": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer."
+      "A": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "B": "Pronome retoma termo anterior (referência anafórica).",
+      "C": "Ordem lógica: cronologia/causa-efeito.",
+      "D": "Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
+      "E": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3R1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Ortografia e acentuação gráfica\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
+      "A": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
       "E": "Cesgranrio costuma cobrar grafia correta e acento."
     },
     "answer": "E",
     "explanation": "Resumo correto: Cesgranrio costuma cobrar grafia correta e acento.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3A1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Ortografia e acentua├º├úo gr├ífica\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Ortografia e acentuação gráfica\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Assinale a alternativa com grafia/acentua├º├úo correta.",
+      "A": "Assinale a alternativa com grafia/acentuação correta.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "A",
-    "explanation": "Assinale a alternativa com grafia/acentua├º├úo correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Assinale a alternativa com grafia/acentuação correta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3M1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a op├º├úo em que o acento gr├ífico est├í corretamente empregado.",
+    "difficulty": "Média",
+    "stem": "Assinale a opção em que o acento gráfico está corretamente empregado.",
     "options": {
-      "A": "Sa├║de, territ├│rio, econ├┤mia",
-      "B": "Saude, territ├│rio, economia",
-      "C": "Sa├║de, territ├│rio, economia",
-      "D": "Sa├║de, territor├¡o, economia",
-      "E": "Sa├║de, territ├│rio, economi├í"
+      "A": "Saúde, território, econômia",
+      "B": "Saude, território, economia",
+      "C": "Saúde, território, economia",
+      "D": "Saúde, territorío, economia",
+      "E": "Saúde, território, economiá"
     },
     "answer": "C",
-    "explanation": "Sa├║de (hiato), territ├│rio (parox├¡tona terminada em ditongo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Saúde (hiato), território (paroxítona terminada em ditongo).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3M2",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "M├®dia",
-    "stem": "A grafia correta ├®:",
+    "difficulty": "Média",
+    "stem": "A grafia correta é:",
     "options": {
-      "A": "previl├®gio",
-      "B": "privil├®gio",
-      "C": "previl├®gioo",
+      "A": "previlégio",
+      "B": "privilégio",
+      "C": "previlégioo",
       "D": "previlegio",
       "E": "privelegio"
     },
     "answer": "B",
-    "explanation": "Forma correta: privil├®gio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Forma correta: privilégio.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3P3",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Ortografia e acentuação gráfica\", assinale a alternativa correta.",
     "options": {
-      "A": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "B": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "C": "Ant├┤nimo = sentido oposto.",
-      "D": "Conectivos indicam rela├º├úo: por├®m (oposi├º├úo), portanto (conclus├úo), porque (causa), embora (concess├úo).",
+      "A": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "B": "Olhe a função no contexto, não só a palavra isolada.",
+      "C": "Antônimo = sentido oposto.",
+      "D": "Conectivos indicam relação: porém (oposição), portanto (conclusão), porque (causa), embora (concessão).",
       "E": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento)."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P3X1",
     "area": "Portugues",
     "topicId": "P3",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Ortografia e acentua├º├úo gr├ífica\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Ortografia e acentuação gráfica\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
+      "A": "Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
       "B": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "D": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
+      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "D": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
       "E": "Item correto do tema."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4G1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Classes das palavras (morfologia)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Classes das palavras (morfologia)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Confundir adjetivo com adv├®rbio (r├ípido/rapidamente).",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "B": "Confundir adjetivo com advérbio (rápido/rapidamente).",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confundir adjetivo com adv├®rbio (r├ípido/rapidamente).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir adjetivo com advérbio (rápido/rapidamente).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4E1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "F├ícil",
-    "stem": "Na frase \"O recenseador respons├ível concluiu a visita\", a palavra \"respons├ível\" ├®:",
+    "difficulty": "Fácil",
+    "stem": "Na frase \"O recenseador responsável concluiu a visita\", a palavra \"responsável\" é:",
     "options": {
       "A": "verbo",
       "B": "substantivo",
       "C": "adjetivo",
-      "D": "adv├®rbio",
+      "D": "advérbio",
       "E": "pronome"
     },
     "answer": "C",
     "explanation": "Qualifica o substantivo recenseador: adjetivo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4P1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Classes das palavras (morfologia)\", assinale a alternativa correta.",
     "options": {
-      "A": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "B": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-      "C": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
+      "A": "Não separe sujeito e verbo com vírgula.",
+      "B": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+      "C": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
       "E": "Sempre confirme pelo contexto da frase."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4P2",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Classes das palavras (morfologia)\", assinale a alternativa correta.",
     "options": {
-      "A": "Ordem l├│gica: cronologia/causa-efeito.",
-      "B": "Pronome: substitui/acompanha substantivo. Preposi├º├úo/conjun├º├úo: conectam termos/ora├º├Áes.",
-      "C": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-      "D": "Sin├┤nimo = sentido parecido no contexto.",
+      "A": "Ordem lógica: cronologia/causa-efeito.",
+      "B": "Pronome: substitui/acompanha substantivo. Preposição/conjunção: conectam termos/orações.",
+      "C": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+      "D": "Sinônimo = sentido parecido no contexto.",
       "E": "Assistir (ver/presenciar) = assistir A algo."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Pronome: substitui/acompanha substantivo. Preposi├º├úo/conjun├º├úo: conectam termos/ora├º├Áes.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Pronome: substitui/acompanha substantivo. Preposição/conjunção: conectam termos/orações.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4R1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Sobre \"Classes das palavras (morfologia)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Ajuda em concord├óncia, reg├¬ncia e interpreta├º├úo.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Ajuda em concordância, regência e interpretação.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "B",
-    "explanation": "Resumo correto: Ajuda em concord├óncia, reg├¬ncia e interpreta├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Ajuda em concordância, regência e interpretação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4A1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Como o tema \"Classes das palavras (morfologia)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Identificar classe da palavra destacada.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "B",
     "explanation": "Identificar classe da palavra destacada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4M1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "M├®dia",
-    "stem": "Em \"A coleta cuidadosa garante dados confi├íveis\", as palavras \"cuidadosa\" e \"confi├íveis\" classificam-se como:",
+    "difficulty": "Média",
+    "stem": "Em \"A coleta cuidadosa garante dados confiáveis\", as palavras \"cuidadosa\" e \"confiáveis\" classificam-se como:",
     "options": {
       "A": "substantivo e adjetivo",
       "B": "adjetivo e adjetivo",
-      "C": "adv├®rbio e adjetivo",
-      "D": "adjetivo e adv├®rbio",
-      "E": "substantivo e adv├®rbio"
+      "C": "advérbio e adjetivo",
+      "D": "adjetivo e advérbio",
+      "E": "substantivo e advérbio"
     },
     "answer": "B",
-    "explanation": "Ambas s├úo adjetivos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Ambas são adjetivos.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4M2",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "M├®dia",
-    "stem": "Em \"O recenseador trabalha diariamente\", a palavra \"diariamente\" ├®:",
+    "difficulty": "Média",
+    "stem": "Em \"O recenseador trabalha diariamente\", a palavra \"diariamente\" é:",
     "options": {
       "A": "adjetivo",
       "B": "substantivo",
-      "C": "adv├®rbio",
+      "C": "advérbio",
       "D": "pronome",
-      "E": "preposi├º├úo"
+      "E": "preposição"
     },
     "answer": "C",
-    "explanation": "Adv├®rbio de tempo/frequ├¬ncia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Advérbio de tempo/frequência.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4P3",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"Classes das palavras (morfologia)\", assinale a alternativa correta.",
     "options": {
       "A": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "B": "Sin├┤nimo = sentido parecido no contexto.",
+      "B": "Sinônimo = sentido parecido no contexto.",
       "C": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
-      "D": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "E": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada)."
+      "D": "Olhe a função no contexto, não só a palavra isolada.",
+      "E": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada)."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Olhe a função no contexto, não só a palavra isolada.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P4X1",
     "area": "Portugues",
     "topicId": "P4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Sobre \"Classes das palavras (morfologia)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
+      "A": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
       "B": "Item correto do tema.",
-      "C": "Pronome: substitui/acompanha substantivo. Preposi├º├úo/conjun├º├úo: conectam termos/ora├º├Áes.",
-      "D": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-      "E": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada."
+      "C": "Pronome: substitui/acompanha substantivo. Preposição/conjunção: conectam termos/orações.",
+      "D": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+      "E": "Olhe a função no contexto, não só a palavra isolada."
     },
     "answer": "D",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5D1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "Dif├¡cil",
-    "stem": "Em \"Os question├írios foram preenchidos pelo recenseador\", a voz verbal ├®:",
+    "difficulty": "Difícil",
+    "stem": "Em \"Os questionários foram preenchidos pelo recenseador\", a voz verbal é:",
     "options": {
       "A": "ativa",
-      "B": "passiva anal├¡tica",
-      "C": "passiva sint├®tica",
+      "B": "passiva analítica",
+      "C": "passiva sintética",
       "D": "reflexiva",
       "E": "intransitiva"
     },
     "answer": "B",
-    "explanation": "Ser + partic├¡pio = voz passiva anal├¡tica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Ser + particípio = voz passiva analítica.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5G1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "E": "Usar 'se ele manter' (errado) em vez de 'se ele mantiver'."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Usar 'se ele manter' (errado) em vez de 'se ele mantiver'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Usar 'se ele manter' (errado) em vez de 'se ele mantiver'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5G2",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Confundir ver/vir.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Confundir ver/vir.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir ver/vir.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5P1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa correta.",
     "options": {
       "A": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
-      "B": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
-      "C": "Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar).",
-      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "E": "Subjuntivo: d├║vida/condi├º├úo/hip├│tese (se eu mantiver, quando ele vier)."
+      "B": "Oração explicativa entre vírgulas; restritiva sem.",
+      "C": "Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar).",
+      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "E": "Subjuntivo: dúvida/condição/hipótese (se eu mantiver, quando ele vier)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Subjuntivo: d├║vida/condi├º├úo/hip├│tese (se eu mantiver, quando ele vier).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Subjuntivo: dúvida/condição/hipótese (se eu mantiver, quando ele vier).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5P2",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa correta.",
     "options": {
-      "A": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "B": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
+      "A": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "B": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
       "C": "Confirme pelo sentido: quem 'ele' substitui?",
-      "D": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-      "E": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo."
+      "D": "Pronome retoma termo anterior (referência anafórica).",
+      "E": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5R1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Sobre \"Verbos (tempo, modo, voz)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "D": "Cai em quest├Áes de 'assinale a alternativa correta'.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "D": "Cai em questões de 'assinale a alternativa correta'.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Cai em quest├Áes de 'assinale a alternativa correta'.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai em questões de 'assinale a alternativa correta'.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5A1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Como o tema \"Verbos (tempo, modo, voz)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "E": "Preenchimento de lacuna com forma verbal correta."
     },
     "answer": "E",
     "explanation": "Preenchimento de lacuna com forma verbal correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5M1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa em que o verbo est├í corretamente empregado.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa em que o verbo está corretamente empregado.",
     "options": {
-      "A": "Se ele manter a postura, a entrevista fluir├í bem.",
-      "B": "Se ele mantiver a postura, a entrevista fluir├í bem.",
-      "C": "Se ele mantesse a postura, a entrevista fluir├í bem.",
-      "D": "Se ele manter├í a postura, a entrevista fluir├í bem.",
-      "E": "Se ele mantinha a postura, a entrevista fluir├í bem."
+      "A": "Se ele manter a postura, a entrevista fluirá bem.",
+      "B": "Se ele mantiver a postura, a entrevista fluirá bem.",
+      "C": "Se ele mantesse a postura, a entrevista fluirá bem.",
+      "D": "Se ele manterá a postura, a entrevista fluirá bem.",
+      "E": "Se ele mantinha a postura, a entrevista fluirá bem."
     },
     "answer": "B",
     "explanation": "Futuro do subjuntivo de manter: mantiver.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5M2",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Assinale a alternativa com emprego correto do verbo.",
     "options": {
       "A": "Quando ele ver o erro, vai corrigir.",
       "B": "Quando ele vir o erro, vai corrigir.",
-      "C": "Quando ele ver o erro, corrigir├í-o-├í.",
+      "C": "Quando ele ver o erro, corrigirá-o-á.",
       "D": "Quando ele vim o erro, vai corrigir.",
       "E": "Quando ele vindo o erro, vai corrigir."
     },
     "answer": "B",
     "explanation": "Futuro do subjuntivo de ver: quando ele vir.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5P3",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "No tema \"Verbos (tempo, modo, voz)\", assinale a alternativa correta.",
     "options": {
-      "A": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "B": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "C": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-      "D": "Sin├┤nimo = sentido parecido no contexto.",
-      "E": "Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos)."
+      "A": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "B": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "C": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+      "D": "Sinônimo = sentido parecido no contexto.",
+      "E": "Voz passiva analítica: ser + particípio (foram preenchidos)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Voz passiva analítica: ser + particípio (foram preenchidos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P5X1",
     "area": "Portugues",
     "topicId": "P5",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Sobre \"Verbos (tempo, modo, voz)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Subjuntivo: d├║vida/condi├º├úo/hip├│tese (se eu mantiver, quando ele vier).",
+      "A": "Subjuntivo: dúvida/condição/hipótese (se eu mantiver, quando ele vier).",
       "B": "Item correto do tema.",
-      "C": "Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos).",
-      "D": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
-      "E": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada)."
+      "C": "Voz passiva analítica: ser + particípio (foram preenchidos).",
+      "D": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
+      "E": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada)."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6G1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Pronomes (emprego e referência)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Escolher referente mais pr├│ximo, mas semanticamente errado."
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Escolher referente mais próximo, mas semanticamente errado."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Escolher referente mais pr├│ximo, mas semanticamente errado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Escolher referente mais próximo, mas semanticamente errado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6E1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Em \"Comprei o manual e o estudei\", o pronome \"o\" retoma:",
     "options": {
       "A": "eu",
       "B": "o manual",
       "C": "o estudo",
       "D": "a compra",
-      "E": "ningu├®m"
+      "E": "ninguém"
     },
     "answer": "B",
     "explanation": "Retoma \"o manual\".",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6P1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Pronomes (emprego e referência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
-      "B": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
-      "C": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-      "D": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-      "E": "Subjuntivo: d├║vida/condi├º├úo/hip├│tese (se eu mantiver, quando ele vier)."
+      "A": "Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
+      "B": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
+      "C": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+      "D": "Pronome retoma termo anterior (referência anafórica).",
+      "E": "Subjuntivo: dúvida/condição/hipótese (se eu mantiver, quando ele vier)."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Pronome retoma termo anterior (referência anafórica).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6P2",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Pronomes (emprego e referência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "B": "Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar).",
-      "C": "Chegar/ir = a (n├úo em).",
+      "A": "Olhe a função no contexto, não só a palavra isolada.",
+      "B": "Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar).",
+      "C": "Chegar/ir = a (não em).",
       "D": "Confirme pelo sentido: quem 'ele' substitui?",
-      "E": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...)."
+      "E": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...)."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: Confirme pelo sentido: quem 'ele' substitui?",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6R1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Pronomes (emprego e referência)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Importante para coes├úo e interpreta├º├úo.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Importante para coesão e interpretação.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "D",
-    "explanation": "Resumo correto: Importante para coes├úo e interpreta├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Importante para coesão e interpretação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6A1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Pronomes (emprego e refer├¬ncia)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Pronomes (emprego e referência)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "D": "Perguntam a quem o pronome se refere.",
-      "E": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal."
+      "E": "Evita situações práticas e cobra somente legislação municipal."
     },
     "answer": "D",
     "explanation": "Perguntam a quem o pronome se refere.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6M1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Em \"O supervisor entregou o mapa ao recenseador e pediu que ele conferisse o setor\", o pronome \"ele\" retoma:",
     "options": {
       "A": "o supervisor",
       "B": "o mapa",
       "C": "o recenseador",
       "D": "o setor",
-      "E": "um termo n├úo mencionado"
+      "E": "um termo não mencionado"
     },
     "answer": "C",
     "explanation": "Pelo sentido, refere-se ao recenseador.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6M2",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "M├®dia",
-    "stem": "Em \"Entreguei os formul├írios ao supervisor e os revisei depois\", o pronome \"os\" retoma:",
+    "difficulty": "Média",
+    "stem": "Em \"Entreguei os formulários ao supervisor e os revisei depois\", o pronome \"os\" retoma:",
     "options": {
       "A": "o supervisor",
-      "B": "os formul├írios",
+      "B": "os formulários",
       "C": "a entrega",
       "D": "o recenseador",
       "E": "os dias"
     },
     "answer": "B",
-    "explanation": "Retoma \"os formul├írios\".",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Retoma \"os formulários\".",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6P3",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Pronomes (emprego e referência)\", assinale a alternativa correta.",
     "options": {
-      "A": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "B": "Vocativo usa v├¡rgula (Recenseador, fa├ºa...).",
-      "C": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "D": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-      "E": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo."
+      "A": "Olhe a função no contexto, não só a palavra isolada.",
+      "B": "Vocativo usa vírgula (Recenseador, faça...).",
+      "C": "Não separe sujeito e verbo com vírgula.",
+      "D": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+      "E": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P6X1",
     "area": "Portugues",
     "topicId": "P6",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Pronomes (emprego e refer├¬ncia)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Pronomes (emprego e referência)\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Item correto do tema.",
       "B": "Confirme pelo sentido: quem 'ele' substitui?",
-      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "D": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica).",
-      "E": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o)."
+      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "D": "Pronome retoma termo anterior (referência anafórica).",
+      "E": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o)."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7D1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "Dif├¡cil",
-    "stem": "A v├¡rgula est├í corretamente empregada em:",
+    "difficulty": "Difícil",
+    "stem": "A vírgula está corretamente empregada em:",
     "options": {
       "A": "O recenseador que chegou cedo, iniciou a coleta.",
       "B": "O recenseador, que chegou cedo, iniciou a coleta.",
@@ -4841,287 +4841,287 @@ const QUESTION_BANK = [
       "E": "O recenseador que chegou, cedo iniciou a coleta."
     },
     "answer": "B",
-    "explanation": "Ora├º├úo adjetiva explicativa entre v├¡rgulas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Oração adjetiva explicativa entre vírgulas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7G1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Pontua├º├úo\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Pontuação\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "V├¡rgula antes de 'e' quando o sujeito ├® o mesmo (geralmente errado).",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "B": "Vírgula antes de 'e' quando o sujeito é o mesmo (geralmente errado).",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: V├¡rgula antes de 'e' quando o sujeito ├® o mesmo (geralmente errado).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Vírgula antes de 'e' quando o sujeito é o mesmo (geralmente errado).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7P1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Pontua├º├úo\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Pontuação\", assinale a alternativa correta.",
     "options": {
       "A": "Confirme pelo sentido: quem 'ele' substitui?",
-      "B": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "C": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-      "D": "Formas que caem: manter->mantiver; ver->vir; p├┤r->puser; fazer->fizer.",
-      "E": "Ant├┤nimo = sentido oposto."
+      "B": "Não separe sujeito e verbo com vírgula.",
+      "C": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+      "D": "Formas que caem: manter->mantiver; ver->vir; pôr->puser; fazer->fizer.",
+      "E": "Antônimo = sentido oposto."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: N├úo separe sujeito e verbo com v├¡rgula.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Não separe sujeito e verbo com vírgula.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7P2",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Pontua├º├úo\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Pontuação\", assinale a alternativa correta.",
     "options": {
-      "A": "Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
-      "B": "Fazer/haver impessoais: faz dois meses; houve problemas (n├úo houveram).",
-      "C": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "D": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "E": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente."
+      "A": "Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
+      "B": "Fazer/haver impessoais: faz dois meses; houve problemas (não houveram).",
+      "C": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "D": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "E": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7R1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Pontua├º├úo\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Pontuação\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "C": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Erros comuns: v├¡rgula entre sujeito e verbo."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "C": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Erros comuns: vírgula entre sujeito e verbo."
     },
     "answer": "E",
-    "explanation": "Resumo correto: Erros comuns: v├¡rgula entre sujeito e verbo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Erros comuns: vírgula entre sujeito e verbo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7A1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Pontua├º├úo\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Pontuação\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Assinale a alternativa com pontua├º├úo correta.",
-      "E": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico."
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Assinale a alternativa com pontuação correta.",
+      "E": "Cobra apenas datas históricas sem relação com o conteúdo técnico."
     },
     "answer": "D",
-    "explanation": "Assinale a alternativa com pontua├º├úo correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Assinale a alternativa com pontuação correta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7M1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa em que a v├¡rgula est├í empregada corretamente.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa em que a vírgula está empregada corretamente.",
     "options": {
       "A": "O recenseador, visitou o estabelecimento.",
       "B": "O recenseador visitou o estabelecimento, e entregou o comprovante.",
-      "C": "No per├¡odo da manh├ú, o recenseador visitou tr├¬s estabelecimentos.",
+      "C": "No período da manhã, o recenseador visitou três estabelecimentos.",
       "D": "O recenseador visitou, o estabelecimento rural.",
       "E": "Visitou, o recenseador o estabelecimento."
     },
     "answer": "C",
-    "explanation": "Adjunto adverbial antecipado separado por v├¡rgula.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Adjunto adverbial antecipado separado por vírgula.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7M2",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "A pontua├º├úo est├í correta em:",
+    "difficulty": "Média",
+    "stem": "A pontuação está correta em:",
     "options": {
-      "A": "Recenseador, fa├ºa a confer├¬ncia dos dados.",
-      "B": "Recenseador fa├ºa, a confer├¬ncia dos dados.",
-      "C": "Recenseador fa├ºa a confer├¬ncia, dos dados.",
-      "D": "Recenseador fa├ºa a confer├¬ncia dos, dados.",
-      "E": "Recenseador fa├ºa a confer├¬ncia dos dados,."
+      "A": "Recenseador, faça a conferência dos dados.",
+      "B": "Recenseador faça, a conferência dos dados.",
+      "C": "Recenseador faça a conferência, dos dados.",
+      "D": "Recenseador faça a conferência dos, dados.",
+      "E": "Recenseador faça a conferência dos dados,."
     },
     "answer": "A",
-    "explanation": "Vocativo \"Recenseador\" separado por v├¡rgula.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Vocativo \"Recenseador\" separado por vírgula.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7P3",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Pontua├º├úo\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Pontuação\", assinale a alternativa correta.",
     "options": {
-      "A": "Vocativo usa v├¡rgula (Recenseador, fa├ºa...).",
-      "B": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso.",
+      "A": "Vocativo usa vírgula (Recenseador, faça...).",
+      "B": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso.",
       "C": "Confirme pelo sentido: quem 'ele' substitui?",
-      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "E": "Ordem l├│gica: cronologia/causa-efeito."
+      "D": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "E": "Ordem lógica: cronologia/causa-efeito."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Vocativo usa v├¡rgula (Recenseador, fa├ºa...).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Vocativo usa vírgula (Recenseador, faça...).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7P4",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Pontua├º├úo\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Pontuação\", assinale a alternativa correta.",
     "options": {
-      "A": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
-      "B": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto n├úo diz isso.",
-      "C": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada.",
-      "D": "Hom├┤nimos/par├┤nimos: palavras parecidas na forma/som (cess├úo/se├º├úo/sess├úo; ratificar/retificar).",
-      "E": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo."
+      "A": "Oração explicativa entre vírgulas; restritiva sem.",
+      "B": "Elimine alternativas exageradas ('sempre', 'nunca', 'apenas') quando o texto não diz isso.",
+      "C": "Olhe a função no contexto, não só a palavra isolada.",
+      "D": "Homônimos/parônimos: palavras parecidas na forma/som (cessão/seção/sessão; ratificar/retificar).",
+      "E": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Oração explicativa entre vírgulas; restritiva sem.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P7X1",
     "area": "Portugues",
     "topicId": "P7",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Pontua├º├úo\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Pontuação\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "B": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-      "C": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "D": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.",
-      "E": "Vocativo usa v├¡rgula (Recenseador, fa├ºa...)."
+      "A": "Não separe sujeito e verbo com vírgula.",
+      "B": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+      "C": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "D": "Oração explicativa entre vírgulas; restritiva sem.",
+      "E": "Vocativo usa vírgula (Recenseador, faça...)."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8D1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "Dif├¡cil",
-    "stem": "Assinale a alternativa correta quanto ├á reg├¬ncia/uso do pronome relativo.",
+    "difficulty": "Difícil",
+    "stem": "Assinale a alternativa correta quanto à regência/uso do pronome relativo.",
     "options": {
-      "A": "Este ├® o setor que eu me refiro.",
-      "B": "Este ├® o setor a que eu me refiro.",
-      "C": "Este ├® o setor cujo eu me refiro.",
-      "D": "Este ├® o setor onde eu me refiro.",
-      "E": "Este ├® o setor o qual eu me refiro."
+      "A": "Este é o setor que eu me refiro.",
+      "B": "Este é o setor a que eu me refiro.",
+      "C": "Este é o setor cujo eu me refiro.",
+      "D": "Este é o setor onde eu me refiro.",
+      "E": "Este é o setor o qual eu me refiro."
     },
     "answer": "B",
     "explanation": "Referir-se a algo: setor a que eu me refiro.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8G1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Reg├¬ncia nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Regência nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "Usar 'assistiu o filme' em norma-padr├úo (prefira 'assistiu ao filme')."
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "Usar 'assistiu o filme' em norma-padrão (prefira 'assistiu ao filme')."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Usar 'assistiu o filme' em norma-padr├úo (prefira 'assistiu ao filme').",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Usar 'assistiu o filme' em norma-padrão (prefira 'assistiu ao filme').",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8P1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Reg├¬ncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Regência nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos).",
+      "A": "Voz passiva analítica: ser + particípio (foram preenchidos).",
       "B": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "C": "Fazer/haver impessoais: faz dois meses; houve problemas (n├úo houveram).",
+      "C": "Fazer/haver impessoais: faz dois meses; houve problemas (não houveram).",
       "D": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
       "E": "Assistir (ver/presenciar) = assistir A algo."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Assistir (ver/presenciar) = assistir A algo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8P2",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Reg├¬ncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Regência nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Uso b├ísico: o/a/os/as como pronome obl├¡quo (comprei-o/estudei-o).",
-      "B": "Chegar/ir = a (n├úo em).",
+      "A": "Uso básico: o/a/os/as como pronome oblíquo (comprei-o/estudei-o).",
+      "B": "Chegar/ir = a (não em).",
       "C": "Acentos diferenciais retirados em muitos casos pelo acordo (ex.: heroico sem acento).",
-      "D": "Vocabul├írio em contexto: troque pela palavra testando no trecho.",
-      "E": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada)."
+      "D": "Vocabulário em contexto: troque pela palavra testando no trecho.",
+      "E": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Chegar/ir = a (n├úo em).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Chegar/ir = a (não em).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8R1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Reg├¬ncia nominal e verbal\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Regência nominal e verbal\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema cl├íssico da Cesgranrio.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Tema clássico da Cesgranrio.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "A",
-    "explanation": "Resumo correto: Tema cl├íssico da Cesgranrio.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Tema clássico da Cesgranrio.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8A1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Reg├¬ncia nominal e verbal\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Regência nominal e verbal\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "C": "Completar lacuna com preposi├º├úo/reg├¬ncia correta.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico."
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
+      "C": "Completar lacuna com preposição/regência correta.",
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Cobra apenas datas históricas sem relação com o conteúdo técnico."
     },
     "answer": "C",
-    "explanation": "Completar lacuna com preposi├º├úo/reg├¬ncia correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Completar lacuna com preposição/regência correta.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8M1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa que apresenta reg├¬ncia verbal adequada ├á norma-padr├úo.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa que apresenta regência verbal adequada à norma-padrão.",
     "options": {
       "A": "O recenseador assistiu o treinamento ontem.",
       "B": "O recenseador assistiu ao treinamento ontem.",
@@ -5131,439 +5131,439 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "Assistir (presenciar) = VTI: assistiu ao treinamento.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8M2",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa com reg├¬ncia correta.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa com regência correta.",
     "options": {
-      "A": "Prefiro mais caf├® do que ch├í.",
-      "B": "Prefiro caf├® a ch├í.",
-      "C": "Prefiro caf├® do que ch├í.",
-      "D": "Prefiro mais caf├® a ch├í.",
-      "E": "Prefiro caf├® que ch├í."
+      "A": "Prefiro mais café do que chá.",
+      "B": "Prefiro café a chá.",
+      "C": "Prefiro café do que chá.",
+      "D": "Prefiro mais café a chá.",
+      "E": "Prefiro café que chá."
     },
     "answer": "B",
     "explanation": "Preferir X a Y (sem \"mais\", sem \"do que\").",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8P3",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Reg├¬ncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Regência nominal e verbal\", assinale a alternativa correta.",
     "options": {
       "A": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
       "B": "Obedecer/desobedecer = a.",
-      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: a├º├úo/estado. Adv├®rbio: modifica verbo/adjetivo/adv├®rbio.",
-      "D": "Pronome: substitui/acompanha substantivo. Preposi├º├úo/conjun├º├úo: conectam termos/ora├º├Áes.",
-      "E": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente."
+      "C": "Substantivo: nomeia. Adjetivo: qualifica. Verbo: ação/estado. Advérbio: modifica verbo/adjetivo/advérbio.",
+      "D": "Pronome: substitui/acompanha substantivo. Preposição/conjunção: conectam termos/orações.",
+      "E": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente."
     },
     "answer": "B",
     "explanation": "Conforme a apostila: Obedecer/desobedecer = a.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8P4",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Reg├¬ncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Regência nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Vocabul├írio em contexto: troque pela palavra testando no trecho.",
-      "B": "Guarde regras comuns: por que/por qu├¬/porque/porqu├¬; mal/mau; h├í/a.",
+      "A": "Vocabulário em contexto: troque pela palavra testando no trecho.",
+      "B": "Guarde regras comuns: por que/por quê/porque/porquê; mal/mau; há/a.",
       "C": "Referir-se a; aspirar a (desejar).",
       "D": "Confirme pelo sentido: quem 'ele' substitui?",
-      "E": "Compreens├úo: est├í dito. Infer├¬ncia: est├í sugerido/decorre logicamente."
+      "E": "Compreensão: está dito. Inferência: está sugerido/decorre logicamente."
     },
     "answer": "C",
     "explanation": "Conforme a apostila: Referir-se a; aspirar a (desejar).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P8X1",
     "area": "Portugues",
     "topicId": "P8",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Reg├¬ncia nominal e verbal\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Regência nominal e verbal\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Assistir (ver/presenciar) = assistir A algo.",
-      "B": "Chegar/ir = a (n├úo em).",
+      "B": "Chegar/ir = a (não em).",
       "C": "Referir-se a; aspirar a (desejar).",
       "D": "Obedecer/desobedecer = a.",
-      "E": "Ora├º├úo explicativa entre v├¡rgulas; restritiva sem."
+      "E": "Oração explicativa entre vírgulas; restritiva sem."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Ora├º├úo explicativa entre v├¡rgulas; restritiva sem.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Oração explicativa entre vírgulas; restritiva sem.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9G1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Concord├óncia nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Concordância nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Fazer plural para tempo (fazem dois meses = errado).",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Fazer plural para tempo (fazem dois meses = errado).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Fazer plural para tempo (fazem dois meses = errado).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9G2",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Concord├óncia nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Concordância nominal e verbal\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "Concordar com palavra atrativa e n├úo com sujeito."
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "Concordar com palavra atrativa e não com sujeito."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Concordar com palavra atrativa e n├úo com sujeito.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Concordar com palavra atrativa e não com sujeito.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9E1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "F├ícil",
-    "stem": "Assinale a frase com concord├óncia correta.",
+    "difficulty": "Fácil",
+    "stem": "Assinale a frase com concordância correta.",
     "options": {
       "A": "Os dados foi conferidos.",
-      "B": "As informa├º├Áes foram conferidas.",
-      "C": "As informa├º├Áes foi conferida.",
-      "D": "Os question├írio foram conferidos.",
+      "B": "As informações foram conferidas.",
+      "C": "As informações foi conferida.",
+      "D": "Os questionário foram conferidos.",
       "E": "As entrevista foram conferida."
     },
     "answer": "B",
-    "explanation": "Concord├óncia correta: As informa├º├Áes foram conferidas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Concordância correta: As informações foram conferidas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9P1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Concord├óncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Concordância nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "B": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "C": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
+      "A": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "B": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "C": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
       "D": "Referir-se a; aspirar a (desejar).",
       "E": "Sempre confirme pelo contexto da frase."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Verbo concorda com núcleo do sujeito (não com termo próximo).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9P2",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Concord├óncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Concordância nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Fazer/haver impessoais: faz dois meses; houve problemas (n├úo houveram).",
+      "A": "Fazer/haver impessoais: faz dois meses; houve problemas (não houveram).",
       "B": "Assistir (ver/presenciar) = assistir A algo.",
       "C": "Sempre confirme pelo contexto da frase.",
-      "D": "Chegar/ir = a (n├úo em).",
-      "E": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...)."
+      "D": "Chegar/ir = a (não em).",
+      "E": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...)."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Fazer/haver impessoais: faz dois meses; houve problemas (n├úo houveram).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Fazer/haver impessoais: faz dois meses; houve problemas (não houveram).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9R1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Concord├óncia nominal e verbal\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Concordância nominal e verbal\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Tamb├®m cl├íssico e f├ícil de pontuar com treino.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Também clássico e fácil de pontuar com treino.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "B",
-    "explanation": "Resumo correto: Tamb├®m cl├íssico e f├ícil de pontuar com treino.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Também clássico e fácil de pontuar com treino.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9A1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Concord├óncia nominal e verbal\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Concordância nominal e verbal\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "B": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "E": "Assinale a frase correta."
     },
     "answer": "E",
     "explanation": "Assinale a frase correta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9M1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a alternativa em que a concord├óncia verbal est├í correta.",
+    "difficulty": "Média",
+    "stem": "Assinale a alternativa em que a concordância verbal está correta.",
     "options": {
-      "A": "Fazem dois meses que a coleta come├ºou.",
+      "A": "Fazem dois meses que a coleta começou.",
       "B": "Houveram muitos problemas no setor.",
       "C": "Existe muitas dificuldades no caminho.",
-      "D": "Faz dois meses que a coleta come├ºou.",
+      "D": "Faz dois meses que a coleta começou.",
       "E": "Devem haver muitos estabelecimentos."
     },
     "answer": "D",
-    "explanation": "Fazer (tempo) ├® impessoal: Faz dois meses...",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Fazer (tempo) é impessoal: Faz dois meses...",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9M2",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "M├®dia",
-    "stem": "A concord├óncia nominal est├í correta em:",
+    "difficulty": "Média",
+    "stem": "A concordância nominal está correta em:",
     "options": {
-      "A": "├ë proibido entrada de pessoas estranhas.",
-      "B": "├ë proibida a entrada de pessoas estranhas.",
-      "C": "├ë proibido a entrada de pessoas estranhas.",
-      "D": "├ë proibida entrada de pessoas estranhas.",
-      "E": "├ë proibidas a entrada de pessoas estranhas."
+      "A": "É proibido entrada de pessoas estranhas.",
+      "B": "É proibida a entrada de pessoas estranhas.",
+      "C": "É proibido a entrada de pessoas estranhas.",
+      "D": "É proibida entrada de pessoas estranhas.",
+      "E": "É proibidas a entrada de pessoas estranhas."
     },
     "answer": "B",
     "explanation": "Com artigo \"a entrada\", concorda: proibida.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9P3",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Concord├óncia nominal e verbal\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Concordância nominal e verbal\", assinale a alternativa correta.",
     "options": {
-      "A": "Chegar/ir = a (n├úo em).",
-      "B": "Pronome: substitui/acompanha substantivo. Preposi├º├úo/conjun├º├úo: conectam termos/ora├º├Áes.",
+      "A": "Chegar/ir = a (não em).",
+      "B": "Pronome: substitui/acompanha substantivo. Preposição/conjunção: conectam termos/orações.",
       "C": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
-      "D": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada).",
-      "E": "Olhe a fun├º├úo no contexto, n├úo s├│ a palavra isolada."
+      "D": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada).",
+      "E": "Olhe a função no contexto, não só a palavra isolada."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P9X1",
     "area": "Portugues",
     "topicId": "P9",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Concord├óncia nominal e verbal\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Concordância nominal e verbal\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
+      "A": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
       "B": "Item correto do tema.",
-      "C": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada).",
-      "D": "Fazer/haver impessoais: faz dois meses; houve problemas (n├úo houveram).",
+      "C": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada).",
+      "D": "Fazer/haver impessoais: faz dois meses; houve problemas (não houveram).",
       "E": "Leia o enunciado antes e depois o texto (saiba o que procurar)."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Leia o enunciado antes e depois o texto (saiba o que procurar).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Leia o enunciado antes e depois o texto (saiba o que procurar).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10D1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "Dif├¡cil",
-    "stem": "Em \"O recenseador chegou cedo, por├®m o informante n├úo estava\", o conectivo \"por├®m\" estabelece rela├º├úo de:",
+    "difficulty": "Difícil",
+    "stem": "Em \"O recenseador chegou cedo, porém o informante não estava\", o conectivo \"porém\" estabelece relação de:",
     "options": {
-      "A": "adi├º├úo",
-      "B": "oposi├º├úo/adversidade",
-      "C": "conclus├úo",
-      "D": "explica├º├úo",
+      "A": "adição",
+      "B": "oposição/adversidade",
+      "C": "conclusão",
+      "D": "explicação",
       "E": "causa"
     },
     "answer": "B",
-    "explanation": "Por├®m ├® conjun├º├úo adversativa (oposi├º├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Porém é conjunção adversativa (oposição).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10G1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Estrutura e sequência lógica / coesão\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Usar conectivo com sentido errado.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Usar conectivo com sentido errado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Usar conectivo com sentido errado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10E1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "F├ícil",
-    "stem": "Um par├ígrafo bem constru├¡do deve apresentar:",
+    "difficulty": "Fácil",
+    "stem": "Um parágrafo bem construído deve apresentar:",
     "options": {
-      "A": "frases sem rela├º├úo entre si",
-      "B": "ideias organizadas com coer├¬ncia e conex├úo",
-      "C": "apenas palavras dif├¡ceis",
+      "A": "frases sem relação entre si",
+      "B": "ideias organizadas com coerência e conexão",
+      "C": "apenas palavras difíceis",
       "D": "somente uma palavra",
-      "E": "repeti├º├úo sem prop├│sito"
+      "E": "repetição sem propósito"
     },
     "answer": "B",
-    "explanation": "Coes├úo e coer├¬ncia organizam o par├ígrafo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Coesão e coerência organizam o parágrafo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10P1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estrutura e sequência lógica / coesão\", assinale a alternativa correta.",
     "options": {
-      "A": "Conectivos indicam rela├º├úo: por├®m (oposi├º├úo), portanto (conclus├úo), porque (causa), embora (concess├úo).",
-      "B": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
+      "A": "Conectivos indicam relação: porém (oposição), portanto (conclusão), porque (causa), embora (concessão).",
+      "B": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
       "C": "Leia o enunciado antes e depois o texto (saiba o que procurar).",
-      "D": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "E": "Volte ao texto para justificar a alternativa: a prova ├® de texto, n├úo de opini├úo."
+      "D": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "E": "Volte ao texto para justificar a alternativa: a prova é de texto, não de opinião."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Conectivos indicam rela├º├úo: por├®m (oposi├º├úo), portanto (conclus├úo), porque (causa), embora (concess├úo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Conectivos indicam relação: porém (oposição), portanto (conclusão), porque (causa), embora (concessão).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10P2",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Estrutura e sequência lógica / coesão\", assinale a alternativa correta.",
     "options": {
-      "A": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "B": "Revise acentua├º├úo de parox├¡tonas terminadas em ditongo, hiatos (sa-├║-de), ox├¡tonas/monoss├¡labos t├┤nicos.",
-      "C": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-      "D": "Concord├óncia nominal: artigo/determinante acompanha substantivo (├® proibida a entrada).",
-      "E": "Pronome retoma termo anterior (refer├¬ncia anaf├│rica)."
+      "A": "Não separe sujeito e verbo com vírgula.",
+      "B": "Revise acentuação de paroxítonas terminadas em ditongo, hiatos (sa-ú-de), oxítonas/monossílabos tônicos.",
+      "C": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+      "D": "Concordância nominal: artigo/determinante acompanha substantivo (é proibida a entrada).",
+      "E": "Pronome retoma termo anterior (referência anafórica)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10R1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Estrutura e sequência lógica / coesão\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Menos frequente, mas r├ípido.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio."
+      "A": "Menos frequente, mas rápido.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário."
     },
     "answer": "A",
-    "explanation": "Resumo correto: Menos frequente, mas r├ípido.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Menos frequente, mas rápido.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10A1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Estrutura e sequ├¬ncia l├│gica / coes├úo\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Estrutura e sequência lógica / coesão\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Escolher conectivo que mant├®m a l├│gica."
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Escolher conectivo que mantém a lógica."
     },
     "answer": "E",
-    "explanation": "Escolher conectivo que mant├®m a l├│gica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Escolher conectivo que mantém a lógica.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10M1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "M├®dia",
-    "stem": "Assinale a op├º├úo que apresenta conectivo adequado para indicar conclus├úo: \"O produtor n├úo estava no local; ______, o recenseador marcou novo retorno.\"",
+    "difficulty": "Média",
+    "stem": "Assinale a opção que apresenta conectivo adequado para indicar conclusão: \"O produtor não estava no local; ______, o recenseador marcou novo retorno.\"",
     "options": {
-      "A": "por├®m",
+      "A": "porém",
       "B": "portanto",
       "C": "embora",
       "D": "porque",
       "E": "mas"
     },
     "answer": "B",
-    "explanation": "Portanto indica conclus├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Portanto indica conclusão.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10P3",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Estrutura e sequência lógica / coesão\", assinale a alternativa correta.",
     "options": {
-      "A": "Voz passiva anal├¡tica: ser + partic├¡pio (foram preenchidos).",
-      "B": "Adjunto adverbial antecipado pode vir com v├¡rgula (No per├¡odo da manh├ú, ...).",
-      "C": "Verbo concorda com n├║cleo do sujeito (n├úo com termo pr├│ximo).",
-      "D": "N├úo separe sujeito e verbo com v├¡rgula.",
-      "E": "Ordem l├│gica: cronologia/causa-efeito."
+      "A": "Voz passiva analítica: ser + particípio (foram preenchidos).",
+      "B": "Adjunto adverbial antecipado pode vir com vírgula (No período da manhã, ...).",
+      "C": "Verbo concorda com núcleo do sujeito (não com termo próximo).",
+      "D": "Não separe sujeito e verbo com vírgula.",
+      "E": "Ordem lógica: cronologia/causa-efeito."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Ordem l├│gica: cronologia/causa-efeito.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Ordem lógica: cronologia/causa-efeito.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "P10X1",
     "area": "Portugues",
     "topicId": "P10",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Estrutura e sequ├¬ncia l├│gica / coes├úo\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Estrutura e sequência lógica / coesão\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Vocabul├írio em contexto: troque pela palavra testando no trecho.",
-      "B": "Ordem l├│gica: cronologia/causa-efeito.",
-      "C": "Par├ígrafo coerente: ideia principal + desenvolvimento + conclus├úo.",
-      "D": "Conectivos indicam rela├º├úo: por├®m (oposi├º├úo), portanto (conclus├úo), porque (causa), embora (concess├úo).",
+      "A": "Vocabulário em contexto: troque pela palavra testando no trecho.",
+      "B": "Ordem lógica: cronologia/causa-efeito.",
+      "C": "Parágrafo coerente: ideia principal + desenvolvimento + conclusão.",
+      "D": "Conectivos indicam relação: porém (oposição), portanto (conclusão), porque (causa), embora (concessão).",
       "E": "Item correto do tema."
     },
     "answer": "A",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Vocabul├írio em contexto: troque pela palavra testando no trecho.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Vocabulário em contexto: troque pela palavra testando no trecho.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1D1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "Dif├¡cil",
-    "stem": "Um valor sofreu aumento de 20% e, em seguida, desconto de 20%. Em rela├º├úo ao valor inicial, o resultado final foi:",
+    "difficulty": "Difícil",
+    "stem": "Um valor sofreu aumento de 20% e, em seguida, desconto de 20%. Em relação ao valor inicial, o resultado final foi:",
     "options": {
       "A": "igual ao valor inicial",
       "B": "4% maior",
@@ -5573,47 +5573,47 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "1,20 x 0,80 = 0,96 (queda de 4%).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1G1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Somar 20% e -20% e achar que volta ao mesmo (n├úo volta: 0,96).",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Somar 20% e -20% e achar que volta ao mesmo (não volta: 0,96).",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Somar 20% e -20% e achar que volta ao mesmo (n├úo volta: 0,96).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Somar 20% e -20% e achar que volta ao mesmo (não volta: 0,96).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1G2",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "D": "Confundir desconto com valor final.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Confundir desconto com valor final.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir desconto com valor final.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1E1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "Um produto custava R$ 200,00 e teve desconto de 10%. O valor do desconto foi:",
     "options": {
       "A": "R$ 10,00",
@@ -5624,14 +5624,14 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "10% de 200 = 20.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1E2",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "F├ícil",
-    "stem": "50% de 80 ├®:",
+    "difficulty": "Fácil",
+    "stem": "50% de 80 é:",
     "options": {
       "A": "20",
       "B": "30",
@@ -5641,82 +5641,82 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Metade de 80 = 40.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1P1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa correta.",
     "options": {
       "A": "Tempo: 1 h = 60 min; 1 min = 60 s.",
       "B": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "C": "Leia o problema e monte a conta.",
       "D": "% = por 100. 10% de 200 = 0,10x200=20.",
-      "E": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓."
+      "E": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm²."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: % = por 100. 10% de 200 = 0,10x200=20.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1P2",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa correta.",
     "options": {
-      "A": "MDC: maior divisor comum (dividir em partes iguais m├íximas).",
-      "B": "Identifique grandezas e se s├úo diretas ou inversas.",
+      "A": "MDC: maior divisor comum (dividir em partes iguais máximas).",
+      "B": "Identifique grandezas e se são diretas ou inversas.",
       "C": "Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
-      "D": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
+      "D": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
       "E": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140."
     },
     "answer": "C",
     "explanation": "Conforme a apostila: Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1R1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "B": "Um dos assuntos mais cobrados em Matem├ítica.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "B": "Um dos assuntos mais cobrados em Matemática.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "B",
-    "explanation": "Resumo correto: Um dos assuntos mais cobrados em Matem├ítica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Um dos assuntos mais cobrados em Matemática.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1A1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Porcentagem (desconto, acr├®scimo, taxa)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Porcentagem (desconto, acréscimo, taxa)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
       "B": "Problema contextualizado (meta, desconto, aumento, percentual de tabela).",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "D": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "E": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico."
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
+      "D": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "E": "Cobra apenas datas históricas sem relação com o conteúdo técnico."
     },
     "answer": "B",
     "explanation": "Problema contextualizado (meta, desconto, aumento, percentual de tabela).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1M1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "Em um setor, 60% dos 250 estabelecimentos j├í foram recenseados. Quantos estabelecimentos ainda faltam recensear?",
+    "difficulty": "Média",
+    "stem": "Em um setor, 60% dos 250 estabelecimentos já foram recenseados. Quantos estabelecimentos ainda faltam recensear?",
     "options": {
       "A": "100",
       "B": "120",
@@ -5726,13 +5726,13 @@ const QUESTION_BANK = [
     },
     "answer": "A",
     "explanation": "60% de 250 = 150. Faltam 250-150 = 100.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1M2",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Uma equipe cumpriu 85% da meta de 200 visitas. Quantas visitas foram realizadas?",
     "options": {
       "A": "160",
@@ -5743,14 +5743,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "85% de 200 = 170.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1M3",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "Um valor de R$ 500,00 aumentou 12%. O novo valor ├®:",
+    "difficulty": "Média",
+    "stem": "Um valor de R$ 500,00 aumentou 12%. O novo valor é:",
     "options": {
       "A": "R$ 512,00",
       "B": "R$ 540,00",
@@ -5760,65 +5760,65 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "12% de 500=60; 500+60=560.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1P3",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa correta.",
     "options": {
       "A": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "B": "Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
-      "C": "Paralelep├¡pedo: volume = comp x larg x alt.",
-      "D": "MDC: maior divisor comum (dividir em partes iguais m├íximas).",
+      "B": "Aumentos/descontos sucessivos: multiplique fatores (não some %).",
+      "C": "Paralelepípedo: volume = comp x larg x alt.",
+      "D": "MDC: maior divisor comum (dividir em partes iguais máximas).",
       "E": "Tempo: 1 h = 60 min; 1 min = 60 s."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Aumentos/descontos sucessivos: multiplique fatores (não some %).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1P4",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
+      "A": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
       "B": "Para achar 'quanto falta': total - parte.",
-      "C": "Identifique grandezas e se s├úo diretas ou inversas.",
+      "C": "Identifique grandezas e se são diretas ou inversas.",
       "D": "Sinais: cuidado com negativos.",
-      "E": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo."
+      "E": "Ordem: parênteses, multiplicação/divisão, soma/subtração."
     },
     "answer": "B",
     "explanation": "Conforme a apostila: Para achar 'quanto falta': total - parte.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M1X1",
     "area": "Matematica",
     "topicId": "M1",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Porcentagem (desconto, acr├®scimo, taxa)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Porcentagem (desconto, acréscimo, taxa)\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "% = por 100. 10% de 200 = 0,10x200=20.",
-      "B": "Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
+      "B": "Aumentos/descontos sucessivos: multiplique fatores (não some %).",
       "C": "Para achar 'quanto falta': total - parte.",
       "D": "Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
-      "E": "Propor├º├úo: igualdade de raz├Áes (a/b=c/d)."
+      "E": "Proporção: igualdade de razões (a/b=c/d)."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Propor├º├úo: igualdade de raz├Áes (a/b=c/d).\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Proporção: igualdade de razões (a/b=c/d).\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2D1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "Dif├¡cil",
-    "stem": "Um tanque tem capacidade de 2,4 m┬│. Essa capacidade equivale a:",
+    "difficulty": "Difícil",
+    "stem": "Um tanque tem capacidade de 2,4 m³. Essa capacidade equivale a:",
     "options": {
       "A": "240 litros",
       "B": "2.400 litros",
@@ -5827,51 +5827,51 @@ const QUESTION_BANK = [
       "E": "240.000 litros"
     },
     "answer": "B",
-    "explanation": "1 m┬│ = 1000 L, ent├úo 2,4 m┬│ = 2400 L.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "1 m³ = 1000 L, então 2,4 m³ = 2400 L.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2G1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "B": "Confundir m┬▓ com m (├írea escala diferente).",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "B": "Confundir m² com m (área escala diferente).",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Confundir m┬▓ com m (├írea escala diferente).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir m² com m (área escala diferente).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2G2",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Errar 1 m┬│ (├® 1000 L, n├úo 100).",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Errar 1 m³ (é 1000 L, não 100).",
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Errar 1 m┬│ (├® 1000 L, n├úo 100).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Errar 1 m³ (é 1000 L, não 100).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2P5",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
     "options": {
-      "A": "Paralelep├¡pedo: volume = comp x larg x alt.",
+      "A": "Paralelepípedo: volume = comp x larg x alt.",
       "B": "Somar/subtrair: use denominador comum (MMC).",
       "C": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
       "D": "Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
@@ -5879,13 +5879,13 @@ const QUESTION_BANK = [
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Tempo: 1 h = 60 min; 1 min = 60 s.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2E1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "1,5 km equivalem a:",
     "options": {
       "A": "150 m",
@@ -5896,13 +5896,13 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "1 km = 1000 m.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2E2",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "F├ícil",
+    "difficulty": "Fácil",
     "stem": "2 horas e 30 minutos equivalem a:",
     "options": {
       "A": "130 minutos",
@@ -5913,99 +5913,99 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "2h=120 min + 30 = 150.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2P1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
     "options": {
-      "A": "Propor├º├úo: igualdade de raz├Áes (a/b=c/d).",
-      "B": "Raz├úo: compara├º├úo por divis├úo (a:b).",
-      "C": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
-      "D": "Monte a equa├º├úo a partir do texto: 'um n├║mero + seu dobro = 63' => x+2x=63.",
+      "A": "Proporção: igualdade de razões (a/b=c/d).",
+      "B": "Razão: comparação por divisão (a:b).",
+      "C": "MMC: menor múltiplo comum (coincidência de ciclos).",
+      "D": "Monte a equação a partir do texto: 'um número + seu dobro = 63' => x+2x=63.",
       "E": "Comprimento: km-hm-dam-m-dm-cm-mm (x10 ou /10 a cada passo)."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Comprimento: km-hm-dam-m-dm-cm-mm (x10 ou /10 a cada passo).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2P2",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
     "options": {
       "A": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
-      "B": "Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
-      "C": "Divis├úo proporcional: some partes e distribua.",
+      "B": "Aumentos/descontos sucessivos: multiplique fatores (não some %).",
+      "C": "Divisão proporcional: some partes e distribua.",
       "D": "Para achar 'quanto falta': total - parte.",
-      "E": "Tri├óngulo: ├írea = (base x altura)/2."
+      "E": "Triângulo: área = (base x altura)/2."
     },
     "answer": "A",
     "explanation": "Conforme a apostila: 1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2R1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Cai direto e tamb├®m dentro de geometria.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Cai direto e também dentro de geometria.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "A",
-    "explanation": "Resumo correto: Cai direto e tamb├®m dentro de geometria.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai direto e também dentro de geometria.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2A1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Medidas e conversão (comprimento, volume, tempo, massa)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
       "B": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "C": "Convers├úo simples e em problema.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "C": "Conversão simples e em problema.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "C",
-    "explanation": "Convers├úo simples e em problema.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conversão simples e em problema.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2M1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "Uma ├írea de 2,5 hectares corresponde a quantos metros quadrados? (Considere 1 ha = 10.000 m┬▓)",
+    "difficulty": "Média",
+    "stem": "Uma área de 2,5 hectares corresponde a quantos metros quadrados? (Considere 1 ha = 10.000 m²)",
     "options": {
-      "A": "2.500 m┬▓",
-      "B": "25.000 m┬▓",
-      "C": "250.000 m┬▓",
-      "D": "25.500 m┬▓",
-      "E": "2.050 m┬▓"
+      "A": "2.500 m²",
+      "B": "25.000 m²",
+      "C": "250.000 m²",
+      "D": "25.500 m²",
+      "E": "2.050 m²"
     },
     "answer": "B",
-    "explanation": "2,5 x 10.000 = 25.000 m┬▓.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "2,5 x 10.000 = 25.000 m².",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2M2",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "Uma estrada rural tem 3,2 km de extens├úo. Isso corresponde a:",
+    "difficulty": "Média",
+    "stem": "Uma estrada rural tem 3,2 km de extensão. Isso corresponde a:",
     "options": {
       "A": "320 m",
       "B": "3.200 m",
@@ -6015,13 +6015,13 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "3,2 x 1000 = 3200 m.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2M3",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "3.500 metros equivalem a:",
     "options": {
       "A": "0,35 km",
@@ -6032,65 +6032,65 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "3500/1000=3,5 km.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2P3",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
     "options": {
       "A": "% = por 100. 10% de 200 = 0,10x200=20.",
       "B": "Dividir: multiplica pelo inverso.",
-      "C": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓.",
+      "C": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm².",
       "D": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
-      "E": "Raz├úo: compara├º├úo por divis├úo (a:b)."
+      "E": "Razão: comparação por divisão (a:b)."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: ├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm².",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2P4",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa correta.",
     "options": {
-      "A": "Volume: 1 m┬│ = 1000 L.",
+      "A": "Volume: 1 m³ = 1000 L.",
       "B": "MMC(12,18)=36. MDC(12,18)=6.",
       "C": "Multiplicar: numerador x numerador, denominador x denominador.",
-      "D": "Raz├úo: compara├º├úo por divis├úo (a:b).",
-      "E": "Monte propor├º├úo e resolva."
+      "D": "Razão: comparação por divisão (a:b).",
+      "E": "Monte proporção e resolva."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Volume: 1 m┬│ = 1000 L.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Volume: 1 m³ = 1000 L.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M2X1",
     "area": "Matematica",
     "topicId": "M2",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Medidas e convers├úo (comprimento, volume, tempo, massa)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Medidas e conversão (comprimento, volume, tempo, massa)\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
       "B": "Tempo: 1 h = 60 min; 1 min = 60 s.",
-      "C": "Per├¡metro = soma dos lados.",
-      "D": "Volume: 1 m┬│ = 1000 L.",
-      "E": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓."
+      "C": "Perímetro = soma dos lados.",
+      "D": "Volume: 1 m³ = 1000 L.",
+      "E": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm²."
     },
     "answer": "C",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Per├¡metro = soma dos lados.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Perímetro = soma dos lados.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3D1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "Dif├¡cil",
-    "stem": "Em uma tabela, os valores s├úo: 30, 45, 25 e 50. A porcentagem do valor 45 em rela├º├úo ao total ├®:",
+    "difficulty": "Difícil",
+    "stem": "Em uma tabela, os valores são: 30, 45, 25 e 50. A porcentagem do valor 45 em relação ao total é:",
     "options": {
       "A": "25%",
       "B": "30%",
@@ -6100,48 +6100,48 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "Total=150. 45/150=30%.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3G1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
       "D": "Olhar a linha errada ou esquecer unidade.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "D",
-    "explanation": "Aten├º├úo: Olhar a linha errada ou esquecer unidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Olhar a linha errada ou esquecer unidade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3G2",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
       "B": "Calcular percentual sobre base errada.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Calcular percentual sobre base errada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Calcular percentual sobre base errada.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3E1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "F├ícil",
-    "stem": "Em uma tabela, um munic├¡pio registrou 120 estabelecimentos em 2017 e 150 em 2027. O aumento foi de:",
+    "difficulty": "Fácil",
+    "stem": "Em uma tabela, um município registrou 120 estabelecimentos em 2017 e 150 em 2027. O aumento foi de:",
     "options": {
       "A": "20",
       "B": "25",
@@ -6151,14 +6151,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "150 - 120 = 30.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3E2",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "F├ícil",
-    "stem": "Em um gr├ífico, a categoria A tem 40 e a B tem 60. O total ├®:",
+    "difficulty": "Fácil",
+    "stem": "Em um gráfico, a categoria A tem 40 e a B tem 60. O total é:",
     "options": {
       "A": "80",
       "B": "90",
@@ -6168,82 +6168,82 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "40+60=100.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3P1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa correta.",
     "options": {
-      "A": "Leia t├¡tulo, colunas, unidades (mil, %, R$).",
-      "B": "Paralelep├¡pedo: volume = comp x larg x alt.",
-      "C": "Per├¡metro = soma dos lados.",
+      "A": "Leia título, colunas, unidades (mil, %, R$).",
+      "B": "Paralelepípedo: volume = comp x larg x alt.",
+      "C": "Perímetro = soma dos lados.",
       "D": "3x+12=39 => 3x=27 => x=9.",
-      "E": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver."
+      "E": "Mapas/croquis: leia título, legenda, direção, escala quando houver."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Leia t├¡tulo, colunas, unidades (mil, %, R$).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Leia título, colunas, unidades (mil, %, R$).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3P2",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa correta.",
     "options": {
-      "A": "Divis├úo proporcional: some partes e distribua.",
-      "B": "Ret├óngulo: ├írea = base x altura.",
-      "C": "Per├¡metro = soma dos lados.",
-      "D": "Paralelep├¡pedo: volume = comp x larg x alt.",
-      "E": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem."
+      "A": "Divisão proporcional: some partes e distribua.",
+      "B": "Retângulo: área = base x altura.",
+      "C": "Perímetro = soma dos lados.",
+      "D": "Paralelepípedo: volume = comp x larg x alt.",
+      "E": "Faça a conta pedida: diferença, soma, média, porcentagem."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Faça a conta pedida: diferença, soma, média, porcentagem.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3R1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
       "A": "Cesgranrio adora dado em tabela.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "A",
     "explanation": "Resumo correto: Cesgranrio adora dado em tabela.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3A1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Leitura de tabelas, gr├íficos e quadros\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Leitura de tabelas, gráficos e quadros\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "B": "Tabela simples com pergunta de total/diferen├ºa/percentual/m├®dia.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
+      "B": "Tabela simples com pergunta de total/diferença/percentual/média.",
       "C": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "B",
-    "explanation": "Tabela simples com pergunta de total/diferen├ºa/percentual/m├®dia.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Tabela simples com pergunta de total/diferença/percentual/média.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3M1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "M├®dia",
-    "stem": "Um gr├ífico mostra a produ├º├úo de leite (em mil litros): Fazenda A = 80, Fazenda B = 120, Fazenda C = 100. A m├®dia de produ├º├úo das tr├¬s fazendas ├®:",
+    "difficulty": "Média",
+    "stem": "Um gráfico mostra a produção de leite (em mil litros): Fazenda A = 80, Fazenda B = 120, Fazenda C = 100. A média de produção das três fazendas é:",
     "options": {
       "A": "90",
       "B": "95",
@@ -6253,14 +6253,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "(80+120+100)/3 = 100.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3M2",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "M├®dia",
-    "stem": "Uma tabela mostra: Norte 200, Sul 300, Leste 250, Oeste 250. O total ├®:",
+    "difficulty": "Média",
+    "stem": "Uma tabela mostra: Norte 200, Sul 300, Leste 250, Oeste 250. O total é:",
     "options": {
       "A": "900",
       "B": "950",
@@ -6270,48 +6270,48 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Soma = 1000.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3P3",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa correta.",
     "options": {
-      "A": "MDC: maior divisor comum (dividir em partes iguais m├íximas).",
-      "B": "Ret├óngulo: ├írea = base x altura.",
-      "C": "Tri├óngulo: ├írea = (base x altura)/2.",
-      "D": "Per├¡metro = soma dos lados.",
-      "E": "N├úo invente dado que n├úo est├í na tabela."
+      "A": "MDC: maior divisor comum (dividir em partes iguais máximas).",
+      "B": "Retângulo: área = base x altura.",
+      "C": "Triângulo: área = (base x altura)/2.",
+      "D": "Perímetro = soma dos lados.",
+      "E": "Não invente dado que não está na tabela."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: N├úo invente dado que n├úo est├í na tabela.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Não invente dado que não está na tabela.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M3X1",
     "area": "Matematica",
     "topicId": "M3",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Leitura de tabelas, gr├íficos e quadros\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Leitura de tabelas, gráficos e quadros\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
-      "B": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
-      "C": "N├úo invente dado que n├úo est├í na tabela.",
+      "A": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
+      "B": "Faça a conta pedida: diferença, soma, média, porcentagem.",
+      "C": "Não invente dado que não está na tabela.",
       "D": "Item correto do tema.",
-      "E": "Leia t├¡tulo, colunas, unidades (mil, %, R$)."
+      "E": "Leia título, colunas, unidades (mil, %, R$)."
     },
     "answer": "A",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Mapas/croquis: leia título, legenda, direção, escala quando houver.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4D1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "Dif├¡cil",
-    "stem": "O resultado de 48 ├À 6 + 2 ├ù 5 ├®:",
+    "difficulty": "Difícil",
+    "stem": "O resultado de 48 ÷ 6 + 2 × 5 é:",
     "options": {
       "A": "50",
       "B": "18",
@@ -6321,48 +6321,48 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "48/6=8; 2x5=10; 8+10=18.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4G1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Operações com naturais/inteiros/racionais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Fazer 48├À6+2├ù5 como (48├À8)├ù5. Errado."
+      "E": "Fazer 48÷6+2×5 como (48÷8)×5. Errado."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Fazer 48├À6+2├ù5 como (48├À8)├ù5. Errado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Fazer 48÷6+2×5 como (48÷8)×5. Errado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4G2",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Operações com naturais/inteiros/racionais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "B": "Errar conta simples por ansiedade.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Errar conta simples por ansiedade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Errar conta simples por ansiedade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4E1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "F├ícil",
-    "stem": "O valor de 3 ├ù (8 + 2) ├®:",
+    "difficulty": "Fácil",
+    "stem": "O valor de 3 × (8 + 2) é:",
     "options": {
       "A": "26",
       "B": "30",
@@ -6372,14 +6372,14 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "(8+2)=10; 3x10=30.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4E2",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "F├ícil",
-    "stem": "O valor de 1.200 - 450 ├®:",
+    "difficulty": "Fácil",
+    "stem": "O valor de 1.200 - 450 é:",
     "options": {
       "A": "650",
       "B": "700",
@@ -6389,81 +6389,81 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "1200-450=750.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4P1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Operações com naturais/inteiros/racionais\", assinale a alternativa correta.",
     "options": {
       "A": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
       "B": "Somar/subtrair: use denominador comum (MMC).",
-      "C": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-      "D": "Identifique grandezas e se s├úo diretas ou inversas.",
-      "E": "Divis├úo proporcional: some partes e distribua."
+      "C": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+      "D": "Identifique grandezas e se são diretas ou inversas.",
+      "E": "Divisão proporcional: some partes e distribua."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4P2",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Operações com naturais/inteiros/racionais\", assinale a alternativa correta.",
     "options": {
       "A": "Sinais: cuidado com negativos.",
-      "B": "Raz├úo: compara├º├úo por divis├úo (a:b).",
-      "C": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
-      "D": "Ret├óngulo: ├írea = base x altura.",
-      "E": "Paralelep├¡pedo: volume = comp x larg x alt."
+      "B": "Razão: comparação por divisão (a:b).",
+      "C": "MMC: menor múltiplo comum (coincidência de ciclos).",
+      "D": "Retângulo: área = base x altura.",
+      "E": "Paralelepípedo: volume = comp x larg x alt."
     },
     "answer": "A",
     "explanation": "Conforme a apostila: Sinais: cuidado com negativos.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4R1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Operações com naturais/inteiros/racionais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "B": "Erros aqui s├úo por pressa.",
-      "C": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio."
+      "A": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "B": "Erros aqui são por pressa.",
+      "C": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário."
     },
     "answer": "B",
-    "explanation": "Resumo correto: Erros aqui s├úo por pressa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Erros aqui são por pressa.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4A1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Opera├º├Áes com naturais/inteiros/racionais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Operações com naturais/inteiros/racionais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "B": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "C": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Evita situações práticas e cobra somente legislação municipal.",
+      "B": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "C": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "D": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "E": "Conta direta e problema de situa├º├úo."
+      "E": "Conta direta e problema de situação."
     },
     "answer": "E",
-    "explanation": "Conta direta e problema de situa├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conta direta e problema de situação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4M1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Um recenseador visitou 18 estabelecimentos por dia durante 5 dias e 12 no sexto dia. O total de visitas foi:",
     "options": {
       "A": "90",
@@ -6474,13 +6474,13 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "18x5=90; +12=102.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4M2",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Um lote tem 1.250 mudas. Foram plantadas 785. Restaram:",
     "options": {
       "A": "455",
@@ -6491,16 +6491,16 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "1250-785=465.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4P3",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Operações com naturais/inteiros/racionais\", assinale a alternativa correta.",
     "options": {
-      "A": "Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado.",
+      "A": "Quadrado: área = lado²; perímetro = 4 x lado.",
       "B": "Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
       "C": "Comprimento: km-hm-dam-m-dm-cm-mm (x10 ou /10 a cada passo).",
       "D": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
@@ -6508,31 +6508,31 @@ const QUESTION_BANK = [
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Leia o problema e monte a conta.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M4X1",
     "area": "Matematica",
     "topicId": "M4",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Opera├º├Áes com naturais/inteiros/racionais\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Operações com naturais/inteiros/racionais\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
+      "A": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
       "B": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "C": "Leia o problema e monte a conta.",
       "D": "Item correto do tema.",
       "E": "Sinais: cuidado com negativos."
     },
     "answer": "B",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5D1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "Dif├¡cil",
-    "stem": "Um produtor vendeu 3/4 de sua produ├º├úo de 2.400 kg. Quantos quilos foram vendidos?",
+    "difficulty": "Difícil",
+    "stem": "Um produtor vendeu 3/4 de sua produção de 2.400 kg. Quantos quilos foram vendidos?",
     "options": {
       "A": "1.600 kg",
       "B": "1.700 kg",
@@ -6542,48 +6542,48 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "2400/4=600; 600x3=1800.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5G1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
       "A": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "C": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "D": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "E": "Somar denominadores (2/5+1/4 n├úo ├® 3/9)."
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "C": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "D": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "E": "Somar denominadores (2/5+1/4 não é 3/9)."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Somar denominadores (2/5+1/4 n├úo ├® 3/9).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Somar denominadores (2/5+1/4 não é 3/9).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5P5",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa correta.",
     "options": {
-      "A": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
+      "A": "Faça a conta pedida: diferença, soma, média, porcentagem.",
       "B": "% = por 100. 10% de 200 = 0,10x200=20.",
       "C": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
       "D": "1/2=50%, 1/4=25%, 3/4=75%.",
-      "E": "Ret├óngulo: ├írea = base x altura."
+      "E": "Retângulo: área = base x altura."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: 1/2=50%, 1/4=25%, 3/4=75%.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5E1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "F├ícil",
-    "stem": "A fra├º├úo 1/2 equivale a:",
+    "difficulty": "Fácil",
+    "stem": "A fração 1/2 equivale a:",
     "options": {
       "A": "20%",
       "B": "25%",
@@ -6593,82 +6593,82 @@ const QUESTION_BANK = [
     },
     "answer": "D",
     "explanation": "1/2 = 50%.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5P1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa correta.",
     "options": {
-      "A": "Monte propor├º├úo e resolva.",
-      "B": "Confira unidades (m, m┬▓, m┬│).",
+      "A": "Monte proporção e resolva.",
+      "B": "Confira unidades (m, m², m³).",
       "C": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
       "D": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
       "E": "Somar/subtrair: use denominador comum (MMC)."
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Somar/subtrair: use denominador comum (MMC).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5P2",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa correta.",
     "options": {
       "A": "Multiplicar: numerador x numerador, denominador x denominador.",
-      "B": "Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado.",
+      "B": "Quadrado: área = lado²; perímetro = 4 x lado.",
       "C": "Tempo: 1 h = 60 min; 1 min = 60 s.",
-      "D": "Per├¡metro = soma dos lados.",
-      "E": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓."
+      "D": "Perímetro = soma dos lados.",
+      "E": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm²."
     },
     "answer": "A",
     "explanation": "Conforme a apostila: Multiplicar: numerador x numerador, denominador x denominador.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5R1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Frações e números racionais\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "C": "Cai em soma, compara├º├úo e fra├º├úo de quantidade.",
-      "D": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "C": "Cai em soma, comparação e fração de quantidade.",
+      "D": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "C",
-    "explanation": "Resumo correto: Cai em soma, compara├º├úo e fra├º├úo de quantidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai em soma, comparação e fração de quantidade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5A1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Fra├º├Áes e n├║meros racionais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Frações e números racionais\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "B": "Conta com fra├º├úo e problema contextualizado.",
-      "C": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "B": "Conta com fração e problema contextualizado.",
+      "C": "Evita situações práticas e cobra somente legislação municipal.",
       "D": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "E": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital."
+      "E": "Exige cálculos avançados de cálculo diferencial, fora do edital."
     },
     "answer": "B",
-    "explanation": "Conta com fra├º├úo e problema contextualizado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conta com fração e problema contextualizado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5M1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "O valor de 2/5 + 1/4 ├®:",
+    "difficulty": "Média",
+    "stem": "O valor de 2/5 + 1/4 é:",
     "options": {
       "A": "3/9",
       "B": "13/20",
@@ -6678,14 +6678,14 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "MMC 20: 8/20 + 5/20 = 13/20.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5M2",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "Quanto ├® 3/8 de 64?",
+    "difficulty": "Média",
+    "stem": "Quanto é 3/8 de 64?",
     "options": {
       "A": "16",
       "B": "18",
@@ -6695,16 +6695,16 @@ const QUESTION_BANK = [
     },
     "answer": "D",
     "explanation": "64/8=8; 8x3=24.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5P3",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa correta.",
     "options": {
-      "A": "Monte propor├º├úo e resolva.",
+      "A": "Monte proporção e resolva.",
       "B": "3x+12=39 => 3x=27 => x=9.",
       "C": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
       "D": "MMC(12,18)=36. MDC(12,18)=6.",
@@ -6712,48 +6712,48 @@ const QUESTION_BANK = [
     },
     "answer": "E",
     "explanation": "Conforme a apostila: Dividir: multiplica pelo inverso.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5P4",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Frações e números racionais\", assinale a alternativa correta.",
     "options": {
-      "A": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-      "B": "Raz├úo: compara├º├úo por divis├úo (a:b).",
-      "C": "Divis├úo proporcional: some partes e distribua.",
-      "D": "Confira unidades (m, m┬▓, m┬│).",
-      "E": "Fra├º├úo de quantidade: (a/b) de N = N/b*a."
+      "A": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+      "B": "Razão: comparação por divisão (a:b).",
+      "C": "Divisão proporcional: some partes e distribua.",
+      "D": "Confira unidades (m, m², m³).",
+      "E": "Fração de quantidade: (a/b) de N = N/b*a."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Fra├º├úo de quantidade: (a/b) de N = N/b*a.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Fração de quantidade: (a/b) de N = N/b*a.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M5X1",
     "area": "Matematica",
     "topicId": "M5",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Fra├º├Áes e n├║meros racionais\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Frações e números racionais\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Multiplicar: numerador x numerador, denominador x denominador.",
-      "B": "Fra├º├úo de quantidade: (a/b) de N = N/b*a.",
+      "B": "Fração de quantidade: (a/b) de N = N/b*a.",
       "C": "Dividir: multiplica pelo inverso.",
-      "D": "Ret├óngulo: ├írea = base x altura.",
+      "D": "Retângulo: área = base x altura.",
       "E": "1/2=50%, 1/4=25%, 3/4=75%."
     },
     "answer": "D",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Ret├óngulo: ├írea = base x altura.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Retângulo: área = base x altura.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6D1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "Dif├¡cil",
-    "stem": "A soma de um n├║mero com seu dobro ├® 63. Esse n├║mero ├®:",
+    "difficulty": "Difícil",
+    "stem": "A soma de um número com seu dobro é 63. Esse número é:",
     "options": {
       "A": "18",
       "B": "19",
@@ -6763,48 +6763,48 @@ const QUESTION_BANK = [
     },
     "answer": "D",
     "explanation": "x+2x=63 => 3x=63 => x=21.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6G1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Equações do 1º grau\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "B": "Errar sinal ao passar termo.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Errar sinal ao passar termo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Errar sinal ao passar termo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6G2",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Equações do 1º grau\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Montar equa├º├úo errada do enunciado."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Montar equação errada do enunciado."
     },
     "answer": "E",
-    "explanation": "Aten├º├úo: Montar equa├º├úo errada do enunciado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Montar equação errada do enunciado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6E1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "F├ícil",
-    "stem": "Se x + 5 = 12, ent├úo x vale:",
+    "difficulty": "Fácil",
+    "stem": "Se x + 5 = 12, então x vale:",
     "options": {
       "A": "5",
       "B": "6",
@@ -6814,82 +6814,82 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "x=7.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6P1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Equações do 1º grau\", assinale a alternativa correta.",
     "options": {
-      "A": "M├®dia = soma / quantidade.",
-      "B": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
-      "C": "N├úo invente dado que n├úo est├í na tabela.",
-      "D": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
-      "E": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo."
+      "A": "Média = soma / quantidade.",
+      "B": "MMC: menor múltiplo comum (coincidência de ciclos).",
+      "C": "Não invente dado que não está na tabela.",
+      "D": "Faça a conta pedida: diferença, soma, média, porcentagem.",
+      "E": "Isole o x: passe termos para o outro lado trocando sinal/operação."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Isole o x: passe termos para o outro lado trocando sinal/operação.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6P2",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Equações do 1º grau\", assinale a alternativa correta.",
     "options": {
       "A": "Tempo: 1 h = 60 min; 1 min = 60 s.",
-      "B": "M├®dia = soma / quantidade.",
+      "B": "Média = soma / quantidade.",
       "C": "3x+12=39 => 3x=27 => x=9.",
       "D": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "E": "Dividir: multiplica pelo inverso."
     },
     "answer": "C",
     "explanation": "Conforme a apostila: 3x+12=39 => 3x=27 => x=9.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6R1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Equações do 1º grau\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
       "B": "Sempre aparece.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "B",
     "explanation": "Resumo correto: Sempre aparece.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6A1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Equa├º├Áes do 1┬║ grau\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Equações do 1º grau\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Equa├º├úo pronta ou problema para montar.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Equação pronta ou problema para montar.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "A",
-    "explanation": "Equa├º├úo pronta ou problema para montar.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Equação pronta ou problema para montar.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6M1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "M├®dia",
-    "stem": "Resolva a equa├º├úo: 3x + 12 = 39. O valor de x ├®:",
+    "difficulty": "Média",
+    "stem": "Resolva a equação: 3x + 12 = 39. O valor de x é:",
     "options": {
       "A": "7",
       "B": "8",
@@ -6899,14 +6899,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "3x=27; x=9.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6M2",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "M├®dia",
-    "stem": "Se 2x - 4 = 10, ent├úo x ├®:",
+    "difficulty": "Média",
+    "stem": "Se 2x - 4 = 10, então x é:",
     "options": {
       "A": "5",
       "B": "6",
@@ -6916,133 +6916,133 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "2x=14; x=7.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6P3",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Equações do 1º grau\", assinale a alternativa correta.",
     "options": {
       "A": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
       "B": "Multiplicar: numerador x numerador, denominador x denominador.",
-      "C": "Monte a equa├º├úo a partir do texto: 'um n├║mero + seu dobro = 63' => x+2x=63.",
-      "D": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
+      "C": "Monte a equação a partir do texto: 'um número + seu dobro = 63' => x+2x=63.",
+      "D": "MMC: menor múltiplo comum (coincidência de ciclos).",
       "E": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Monte a equa├º├úo a partir do texto: 'um n├║mero + seu dobro = 63' => x+2x=63.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Monte a equação a partir do texto: 'um número + seu dobro = 63' => x+2x=63.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M6X1",
     "area": "Matematica",
     "topicId": "M6",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Equa├º├Áes do 1┬║ grau\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Equações do 1º grau\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
-      "B": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
-      "C": "Monte a equa├º├úo a partir do texto: 'um n├║mero + seu dobro = 63' => x+2x=63.",
+      "B": "Isole o x: passe termos para o outro lado trocando sinal/operação.",
+      "C": "Monte a equação a partir do texto: 'um número + seu dobro = 63' => x+2x=63.",
       "D": "3x+12=39 => 3x=27 => x=9.",
       "E": "Item correto do tema."
     },
     "answer": "A",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7D1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "Dif├¡cil",
-    "stem": "Uma caixa-d├ígua em forma de paralelep├¡pedo tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Seu volume ├®:",
+    "difficulty": "Difícil",
+    "stem": "Uma caixa-dágua em forma de paralelepípedo tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Seu volume é:",
     "options": {
-      "A": "2,5 m┬│",
-      "B": "3,0 m┬│",
-      "C": "3,5 m┬│",
-      "D": "4,0 m┬│",
-      "E": "4,5 m┬│"
+      "A": "2,5 m³",
+      "B": "3,0 m³",
+      "C": "3,5 m³",
+      "D": "4,0 m³",
+      "E": "4,5 m³"
     },
     "answer": "B",
-    "explanation": "2 x 1,5 x 1 = 3,0 m┬│.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "2 x 1,5 x 1 = 3,0 m³.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7G1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Confundir per├¡metro (contorno) com ├írea (superf├¡cie).",
-      "B": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "Confundir perímetro (contorno) com área (superfície).",
+      "B": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Confundir per├¡metro (contorno) com ├írea (superf├¡cie).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir perímetro (contorno) com área (superfície).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7G2",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Esquecer dividir por 2 no tri├óngulo.",
+      "A": "Esquecer dividir por 2 no triângulo.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Esquecer dividir por 2 no tri├óngulo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Esquecer dividir por 2 no triângulo.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P5",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
-      "A": "Volume: 1 m┬│ = 1000 L.",
-      "B": "Paralelep├¡pedo: volume = comp x larg x alt.",
+      "A": "Volume: 1 m³ = 1000 L.",
+      "B": "Paralelepípedo: volume = comp x larg x alt.",
       "C": "3x+12=39 => 3x=27 => x=9.",
-      "D": "Se a m├®dia muda ao adicionar n├║mero, use soma total.",
-      "E": "Propor├º├úo: igualdade de raz├Áes (a/b=c/d)."
+      "D": "Se a média muda ao adicionar número, use soma total.",
+      "E": "Proporção: igualdade de razões (a/b=c/d)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Paralelep├¡pedo: volume = comp x larg x alt.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Paralelepípedo: volume = comp x larg x alt.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P6",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
-      "A": "Confira unidades (m, m┬▓, m┬│).",
-      "B": "Fra├º├úo de quantidade: (a/b) de N = N/b*a.",
+      "A": "Confira unidades (m, m², m³).",
+      "B": "Fração de quantidade: (a/b) de N = N/b*a.",
       "C": "Tempo: 1 h = 60 min; 1 min = 60 s.",
       "D": "% = por 100. 10% de 200 = 0,10x200=20.",
       "E": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Confira unidades (m, m┬▓, m┬│).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Confira unidades (m, m², m³).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7E1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "F├ícil",
-    "stem": "O per├¡metro de um quadrado de lado 6 m ├®:",
+    "difficulty": "Fácil",
+    "stem": "O perímetro de um quadrado de lado 6 m é:",
     "options": {
       "A": "12 m",
       "B": "18 m",
@@ -7052,167 +7052,167 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "4x6=24 m.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
-      "A": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
+      "A": "Isole o x: passe termos para o outro lado trocando sinal/operação.",
       "B": "MMC(12,18)=36. MDC(12,18)=6.",
       "C": "Para achar 'quanto falta': total - parte.",
-      "D": "Per├¡metro = soma dos lados.",
+      "D": "Perímetro = soma dos lados.",
       "E": "Comprimento: km-hm-dam-m-dm-cm-mm (x10 ou /10 a cada passo)."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Per├¡metro = soma dos lados.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Perímetro = soma dos lados.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P2",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
       "A": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "B": "Ret├óngulo: ├írea = base x altura.",
+      "B": "Retângulo: área = base x altura.",
       "C": "Leia o problema e monte a conta.",
-      "D": "Identifique grandezas e se s├úo diretas ou inversas.",
-      "E": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓."
+      "D": "Identifique grandezas e se são diretas ou inversas.",
+      "E": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm²."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Ret├óngulo: ├írea = base x altura.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Retângulo: área = base x altura.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7R1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"├üreas, per├¡metros e volumes\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Áreas, perímetros e volumes\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "C": "Cai com convers├úo de unidades.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador."
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "C": "Cai com conversão de unidades.",
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Procedimento exclusivo do supervisor, não cobrado para Recenseador."
     },
     "answer": "C",
-    "explanation": "Resumo correto: Cai com convers├úo de unidades.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Cai com conversão de unidades.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7A1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"├üreas, per├¡metros e volumes\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Áreas, perímetros e volumes\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
       "D": "Conta direta com figura descrita.",
-      "E": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico."
+      "E": "Cobra apenas datas históricas sem relação com o conteúdo técnico."
     },
     "answer": "D",
     "explanation": "Conta direta com figura descrita.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7M1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "Um terreno retangular mede 40 m por 25 m. Sua ├írea ├®:",
+    "difficulty": "Média",
+    "stem": "Um terreno retangular mede 40 m por 25 m. Sua área é:",
     "options": {
-      "A": "650 m┬▓",
-      "B": "900 m┬▓",
-      "C": "1.000 m┬▓",
-      "D": "1.200 m┬▓",
-      "E": "130 m┬▓"
+      "A": "650 m²",
+      "B": "900 m²",
+      "C": "1.000 m²",
+      "D": "1.200 m²",
+      "E": "130 m²"
     },
     "answer": "C",
-    "explanation": "40x25=1000 m┬▓.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "40x25=1000 m².",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7M2",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "A ├írea de um tri├óngulo de base 10 cm e altura 6 cm ├®:",
+    "difficulty": "Média",
+    "stem": "A área de um triângulo de base 10 cm e altura 6 cm é:",
     "options": {
-      "A": "16 cm┬▓",
-      "B": "30 cm┬▓",
-      "C": "60 cm┬▓",
-      "D": "32 cm┬▓",
-      "E": "40 cm┬▓"
+      "A": "16 cm²",
+      "B": "30 cm²",
+      "C": "60 cm²",
+      "D": "32 cm²",
+      "E": "40 cm²"
     },
     "answer": "B",
     "explanation": "(10x6)/2=30.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P3",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
-      "A": "Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado.",
-      "B": "Leia t├¡tulo, colunas, unidades (mil, %, R$).",
-      "C": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
+      "A": "Quadrado: área = lado²; perímetro = 4 x lado.",
+      "B": "Leia título, colunas, unidades (mil, %, R$).",
+      "C": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
       "D": "Somar/subtrair: use denominador comum (MMC).",
-      "E": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo."
+      "E": "Ordem: parênteses, multiplicação/divisão, soma/subtração."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Quadrado: área = lado²; perímetro = 4 x lado.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7P4",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"├üreas, per├¡metros e volumes\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Áreas, perímetros e volumes\", assinale a alternativa correta.",
     "options": {
-      "A": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
+      "A": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
       "B": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "C": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "D": "Tri├óngulo: ├írea = (base x altura)/2.",
-      "E": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem."
+      "D": "Triângulo: área = (base x altura)/2.",
+      "E": "Faça a conta pedida: diferença, soma, média, porcentagem."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Tri├óngulo: ├írea = (base x altura)/2.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Triângulo: área = (base x altura)/2.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M7X1",
     "area": "Matematica",
     "topicId": "M7",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"├üreas, per├¡metros e volumes\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Áreas, perímetros e volumes\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Per├¡metro = soma dos lados.",
-      "B": "Confira unidades (m, m┬▓, m┬│).",
-      "C": "Tri├óngulo: ├írea = (base x altura)/2.",
-      "D": "Ret├óngulo: ├írea = base x altura.",
-      "E": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo."
+      "A": "Perímetro = soma dos lados.",
+      "B": "Confira unidades (m, m², m³).",
+      "C": "Triângulo: área = (base x altura)/2.",
+      "D": "Retângulo: área = base x altura.",
+      "E": "Isole o x: passe termos para o outro lado trocando sinal/operação."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Isole o x: passe termos para o outro lado trocando sinal/operação.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8D1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "Dif├¡cil",
-    "stem": "Uma quantia de R$ 900,00 foi dividida entre Ana e Bruno na raz├úo 2:1. Ana recebeu:",
+    "difficulty": "Difícil",
+    "stem": "Uma quantia de R$ 900,00 foi dividida entre Ana e Bruno na razão 2:1. Ana recebeu:",
     "options": {
       "A": "R$ 300,00",
       "B": "R$ 450,00",
@@ -7222,31 +7222,31 @@ const QUESTION_BANK = [
     },
     "answer": "D",
     "explanation": "3 partes = 900; 1 parte=300; Ana=600.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8G1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Razão, proporção e divisão proporcional\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "B": "Dividir direto sem somar as partes.",
-      "C": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "C": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "D": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "E": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
+      "E": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Dividir direto sem somar as partes.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Dividir direto sem somar as partes.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8E1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "F├ícil",
-    "stem": "Se 2 cadernos custam R$ 18,00, ent├úo 5 cadernos, ao mesmo pre├ºo, custam:",
+    "difficulty": "Fácil",
+    "stem": "Se 2 cadernos custam R$ 18,00, então 5 cadernos, ao mesmo preço, custam:",
     "options": {
       "A": "R$ 36,00",
       "B": "R$ 40,00",
@@ -7255,83 +7255,83 @@ const QUESTION_BANK = [
       "E": "R$ 54,00"
     },
     "answer": "C",
-    "explanation": "Unit├írio 9; 5x9=45.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Unitário 9; 5x9=45.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8P1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Razão, proporção e divisão proporcional\", assinale a alternativa correta.",
     "options": {
       "A": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "B": "Raz├úo: compara├º├úo por divis├úo (a:b).",
+      "B": "Razão: comparação por divisão (a:b).",
       "C": "Somar/subtrair: use denominador comum (MMC).",
-      "D": "Monte a equa├º├úo a partir do texto: 'um n├║mero + seu dobro = 63' => x+2x=63.",
+      "D": "Monte a equação a partir do texto: 'um número + seu dobro = 63' => x+2x=63.",
       "E": "Tempo: 1 h = 60 min; 1 min = 60 s."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Raz├úo: compara├º├úo por divis├úo (a:b).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Razão: comparação por divisão (a:b).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8P2",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Razão, proporção e divisão proporcional\", assinale a alternativa correta.",
     "options": {
-      "A": "Confira unidades (m, m┬▓, m┬│).",
-      "B": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-      "C": "├ürea: 1 ha = 10.000 m┬▓; 1 m┬▓ = 10.000 cm┬▓.",
-      "D": "Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
-      "E": "Propor├º├úo: igualdade de raz├Áes (a/b=c/d)."
+      "A": "Confira unidades (m, m², m³).",
+      "B": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+      "C": "Área: 1 ha = 10.000 m²; 1 m² = 10.000 cm².",
+      "D": "Aumentos/descontos sucessivos: multiplique fatores (não some %).",
+      "E": "Proporção: igualdade de razões (a/b=c/d)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Propor├º├úo: igualdade de raz├Áes (a/b=c/d).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Proporção: igualdade de razões (a/b=c/d).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8R1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Razão, proporção e divisão proporcional\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "B": "Base para regra de tr├¬s.",
-      "C": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "A": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "B": "Base para regra de três.",
+      "C": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "B",
-    "explanation": "Resumo correto: Base para regra de tr├¬s.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Resumo correto: Base para regra de três.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8A1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Raz├úo, propor├º├úo e divis├úo proporcional\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Razão, proporção e divisão proporcional\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "A": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "B": "Problema de mistura/partilha/mapa.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "B",
     "explanation": "Problema de mistura/partilha/mapa.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8M1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
-    "stem": "Uma receita usa 2 partes de adubo para 5 partes de terra. Se foram usadas 15 partes de terra, a quantidade de adubo necess├íria ├®:",
+    "difficulty": "Média",
+    "stem": "Uma receita usa 2 partes de adubo para 5 partes de terra. Se foram usadas 15 partes de terra, a quantidade de adubo necessária é:",
     "options": {
       "A": "4",
       "B": "5",
@@ -7341,13 +7341,13 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "2/5=x/15 => x=6.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8M2",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Em um mapa, 2 cm representam 10 km. Quantos km representam 7 cm?",
     "options": {
       "A": "25",
@@ -7358,33 +7358,33 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "2/10=7/x => x=35.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8P3",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Razão, proporção e divisão proporcional\", assinale a alternativa correta.",
     "options": {
-      "A": "Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado.",
-      "B": "Ret├óngulo: ├írea = base x altura.",
+      "A": "Quadrado: área = lado²; perímetro = 4 x lado.",
+      "B": "Retângulo: área = base x altura.",
       "C": "Somar/subtrair: use denominador comum (MMC).",
       "D": "Dividir: multiplica pelo inverso.",
-      "E": "Divis├úo proporcional: some partes e distribua."
+      "E": "Divisão proporcional: some partes e distribua."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: Divis├úo proporcional: some partes e distribua.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Divisão proporcional: some partes e distribua.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8P4",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Razão, proporção e divisão proporcional\", assinale a alternativa correta.",
     "options": {
-      "A": "Confira unidades (m, m┬▓, m┬│).",
+      "A": "Confira unidades (m, m², m³).",
       "B": "Dividir: multiplica pelo inverso.",
       "C": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "D": "% = por 100. 10% de 200 = 0,10x200=20.",
@@ -7392,31 +7392,31 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Conforme a apostila: Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M8X1",
     "area": "Matematica",
     "topicId": "M8",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Raz├úo, propor├º├úo e divis├úo proporcional\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Razão, proporção e divisão proporcional\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Raz├úo: compara├º├úo por divis├úo (a:b).",
-      "B": "Divis├úo proporcional: some partes e distribua.",
-      "C": "Propor├º├úo: igualdade de raz├Áes (a/b=c/d).",
+      "A": "Razão: comparação por divisão (a:b).",
+      "B": "Divisão proporcional: some partes e distribua.",
+      "C": "Proporção: igualdade de razões (a/b=c/d).",
       "D": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
       "E": "Sinais: cuidado com negativos."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Sinais: cuidado com negativos.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Sinais: cuidado com negativos.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9D1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "Dif├¡cil",
-    "stem": "Um carro percorre 240 km em 3 horas, em velocidade constante. Em 5 horas, percorrer├í:",
+    "difficulty": "Difícil",
+    "stem": "Um carro percorre 240 km em 3 horas, em velocidade constante. Em 5 horas, percorrerá:",
     "options": {
       "A": "360 km",
       "B": "380 km",
@@ -7426,31 +7426,31 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "80 km/h; 5h=400 km.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9G1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"Regra de tr├¬s simples\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Regra de três simples\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "Tratar grandeza inversa como direta (velocidade x tempo ├® inversa).",
-      "B": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
+      "A": "Tratar grandeza inversa como direta (velocidade x tempo é inversa).",
+      "B": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
       "C": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "O questionário pode ser preenchido por suposição quando o informante estiver ausente."
     },
     "answer": "A",
-    "explanation": "Aten├º├úo: Tratar grandeza inversa como direta (velocidade x tempo ├® inversa).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Tratar grandeza inversa como direta (velocidade x tempo é inversa).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9E1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "F├ícil",
-    "stem": "Em 2 horas, um trabalhador colhe 30 caixas. Em 4 horas, no mesmo ritmo, ele colher├í:",
+    "difficulty": "Fácil",
+    "stem": "Em 2 horas, um trabalhador colhe 30 caixas. Em 4 horas, no mesmo ritmo, ele colherá:",
     "options": {
       "A": "45",
       "B": "50",
@@ -7460,81 +7460,81 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Dobra o tempo, dobra a quantidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9P1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Regra de tr├¬s simples\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Regra de três simples\", assinale a alternativa correta.",
     "options": {
-      "A": "Aumentos/descontos sucessivos: multiplique fatores (n├úo some %).",
-      "B": "Volume: 1 m┬│ = 1000 L.",
-      "C": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
-      "D": "Identifique grandezas e se s├úo diretas ou inversas.",
+      "A": "Aumentos/descontos sucessivos: multiplique fatores (não some %).",
+      "B": "Volume: 1 m³ = 1000 L.",
+      "C": "Faça a conta pedida: diferença, soma, média, porcentagem.",
+      "D": "Identifique grandezas e se são diretas ou inversas.",
       "E": "Leia o problema e monte a conta."
     },
     "answer": "D",
-    "explanation": "Conforme a apostila: Identifique grandezas e se s├úo diretas ou inversas.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Identifique grandezas e se são diretas ou inversas.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9P2",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"Regra de tr├¬s simples\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Regra de três simples\", assinale a alternativa correta.",
     "options": {
-      "A": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
-      "B": "Se a m├®dia muda ao adicionar n├║mero, use soma total.",
+      "A": "MMC: menor múltiplo comum (coincidência de ciclos).",
+      "B": "Se a média muda ao adicionar número, use soma total.",
       "C": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
-      "D": "Fra├º├úo de quantidade: (a/b) de N = N/b*a.",
-      "E": "Quadrado: ├írea = lado┬▓; per├¡metro = 4 x lado."
+      "D": "Fração de quantidade: (a/b) de N = N/b*a.",
+      "E": "Quadrado: área = lado²; perímetro = 4 x lado."
     },
     "answer": "C",
     "explanation": "Conforme a apostila: Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9R1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"Regra de tr├¬s simples\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Regra de três simples\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
       "C": "Cai muito.",
-      "D": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "D": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "C",
     "explanation": "Resumo correto: Cai muito.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9A1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"Regra de tr├¬s simples\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Regra de três simples\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
-      "A": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Problema de trabalho, tempo, produ├º├úo.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
+      "A": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Problema de trabalho, tempo, produção.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "C",
-    "explanation": "Problema de trabalho, tempo, produ├º├úo.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Problema de trabalho, tempo, produção.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9M1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
+    "difficulty": "Média",
     "stem": "Se 4 recenseadores visitam 80 estabelecimentos em um dia, quantos estabelecimentos 7 recenseadores visitam no mesmo ritmo?",
     "options": {
       "A": "120",
@@ -7545,14 +7545,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "4/80=7/x => x=140.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9M2",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
-    "stem": "Com 3 kg de ra├º├úo, alimenta-se 12 animais. Para 20 animais, s├úo necess├írios:",
+    "difficulty": "Média",
+    "stem": "Com 3 kg de ração, alimenta-se 12 animais. Para 20 animais, são necessários:",
     "options": {
       "A": "4 kg",
       "B": "5 kg",
@@ -7562,65 +7562,65 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "3/12=x/20 => 12x=60 => x=5.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9P3",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Regra de tr├¬s simples\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Regra de três simples\", assinale a alternativa correta.",
     "options": {
-      "A": "Paralelep├¡pedo: volume = comp x larg x alt.",
-      "B": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
-      "C": "Monte propor├º├úo e resolva.",
+      "A": "Paralelepípedo: volume = comp x larg x alt.",
+      "B": "Isole o x: passe termos para o outro lado trocando sinal/operação.",
+      "C": "Monte proporção e resolva.",
       "D": "Dividir: multiplica pelo inverso.",
-      "E": "M├®dia = soma / quantidade."
+      "E": "Média = soma / quantidade."
     },
     "answer": "C",
-    "explanation": "Conforme a apostila: Monte propor├º├úo e resolva.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Monte proporção e resolva.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9P4",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"Regra de tr├¬s simples\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Regra de três simples\", assinale a alternativa correta.",
     "options": {
       "A": "MMC(12,18)=36. MDC(12,18)=6.",
       "B": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
       "C": "Somar/subtrair: use denominador comum (MMC).",
-      "D": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-      "E": "Leia t├¡tulo, colunas, unidades (mil, %, R$)."
+      "D": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+      "E": "Leia título, colunas, unidades (mil, %, R$)."
     },
     "answer": "B",
     "explanation": "Conforme a apostila: Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M9X1",
     "area": "Matematica",
     "topicId": "M9",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"Regra de tr├¬s simples\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Regra de três simples\", assinale a alternativa INCORRETA.",
     "options": {
       "A": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
-      "B": "Monte propor├º├úo e resolva.",
+      "B": "Monte proporção e resolva.",
       "C": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "D": "Identifique grandezas e se s├úo diretas ou inversas.",
-      "E": "Volume: 1 m┬│ = 1000 L."
+      "D": "Identifique grandezas e se são diretas ou inversas.",
+      "E": "Volume: 1 m³ = 1000 L."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Volume: 1 m┬│ = 1000 L.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Volume: 1 m³ = 1000 L.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10D1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "Dif├¡cil",
-    "stem": "Dois caminh├Áes retornam ao posto a cada 12 e 18 dias. Se sa├¡ram juntos hoje, voltar├úo a sair juntos ap├│s:",
+    "difficulty": "Difícil",
+    "stem": "Dois caminhões retornam ao posto a cada 12 e 18 dias. Se saíram juntos hoje, voltarão a sair juntos após:",
     "options": {
       "A": "24 dias",
       "B": "30 dias",
@@ -7630,31 +7630,31 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "MMC(12,18)=36.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10G1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "B": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto.",
       "C": "Confundir MMC com MDC no problema.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
-      "E": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas."
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "E": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas."
     },
     "answer": "C",
-    "explanation": "Aten├º├úo: Confundir MMC com MDC no problema.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Confundir MMC com MDC no problema.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10E1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "F├ícil",
-    "stem": "Qual ├® o menor m├║ltiplo comum de 4 e 6?",
+    "difficulty": "Fácil",
+    "stem": "Qual é o menor múltiplo comum de 4 e 6?",
     "options": {
       "A": "6",
       "B": "8",
@@ -7664,82 +7664,82 @@ const QUESTION_BANK = [
     },
     "answer": "D",
     "explanation": "MMC(4,6)=12.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10P1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa correta.",
     "options": {
-      "A": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
+      "A": "MMC: menor múltiplo comum (coincidência de ciclos).",
       "B": "Somar/subtrair: use denominador comum (MMC).",
       "C": "Ex.: 4 recenseadores -> 80; 7 -> x => x=140.",
-      "D": "Leia t├¡tulo, colunas, unidades (mil, %, R$).",
-      "E": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver."
+      "D": "Leia título, colunas, unidades (mil, %, R$).",
+      "E": "Mapas/croquis: leia título, legenda, direção, escala quando houver."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: MMC: menor múltiplo comum (coincidência de ciclos).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10P2",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa correta.",
     "options": {
       "A": "Para achar 'quanto falta': total - parte.",
       "B": "Dividir: multiplica pelo inverso.",
-      "C": "Per├¡metro = soma dos lados.",
+      "C": "Perímetro = soma dos lados.",
       "D": "Direta: aumenta/aumenta. Inversa: aumenta/diminui.",
-      "E": "MDC: maior divisor comum (dividir em partes iguais m├íximas)."
+      "E": "MDC: maior divisor comum (dividir em partes iguais máximas)."
     },
     "answer": "E",
-    "explanation": "Conforme a apostila: MDC: maior divisor comum (dividir em partes iguais m├íximas).",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: MDC: maior divisor comum (dividir em partes iguais máximas).",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10R1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "B": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
+      "A": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "B": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
       "C": "Cai em problemas de periodicidade.",
-      "D": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE.",
-      "E": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027."
+      "D": "Conceito de geografia física sem vínculo com a operação censitária do IBGE.",
+      "E": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027."
     },
     "answer": "C",
     "explanation": "Resumo correto: Cai em problemas de periodicidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10A1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"MDC/MMC (m├║ltiplos e divisores)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"MDC/MMC (múltiplos e divisores)\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "'Quando voltam a acontecer juntos?' -> MMC. 'Maior tamanho igual sem sobra' -> MDC.",
-      "B": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
+      "B": "Evita situações práticas e cobra somente legislação municipal.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
       "E": "Tema ausente do Edital 03/2026 para Recenseador."
     },
     "answer": "A",
     "explanation": "'Quando voltam a acontecer juntos?' -> MMC. 'Maior tamanho igual sem sobra' -> MDC.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10M1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "M├®dia",
-    "stem": "O MMC de 6 e 8 ├®:",
+    "difficulty": "Média",
+    "stem": "O MMC de 6 e 8 é:",
     "options": {
       "A": "12",
       "B": "18",
@@ -7749,14 +7749,14 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "MMC(6,8)=24.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10M2",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "M├®dia",
-    "stem": "O MDC de 12 e 18 ├®:",
+    "difficulty": "Média",
+    "stem": "O MDC de 12 e 18 é:",
     "options": {
       "A": "2",
       "B": "3",
@@ -7766,48 +7766,48 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Divisores comuns: 1,2,3,6. Maior=6.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10P3",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa correta.",
     "options": {
-      "A": "M├®dia = soma / quantidade.",
+      "A": "Média = soma / quantidade.",
       "B": "1 km = 1000 m; 1 m = 100 cm; 1 cm = 10 mm.",
-      "C": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
+      "C": "Isole o x: passe termos para o outro lado trocando sinal/operação.",
       "D": "MMC(12,18)=36. MDC(12,18)=6.",
-      "E": "Monte propor├º├úo e resolva."
+      "E": "Monte proporção e resolva."
     },
     "answer": "D",
     "explanation": "Conforme a apostila: MMC(12,18)=36. MDC(12,18)=6.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M10X1",
     "area": "Matematica",
     "topicId": "M10",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"MDC/MMC (m├║ltiplos e divisores)\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"MDC/MMC (múltiplos e divisores)\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.",
-      "B": "MMC: menor m├║ltiplo comum (coincid├¬ncia de ciclos).",
+      "A": "Faça a conta pedida: diferença, soma, média, porcentagem.",
+      "B": "MMC: menor múltiplo comum (coincidência de ciclos).",
       "C": "Item correto do tema.",
       "D": "MMC(12,18)=36. MDC(12,18)=6.",
-      "E": "MDC: maior divisor comum (dividir em partes iguais m├íximas)."
+      "E": "MDC: maior divisor comum (dividir em partes iguais máximas)."
     },
     "answer": "A",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Fa├ºa a conta pedida: diferen├ºa, soma, m├®dia, porcentagem.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Faça a conta pedida: diferença, soma, média, porcentagem.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11D1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "Dif├¡cil",
-    "stem": "A m├®dia de 4 n├║meros ├® 12. Somando-se um quinto n├║mero, a m├®dia passa a 14. O quinto n├║mero ├®:",
+    "difficulty": "Difícil",
+    "stem": "A média de 4 números é 12. Somando-se um quinto número, a média passa a 14. O quinto número é:",
     "options": {
       "A": "18",
       "B": "20",
@@ -7817,31 +7817,31 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Soma inicial 48. Nova soma 70. Quinto = 22.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11G1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "Dif├¡cil",
-    "stem": "No tema \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa que representa corretamente uma pegadinha/aten├º├úo de prova.",
+    "difficulty": "Difícil",
+    "stem": "No tema \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa que representa corretamente uma pegadinha/atenção de prova.",
     "options": {
-      "A": "O question├írio pode ser preenchido por suposi├º├úo quando o informante estiver ausente.",
+      "A": "O questionário pode ser preenchido por suposição quando o informante estiver ausente.",
       "B": "Dividir pela quantidade errada.",
-      "C": "Basta decorar siglas sem entender os conceitos; a banca n├úo cobra situa├º├Áes pr├íticas.",
-      "D": "Em d├║vida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
+      "C": "Basta decorar siglas sem entender os conceitos; a banca não cobra situações práticas.",
+      "D": "Em dúvida no campo, o recenseador deve decidir sozinho sem consultar o supervisor.",
       "E": "Produtor e estabelecimento significam sempre a mesma coisa em qualquer contexto."
     },
     "answer": "B",
-    "explanation": "Aten├º├úo: Dividir pela quantidade errada.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Atenção: Dividir pela quantidade errada.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11E1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "F├ícil",
-    "stem": "A m├®dia aritm├®tica de 10 e 20 ├®:",
+    "difficulty": "Fácil",
+    "stem": "A média aritmética de 10 e 20 é:",
     "options": {
       "A": "10",
       "B": "12",
@@ -7851,82 +7851,82 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "(10+20)/2=15.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11P1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa correta.",
     "options": {
-      "A": "M├®dia = soma / quantidade.",
+      "A": "Média = soma / quantidade.",
       "B": "Tempo: 1 h = 60 min; 1 min = 60 s.",
-      "C": "Volume: 1 m┬│ = 1000 L.",
-      "D": "Ordem: par├¬nteses, multiplica├º├úo/divis├úo, soma/subtra├º├úo.",
-      "E": "Ret├óngulo: ├írea = base x altura."
+      "C": "Volume: 1 m³ = 1000 L.",
+      "D": "Ordem: parênteses, multiplicação/divisão, soma/subtração.",
+      "E": "Retângulo: área = base x altura."
     },
     "answer": "A",
-    "explanation": "Conforme a apostila: M├®dia = soma / quantidade.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Média = soma / quantidade.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11P2",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "F├ícil",
-    "stem": "No tema \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa correta.",
+    "difficulty": "Fácil",
+    "stem": "No tema \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa correta.",
     "options": {
       "A": "Ex.: 2:1 em 900 => 3 partes; 1 parte=300; Ana=600.",
-      "B": "Se a m├®dia muda ao adicionar n├║mero, use soma total.",
+      "B": "Se a média muda ao adicionar número, use soma total.",
       "C": "Dividir: multiplica pelo inverso.",
       "D": "Aumento: valor x (1 + p). Desconto: valor x (1 - p).",
       "E": "MMC(12,18)=36. MDC(12,18)=6."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Se a m├®dia muda ao adicionar n├║mero, use soma total.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Se a média muda ao adicionar número, use soma total.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11R1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "F├ícil",
-    "stem": "Sobre \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
+    "difficulty": "Fácil",
+    "stem": "Sobre \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa que melhor resume o assunto conforme a apostila do Censo Agro 2027.",
     "options": {
-      "A": "Procedimento exclusivo do supervisor, n├úo cobrado para Recenseador.",
+      "A": "Procedimento exclusivo do supervisor, não cobrado para Recenseador.",
       "B": "Fecha o edital.",
-      "C": "Tema fora do conte├║do do Edital 03/2026 e sem rela├º├úo com o Censo Agro 2027.",
-      "D": "Assunto restrito ao Censo Demogr├ífico urbano, sem aplica├º├úo ao Censo Agropecu├írio.",
-      "E": "Conceito de geografia f├¡sica sem v├¡nculo com a opera├º├úo censit├íria do IBGE."
+      "C": "Tema fora do conteúdo do Edital 03/2026 e sem relação com o Censo Agro 2027.",
+      "D": "Assunto restrito ao Censo Demográfico urbano, sem aplicação ao Censo Agropecuário.",
+      "E": "Conceito de geografia física sem vínculo com a operação censitária do IBGE."
     },
     "answer": "B",
     "explanation": "Resumo correto: Fecha o edital.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11A1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "M├®dia",
-    "stem": "Como o tema \"M├®dia aritm├®tica / leitura de mapas e croquis\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
+    "difficulty": "Média",
+    "stem": "Como o tema \"Média aritmética / leitura de mapas e croquis\" costuma ser cobrado na prova do IBGE (Cesgranrio)?",
     "options": {
       "A": "Tema ausente do Edital 03/2026 para Recenseador.",
-      "B": "Cobra apenas datas hist├│ricas sem rela├º├úo com o conte├║do t├®cnico.",
-      "C": "Exige c├ílculos avan├ºados de c├ílculo diferencial, fora do edital.",
-      "D": "Evita situa├º├Áes pr├íticas e cobra somente legisla├º├úo municipal.",
-      "E": "M├®dia de notas/valores e interpreta├º├úo simples de representa├º├úo gr├ífica."
+      "B": "Cobra apenas datas históricas sem relação com o conteúdo técnico.",
+      "C": "Exige cálculos avançados de cálculo diferencial, fora do edital.",
+      "D": "Evita situações práticas e cobra somente legislação municipal.",
+      "E": "Média de notas/valores e interpretação simples de representação gráfica."
     },
     "answer": "E",
-    "explanation": "M├®dia de notas/valores e interpreta├º├úo simples de representa├º├úo gr├ífica.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Média de notas/valores e interpretação simples de representação gráfica.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11M1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "M├®dia",
-    "stem": "As notas de um candidato em 5 simulados foram 6, 7, 8, 5 e 9. A m├®dia aritm├®tica ├®:",
+    "difficulty": "Média",
+    "stem": "As notas de um candidato em 5 simulados foram 6, 7, 8, 5 e 9. A média aritmética é:",
     "options": {
       "A": "6,5",
       "B": "7,0",
@@ -7936,14 +7936,14 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "35/5=7,0.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11M2",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "M├®dia",
-    "stem": "A m├®dia de 4, 6, 10 e 20 ├®:",
+    "difficulty": "Média",
+    "stem": "A média de 4, 6, 10 e 20 é:",
     "options": {
       "A": "8",
       "B": "9",
@@ -7953,40 +7953,40 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "40/4=10.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11P3",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "M├®dia",
-    "stem": "No tema \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa correta.",
+    "difficulty": "Média",
+    "stem": "No tema \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa correta.",
     "options": {
-      "A": "MDC: maior divisor comum (dividir em partes iguais m├íximas).",
-      "B": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
+      "A": "MDC: maior divisor comum (dividir em partes iguais máximas).",
+      "B": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
       "C": "Dividir: multiplica pelo inverso.",
-      "D": "Isole o x: passe termos para o outro lado trocando sinal/opera├º├úo.",
-      "E": "Raz├úo: compara├º├úo por divis├úo (a:b)."
+      "D": "Isole o x: passe termos para o outro lado trocando sinal/operação.",
+      "E": "Razão: comparação por divisão (a:b)."
     },
     "answer": "B",
-    "explanation": "Conforme a apostila: Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "Conforme a apostila: Mapas/croquis: leia título, legenda, direção, escala quando houver.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   },
   {
     "id": "M11X1",
     "area": "Matematica",
     "topicId": "M11",
-    "difficulty": "M├®dia",
-    "stem": "Sobre \"M├®dia aritm├®tica / leitura de mapas e croquis\", assinale a alternativa INCORRETA.",
+    "difficulty": "Média",
+    "stem": "Sobre \"Média aritmética / leitura de mapas e croquis\", assinale a alternativa INCORRETA.",
     "options": {
-      "A": "Mapas/croquis: leia t├¡tulo, legenda, dire├º├úo, escala quando houver.",
-      "B": "M├®dia = soma / quantidade.",
-      "C": "Se a m├®dia muda ao adicionar n├║mero, use soma total.",
+      "A": "Mapas/croquis: leia título, legenda, direção, escala quando houver.",
+      "B": "Média = soma / quantidade.",
+      "C": "Se a média muda ao adicionar número, use soma total.",
       "D": "Item correto do tema.",
-      "E": "Per├¡metro = soma dos lados."
+      "E": "Perímetro = soma dos lados."
     },
     "answer": "E",
-    "explanation": "A alternativa incorreta ├® a que n├úo pertence a este tema: \"Per├¡metro = soma dos lados.\". As demais est├úo de acordo com a apostila.",
-    "source": "Pr├ítica estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
+    "explanation": "A alternativa incorreta é a que não pertence a este tema: \"Perímetro = soma dos lados.\". As demais estão de acordo com a apostila.",
+    "source": "Prática estilo Cesgranrio (alinhada ao edital 03/2026 e apostila Censo Agro 2027)"
   }
 ];
