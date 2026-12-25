@@ -1017,7 +1017,13 @@ function printQuestions(){
 let fcSession = {ids:[], idx:0, show:false};
 
 function buildFlashcards(force){
-  state.flashcards = state.flashcards || {cards:{}, stats:{reviewed:0,lastReview:null}};
+  state.flashcards = state.flashcards || {cards:{}, stats:{reviewed:0,lastReview:null}, version:2};
+  if(state.flashcards.version !== 2 || !state.flashcards.cards){
+    // Recria cartões (versão antiga estava com perguntas/respostas sem sentido)
+    state.flashcards.cards = {};
+    state.flashcards.version = 2;
+    force = true;
+  }
   state.flashcards.cards = state.flashcards.cards || {};
   const cards = state.flashcards.cards;
   const prevKeys = new Set(Object.keys(cards));
@@ -1026,21 +1032,43 @@ function buildFlashcards(force){
     const L = (typeof LESSONS !== 'undefined' && LESSONS && LESSONS[t.id]) ? LESSONS[t.id] : null;
     if(!L) return;
     const defs = [];
-    defs.push({k:`${t.id}::obj`, front:`Objetivo: ${t.name}`, back: L.objetivo || '' , kind:'Objetivo'});
-    defs.push({k:`${t.id}::res`, front:`Resumo: ${t.name}`, back: L.resumo || '' , kind:'Resumo'});
-    (L.pontos||[]).forEach((p,i)=> defs.push({k:`${t.id}::pt${i}`, front:`${t.name} - ponto-chave`, back:p, kind:'Ponto-chave'}));
-    (L.pegadinhas||[]).forEach((p,i)=> defs.push({k:`${t.id}::peg${i}`, front:`Pegadinha: ${t.name}`, back:p, kind:'Pegadinha'}));
-    if(L.comoCai) defs.push({k:`${t.id}::cai`, front:`Como cai na prova: ${t.name}`, back:L.comoCai, kind:'Como cai'});
-    if(L.miniExercicio) defs.push({k:`${t.id}::ex`, front:`Mini exercício: ${t.name}`, back:L.miniExercicio, kind:'Exercício'});
+    defs.push({k:`${t.id}::obj::v2`, front:`Qual é o objetivo de estudo sobre "${t.name}"?`, back: L.objetivo || '' , kind:'Objetivo'});
+    defs.push({k:`${t.id}::res::v2`, front:`Resuma o assunto "${t.name}" em pontos principais.`, back: L.resumo || '' , kind:'Resumo'});
+
+    (L.pontos||[]).forEach((p,i)=>{
+      const txt = String(p||'').trim();
+      if(!txt) return;
+      const parts = txt.split(':');
+      if(parts.length > 1 && parts[0].trim().length <= 60){
+        const q = parts[0].trim();
+        const a = parts.slice(1).join(':').trim();
+        defs.push({k:`${t.id}::pt${i}::v2`, front:`${t.name}: ${q}?`, back:a || txt, kind:'Ponto-chave'});
+      } else {
+        defs.push({k:`${t.id}::pt${i}::v2`, front:`Ponto-chave ${i+1} sobre ${t.name}: o que você precisa lembrar?`, back:txt, kind:'Ponto-chave'});
+      }
+    });
+
+    (L.pegadinhas||[]).forEach((p,i)=>{
+      const txt = String(p||'').trim();
+      if(!txt) return;
+      defs.push({k:`${t.id}::peg${i}::v2`, front:`Pegadinha comum (${i+1}) em ${t.name}: qual é o cuidado?`, back:txt, kind:'Pegadinha'});
+    });
+
+    if(L.comoCai) defs.push({k:`${t.id}::cai::v2`, front:`Como o assunto "${t.name}" costuma cair na prova?`, back:String(L.comoCai).trim(), kind:'Como cai'});
+    if(L.miniExercicio) defs.push({k:`${t.id}::ex::v2`, front:`Responda este mini exercício sobre ${t.name}:`, back:String(L.miniExercicio).trim(), kind:'Exercício'});
+
     defs.forEach(d=>{
       if(!d.back) return;
+      const cleanFront = String(d.front||'').replace(/\s+/g,' ').trim();
+      const cleanBack = String(d.back||'').replace(/\s+/g,' ').trim();
+      if(!cleanFront || !cleanBack) return;
       if(!cards[d.k]){
-        cards[d.k] = {id:d.k, topicId:t.id, area:t.area, front:d.front, back:d.back, kind:d.kind, box:1, due: todayISO(), reps:0, lapses:0, last:null};
+        cards[d.k] = {id:d.k, topicId:t.id, area:t.area, front:cleanFront, back:cleanBack, kind:d.kind, box:1, due: todayISO(), reps:0, lapses:0, last:null};
         changed = true;
       } else if(force){
         const oldc = cards[d.k];
-        if(oldc.front!==d.front || oldc.back!==d.back || oldc.kind!==d.kind || oldc.topicId!==t.id || oldc.area!==t.area){
-          Object.assign(oldc,{front:d.front,back:d.back,kind:d.kind,topicId:t.id,area:t.area});
+        if(oldc.front!==cleanFront || oldc.back!==cleanBack || oldc.kind!==d.kind || oldc.topicId!==t.id || oldc.area!==t.area){
+          Object.assign(oldc,{front:cleanFront,back:cleanBack,kind:d.kind,topicId:t.id,area:t.area});
           changed=true;
         }
       }
@@ -1163,8 +1191,9 @@ function renderFlashcards(){
         <span class="badge gray">${esc(t ? t.name : (card.topicId||''))}</span>
         <span class="badge amber">${esc(card.kind||'Card')}</span>
       </div>
+      <div class="small" style="margin-bottom:8px;color:#6b7a8a">Pergunta</div>
       <div class="fc-front">${esc(card.front)}</div>
-      <div class="fc-back ${fcSession.show?'show':''}" id="fcBack"><b>Resposta:</b><br>${esc(card.back).replace(/\\n/g,'<br>')}</div>
+      <div class="fc-back ${fcSession.show?'show':''}" id="fcBack"><b>Resposta / o que lembrar:</b><br>${esc(card.back).replace(/\n/g,'<br>')}</div>
     </div>
     <div class="fc-actions">
       ${!fcSession.show ? `<button class="btn" onclick="revealFlashcard()">Mostrar resposta</button>` : `
@@ -1561,7 +1590,7 @@ function shuffleQuestions(){
   renderQuestions(true);
 }
 
-function getFilteredQuestions(){
+function getFilteredQuestions(keepOrder=true){
   const bank = qBank();
   const area = document.getElementById('qArea')?.value || '';
   const topic = document.getElementById('qTopic')?.value || '';
@@ -1577,6 +1606,10 @@ function getFilteredQuestions(){
     if(status==='acertei' && (!a || !a.correct)) return false;
     return true;
   });
+  if(!keepOrder){
+    questionOrder = list.map(q=>q.id);
+    for(let i=questionOrder.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [questionOrder[i],questionOrder[j]]=[questionOrder[j],questionOrder[i]]; }
+  }
   if(questionOrder.length){
     const pos = new Map(questionOrder.map((id,i)=>[id,i]));
     list.sort((a,b)=>(pos.has(a.id)?pos.get(a.id):9999)-(pos.has(b.id)?pos.get(b.id):9999));
@@ -1596,7 +1629,7 @@ function renderQuestions(keepOrder){
   const el = document.getElementById('questionsList');
   if(!el) return;
   const bank = qBank();
-  const list = getFilteredQuestions();
+  const list = getFilteredQuestions(keepOrder);
   const answered = bank.filter(q=>getQState(q.id)).length;
   const correct = bank.filter(q=>{ const a=getQState(q.id); return a && a.correct; }).length;
   const pct = answered ? Math.round((correct/answered)*100) : 0;
