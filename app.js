@@ -184,6 +184,10 @@ function videoEmbedUrl(videoId){
   if(!videoId) return '';
   return 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?rel=0&modestbranding=1&playsinline=1';
 }
+function playlistEmbedUrl(playlistId){
+  if(!playlistId) return '';
+  return 'https://www.youtube.com/embed/videoseries?list=' + encodeURIComponent(playlistId) + '&rel=0&modestbranding=1&playsinline=1';
+}
 
 function getLesson(topicId){ return (typeof LESSONS !== 'undefined' && LESSONS[topicId]) ? LESSONS[topicId] : null; }
 function lessonBox(topicId, compact){
@@ -248,21 +252,24 @@ function printLesson(topicId){
 
 function videoBox(topic, compact){
   const q = topic.videoQuery || (topic.name + ' concurso IBGE aula');
-  const url = topic.videoUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q));
+  const playlistUrl = topic.playlistUrl || '';
+  const url = topic.videoUrl || playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q));
   const id = 'vid-' + topic.id + '-' + (compact ? 'c' : 'f');
   const pref = getVideoPrefs(topic.id);
   const suggested = topic.videoId || '';
+  const hasPlaylist = !!topic.playlistId;
   const hasSaved = !!pref.videoId;
-  const label = hasSaved ? 'Carregar vídeo salvo' : (suggested ? 'Carregar videoaula aqui' : 'Carregar aqui');
+  const label = hasSaved ? 'Carregar vídeo salvo' : (suggested ? 'Carregar videoaula aqui' : (hasPlaylist ? 'Carregar playlist aqui' : 'Carregar aqui'));
+  const openLabel = hasPlaylist && !hasSaved && !suggested ? 'Abrir playlist ↗' : 'Abrir no YouTube ↗';
   return `<div class="video-box">
     <div class="video-head">
       <div class="video-title">🎥 Videoaula (opcional)</div>
       <div class="video-actions">
         <button class="btn sm sec" onclick="toggleVideo('${id}','${topic.id}')">${label}</button>
-        <a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+        <a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener">${openLabel}</a>
       </div>
     </div>
-    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'}</div>
+    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.')}</div>
     <div class="row" style="margin-top:8px;gap:8px">
       <input id="${id}-url" type="text" placeholder="Cole outro link do YouTube (opcional)" value="${esc(pref.url||'')}" style="flex:1;min-width:220px" />
       <button class="btn sm ghost" onclick="saveVideoPref('${topic.id}','${id}-url')">Salvar link</button>
@@ -282,7 +289,7 @@ function toggleVideo(id, topicId){
     const t = getTopic(topicId || el.dataset.tid);
     const pref = getVideoPrefs(topicId || el.dataset.tid);
     const btn = el.parentElement && el.parentElement.querySelector('button');
-    if(btn) btn.textContent = pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : 'Carregar aqui');
+    if(btn) btn.textContent = pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : (t && t.playlistId ? 'Carregar playlist aqui' : 'Carregar aqui'));
     return;
   }
   const query = el.dataset.q || '';
@@ -290,12 +297,19 @@ function toggleVideo(id, topicId){
   const pref = getVideoPrefs(tid);
   const t = getTopic(tid);
   const vid = pref.videoId || (t && t.videoId) || '';
-  const watchUrl = vid ? ('https://www.youtube.com/watch?v=' + encodeURIComponent(vid)) : ('https://www.youtube.com/results?search_query=' + encodeURIComponent(query));
+  const playlistId = (!pref.videoId && t && t.playlistId) ? t.playlistId : '';
+  const playlistUrl = (t && t.playlistUrl) || (playlistId ? ('https://www.youtube.com/playlist?list=' + encodeURIComponent(playlistId)) : '');
+  const watchUrl = vid ? ('https://www.youtube.com/watch?v=' + encodeURIComponent(vid)) : (playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(query)));
   if(vid){
     const embed = videoEmbedUrl(vid);
     el.innerHTML = `<iframe loading="lazy" src="${embed}" title="Videoaula" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <div class="small" style="margin-top:6px">${pref.videoId ? 'Tocando o vídeo salvo por você.' : 'Tocando videoaula sugerida para este assunto.'} <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir no YouTube ↗</a></div>
       <div class="small muted" style="margin-top:4px">Se aparecer erro do player, clique em <b>Abrir no YouTube</b> (alguns vídeos bloqueiam reprodução embutida).</div>`;
+  } else if(playlistId){
+    const embed = playlistEmbedUrl(playlistId);
+    el.innerHTML = `<iframe loading="lazy" src="${embed}" title="Playlist de videoaulas" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <div class="small" style="margin-top:6px">Tocando a <b>playlist de Conhecimentos Básicos</b> (Português/Matemática). <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a></div>
+      <div class="small muted" style="margin-top:4px">Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.</div>`;
   } else {
     el.innerHTML = `<div class="notice amber" style="margin:0">
       <b>Sem vídeo específico salvo para este assunto.</b> Abra a busca no YouTube e cole o link de uma aula no campo acima para tocar dentro do site.
@@ -1065,7 +1079,7 @@ function buildFlashcards(force){
       if(!cards[d.k]){
         cards[d.k] = {id:d.k, topicId:t.id, area:t.area, front:cleanFront, back:cleanBack, kind:d.kind, box:1, due: todayISO(), reps:0, lapses:0, last:null};
         changed = true;
-      } else if(force){
+      } else {
         const oldc = cards[d.k];
         if(oldc.front!==cleanFront || oldc.back!==cleanBack || oldc.kind!==d.kind || oldc.topicId!==t.id || oldc.area!==t.area){
           Object.assign(oldc,{front:cleanFront,back:cleanBack,kind:d.kind,topicId:t.id,area:t.area});

@@ -164,24 +164,28 @@ const LESSONS = {
     "miniExercicio": "Decore: 1:50.000 = 500 m. GPS ajuda, mas não substitui mapa e perímetro."
   },
   "T9": {
-    "tempo": "8-12 min",
-    "objetivo": "Saber o que é o 12º Censo Agro e números históricos-chave.",
-    "resumo": "Questões fáceis de garantir se você decorar datas/objetivos.",
+    "tempo": "10-15 min",
+    "objetivo": "Entender o 12º Censo Agropecuário, Florestal e Aquícola: o que é, para que serve, o que pesquisa, histórico e objetivos.",
+    "resumo": "O 12º Censo Agropecuário, Florestal e Aquícola é a operação do IBGE que levanta informações sobre os estabelecimentos agropecuários do país. Serve para retratar a realidade do campo e orientar políticas públicas, planejamento e pesquisas.",
     "pontos": [
-      "Data de referência: 31/12/2025.",
-      "Período de referência: 01/01/2025 a 31/12/2025.",
-      "Primeiro Censo Agro: 1920. IBGE criado em 1936.",
-      "Decenais até 1970; depois 5 em 5 (com exceções). 1990 não houve.",
-      "Edições recentes: 1996, 2006, 2017, 2027 (12º).",
-      "Abrangência nacional: todos os municípios.",
-      "Objetivo: retratar estrutura/produção agropecuária, florestal e aquícola para políticas públicas e conhecimento da realidade."
+      "O que é: levantamento censitário (contagem/pesquisa ampla) sobre estabelecimentos agropecuários, florestais e aquícolas em todo o Brasil.",
+      "Para que serve: fornecer dados para políticas públicas, planejamento, tomada de decisão, estudos e conhecimento da realidade agropecuária.",
+      "O que pesquisa: características dos estabelecimentos e produtores, produção agropecuária/florestal/aquícola, uso da terra, efetivo de animais, mão de obra, insumos e práticas no campo.",
+      "Objetivo geral: retratar a estrutura e a produção do setor agropecuário, florestal e aquícola brasileiro.",
+      "Abrangência: nacional, alcançando estabelecimentos em todos os municípios (áreas urbanas e rurais, quando houver atividade recenseável).",
+      "Período de referência: de 01/01/2025 a 31/12/2025 (atividade ao longo do ano).",
+      "Data de referência: 31/12/2025 (situação do estabelecimento nessa data, como estoque/efetivo).",
+      "Histórico: primeiro Censo Agro foi em 1920; o IBGE foi criado em 1936; houve censos decenais até 1970 e depois, em geral, a cada 5 anos (com exceções).",
+      "Marcos históricos: não houve Censo Agro em 1990; edições recentes incluem 1996, 2006, 2017 e agora 2027 (12º)."
     ],
     "pegadinhas": [
-      "Confundir data de referência (31/12/2025) com período de referência (ano de 2025).",
-      "Achar que foi todo ano sem falhas (1990 não houve)."
+      "Confundir data de referência (31/12/2025) com período de referência (01/01/2025 a 31/12/2025).",
+      "Achar que o censo acontece todo ano sem falhas: em 1990 não houve Censo Agropecuário.",
+      "Confundir o 12º Censo Agro com Censo Demográfico (objetos diferentes).",
+      "Esquecer que o censo agro cobre também atividades florestais e aquícolas, não só lavoura/pecuária tradicional."
     ],
-    "comoCai": "Data/período de referência e histórico (primeiro censo/IBGE).",
-    "miniExercicio": "Decore: 31/12/2025 e 01/01/2025-31/12/2025."
+    "comoCai": "A banca pergunta: o que é o censo, para que serve, período/data de referência, histórico (1920/IBGE 1936/1990 não houve) e abrangência/objetivo.",
+    "miniExercicio": "Responda rápido: 1) Período de referência? 2) Data de referência? 3) Primeiro Censo Agro? 4) Em 1990 houve? Respostas: 01/01/2025 a 31/12/2025; 31/12/2025; 1920; não."
   },
   "T10": {
     "tempo": "6-10 min",
@@ -201,20 +205,24 @@ const LESSONS = {
     "miniExercicio": "Decore: 26+DF, 5.569 municípios."
   },
   "T11": {
-    "tempo": "6-10 min",
-    "objetivo": "Missão do IBGE e rede (SES/agências).",
-    "resumo": "Mais uma questão fácil de 'decoreba útil'.",
+    "tempo": "8-12 min",
+    "objetivo": "Conhecer o IBGE: missão, estrutura e rede de coleta (tema fácil de pontuar).",
+    "resumo": "O IBGE é o órgão responsável por retratar o Brasil com informações estatísticas e geográficas. Para a prova, decore a missão e a rede: 27 Superintendências Estaduais (26 capitais + DF) e 566 agências em municípios, com coordenação central pela Presidência e órgãos de cúpula.",
     "pontos": [
       "Missão do IBGE: retratar o Brasil com informações necessárias ao conhecimento de sua realidade e ao exercício da cidadania.",
-      "27 Superintendências Estaduais (SES): 26 capitais + DF.",
-      "566 agências."
+      "O que o IBGE produz: informações estatísticas (dados/levantamentos) e geográficas para apoiar decisões, políticas públicas e a cidadania.",
+      "Rede estadual: 27 Superintendências Estaduais (SES), localizadas nas 26 capitais e no Distrito Federal.",
+      "Rede municipal: 566 agências do IBGE distribuídas em municípios.",
+      "Coordenação central: Presidência e órgãos de cúpula (diretorias) definem diretrizes e coordenam as ações do IBGE.",
+      "Atuação integrada: sede/coordenação central + SES + agências trabalham juntas na execução das pesquisas e censos."
     ],
     "pegadinhas": [
-      "Trocar a missão por 'fiscalizar' ou 'controlar preços'.",
-      "Confundir 27 SES com 27 agências."
+      "Trocar a missão por 'fiscalizar', 'arrecadar impostos' ou 'controlar preços' (não é isso).",
+      "Confundir 27 SES com 27 agências (são 27 SES e 566 agências).",
+      "Esquecer que as SES ficam nas 26 capitais + DF (total 27)."
     ],
-    "comoCai": "Literalidade: missão pode vir quase idêntica.",
-    "miniExercicio": "Decore a frase da missão e os números 27/566."
+    "comoCai": "Questão literal: missão do IBGE, quantidade de SES/agências e estrutura (coordenação central x unidades estaduais/municipais).",
+    "miniExercicio": "Complete: missão = retratar o Brasil para ________ e ________. Rede = ____ SES (26 capitais + DF) e ____ agências. Resposta: conhecimento da realidade e exercício da cidadania; 27 SES; 566 agências."
   },
   "T12": {
     "tempo": "8-10 min",
