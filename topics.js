@@ -218,12 +218,12 @@ const TOPICS = [
     "pages": "-",
     "est": 7,
     "details": "Quase metade da prova. Cesgranrio cobra compreensão direta, inferência, objetivo do texto e vocabulário em contexto. Treine com provas anteriores da banca.",
-    "videoQuery": "interpretação de texto concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P2",
@@ -234,12 +234,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Sentido das palavras no contexto; sinônimos, antônimos, homônimos/parônimos.",
-    "videoQuery": "sinônimos antônimos homônimos concurso Cesgranrio aula",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P3",
@@ -250,12 +250,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Ortografia oficial, acentuação, hífen/uso comum conforme norma. Revisar regras que mais caem.",
-    "videoQuery": "ortografia acentuação gráfica concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P4",
@@ -266,12 +266,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Identificação e emprego de substantivo, adjetivo, advérbio, preposição, conjunção etc.",
-    "videoQuery": "classes de palavras morfologia concurso Cesgranrio aula",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P5",
@@ -282,12 +282,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Emprego de verbos regulares e irregulares; tempos/modos; vozes verbais e conversão.",
-    "videoQuery": "verbos tempo modo voz concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P6",
@@ -298,12 +298,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Emprego de pronomes; referência anafórica no texto; colocação/uso básico.",
-    "videoQuery": "pronomes emprego referência concurso Cesgranrio aula",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P7",
@@ -314,12 +314,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Vírgula, ponto e vírgula, dois-pontos. Cesgranrio costuma cobrar vírgula em frases.",
-    "videoQuery": "pontuação vírgula concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P8",
@@ -330,12 +330,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Regência de verbos/nomes frequentes; crase aparece indiretamente pela regência.",
-    "videoQuery": "regência nominal verbal concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P9",
@@ -346,12 +346,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Concordância sujeito-verbo e núcleo-determinantes; casos clássicos da banca.",
-    "videoQuery": "concordância nominal verbal concurso Cesgranrio aula português",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "P10",
@@ -362,12 +362,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Organização de frases e parágrafos; conectores e progressão lógica.",
-    "videoQuery": "coesão coerência sequência lógica parágrafos concurso Cesgranrio aula",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M1",
@@ -378,12 +378,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Cálculo de porcentagem, aumentos/descontos sucessivos, variação percentual. Sempre em problema contextualizado.",
-    "videoQuery": "porcentagem desconto acréscimo concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M2",
@@ -394,12 +394,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Sistema métrico decimal; conversão de unidades (km/m/cm/mm, L/mL, kg/g, h/min/s). Muito cobrado.",
-    "videoQuery": "conversão medidas sistema métrico decimal concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M3",
@@ -410,12 +410,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Interpretação de dados, comparação, soma/diferença, porcentagem a partir de tabela/gráfico.",
-    "videoQuery": "interpretação tabelas gráficos concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M4",
@@ -426,12 +426,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Operações e propriedades; problemas com as quatro operações; ordem das operações.",
-    "videoQuery": "operações números naturais inteiros racionais concurso aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M5",
@@ -442,12 +442,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Operações com frações, equivalência, fração de quantidade, decimal ↔ fração.",
-    "videoQuery": "frações números racionais concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M6",
@@ -458,12 +458,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Montar e resolver equação do 1º grau a partir de problema.",
-    "videoQuery": "equação do 1 grau concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M7",
@@ -474,12 +474,12 @@ const TOPICS = [
     "pages": "-",
     "est": 2,
     "details": "Cálculo de área/perímetro (retângulo, triângulo, círculo) e volume (cubo, paralelepípedo).",
-    "videoQuery": "área perímetro volume concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M8",
@@ -490,12 +490,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Razão, proporção, divisão em partes proporcionais/direta/inversa.",
-    "videoQuery": "razão proporção divisão proporcional concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M9",
@@ -506,12 +506,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Regra de três direta e inversa em problemas.",
-    "videoQuery": "regra de três simples concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "videoId": "",
     "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
-    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d"
+    "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
+    "playlistOnly": true
   },
   {
     "id": "M10",
@@ -522,12 +522,12 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Múltiplos, divisores, MDC, MMC, problemas de periodicidade.",
-    "videoQuery": "MMC MDC múltiplos divisores concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
     "videoId": "",
-    "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)"
+    "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
+    "playlistOnly": true
   },
   {
     "id": "M11",
@@ -538,11 +538,11 @@ const TOPICS = [
     "pages": "-",
     "est": 1,
     "details": "Média simples; leitura e interpretação de mapas, croquis, esquemas e representações gráficas.",
-    "videoQuery": "média aritmética leitura mapas croquis concurso Cesgranrio aula matemática",
     "videoUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistUrl": "https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX",
     "playlistId": "PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d",
     "videoId": "",
-    "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)"
+    "videoTitle": "Playlist de videoaulas (Conhecimentos Básicos)",
+    "playlistOnly": true
   }
 ];

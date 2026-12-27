@@ -253,12 +253,13 @@ function printLesson(topicId){
 function videoBox(topic, compact){
   const q = topic.videoQuery || (topic.name + ' concurso IBGE aula');
   const playlistUrl = topic.playlistUrl || '';
-  const url = topic.videoUrl || playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q));
+  const playlistOnly = !!topic.playlistOnly && !!topic.playlistId;
+  const url = playlistOnly ? playlistUrl : (topic.videoUrl || playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)));
   const id = 'vid-' + topic.id + '-' + (compact ? 'c' : 'f');
   const pref = getVideoPrefs(topic.id);
-  const suggested = topic.videoId || '';
+  const suggested = playlistOnly ? '' : (topic.videoId || '');
   const hasPlaylist = !!topic.playlistId;
-  const hasSaved = !!pref.videoId;
+  const hasSaved = !playlistOnly && !!pref.videoId;
   const label = hasSaved ? 'Carregar vídeo salvo' : (suggested ? 'Carregar videoaula aqui' : (hasPlaylist ? 'Carregar playlist aqui' : 'Carregar aqui'));
   const openLabel = hasPlaylist && !hasSaved && !suggested ? 'Abrir playlist ↗' : 'Abrir no YouTube ↗';
   return `<div class="video-box">
@@ -269,13 +270,17 @@ function videoBox(topic, compact){
         <a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener">${openLabel}</a>
       </div>
     </div>
-    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.')}</div>
+    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${playlistOnly ? '<b>Esta matéria usa somente a playlist de Conhecimentos Básicos.</b>' : (hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'))}</div>
+    ${playlistOnly ? `
+    <div class="small" style="margin-top:8px">Fonte de vídeo desta matéria: <a class="link-btn" href="${esc(playlistUrl)}" target="_blank" rel="noopener">playlist de Conhecimentos Básicos ↗</a></div>
+    ` : `
     <div class="row" style="margin-top:8px;gap:8px">
       <input id="${id}-url" type="text" placeholder="Cole outro link do YouTube (opcional)" value="${esc(pref.url||'')}" style="flex:1;min-width:220px" />
       <button class="btn sm ghost" onclick="saveVideoPref('${topic.id}','${id}-url')">Salvar link</button>
       ${hasSaved?`<button class="btn sm ghost" onclick="clearVideoPref('${topic.id}','${id}')">Usar sugestão</button>`:''}
     </div>
     <div class="small" style="margin-top:6px">Busca sugerida: <span class="mono">${esc(q)}</span></div>
+    `}
     <div class="video-frame" id="${id}" data-q="${esc(q)}" data-tid="${esc(topic.id)}"></div>
   </div>`;
 }
@@ -289,15 +294,16 @@ function toggleVideo(id, topicId){
     const t = getTopic(topicId || el.dataset.tid);
     const pref = getVideoPrefs(topicId || el.dataset.tid);
     const btn = el.parentElement && el.parentElement.querySelector('button');
-    if(btn) btn.textContent = pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : (t && t.playlistId ? 'Carregar playlist aqui' : 'Carregar aqui'));
+    if(btn) btn.textContent = (t && t.playlistOnly) ? 'Carregar playlist aqui' : (pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : (t && t.playlistId ? 'Carregar playlist aqui' : 'Carregar aqui')));
     return;
   }
   const query = el.dataset.q || '';
   const tid = topicId || el.dataset.tid;
   const pref = getVideoPrefs(tid);
   const t = getTopic(tid);
-  const vid = pref.videoId || (t && t.videoId) || '';
-  const playlistId = (!pref.videoId && t && t.playlistId) ? t.playlistId : '';
+  const playlistOnly = !!(t && t.playlistOnly && t.playlistId);
+  const vid = playlistOnly ? '' : (pref.videoId || (t && t.videoId) || '');
+  const playlistId = (t && t.playlistId) ? t.playlistId : '';
   const playlistUrl = (t && t.playlistUrl) || (playlistId ? ('https://www.youtube.com/playlist?list=' + encodeURIComponent(playlistId)) : '');
   const watchUrl = vid ? ('https://www.youtube.com/watch?v=' + encodeURIComponent(vid)) : (playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(query)));
   if(vid){
@@ -309,7 +315,7 @@ function toggleVideo(id, topicId){
     const embed = playlistEmbedUrl(playlistId);
     el.innerHTML = `<iframe loading="lazy" src="${embed}" title="Playlist de videoaulas" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <div class="small" style="margin-top:6px">Tocando a <b>playlist de Conhecimentos Básicos</b> (Português/Matemática). <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a></div>
-      <div class="small muted" style="margin-top:4px">Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.</div>`;
+      <div class="small muted" style="margin-top:4px">${playlistOnly ? 'Esta matéria usa somente esta playlist.' : 'Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.'}</div>`;
   } else {
     el.innerHTML = `<div class="notice amber" style="margin:0">
       <b>Sem vídeo específico salvo para este assunto.</b> Abra a busca no YouTube e cole o link de uma aula no campo acima para tocar dentro do site.
