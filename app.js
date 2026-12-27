@@ -188,6 +188,24 @@ function playlistEmbedUrl(playlistId){
   if(!playlistId) return '';
   return 'https://www.youtube.com/embed/videoseries?list=' + encodeURIComponent(playlistId) + '&rel=0&modestbranding=1&playsinline=1';
 }
+function saveVideoPref(topicId, inputId){
+  const t = getTopic(topicId);
+  if(t && (isBasicTopic(t) || (t.playlistOnly && t.playlistId))){ alert('Conhecimentos Básicos usa somente a playlist definida.'); return; }
+  const inp = document.getElementById(inputId);
+  const url = (inp?.value||'').trim();
+  if(!url){ alert('Cole um link do YouTube (ou só o ID do vídeo).'); return; }
+  const vid = extractYoutubeId(url);
+  if(!vid){ alert('Não consegui identificar o ID do vídeo. Cole um link válido do YouTube.'); return; }
+  setVideoPrefs(topicId, {url, videoId: vid});
+  renderAll();
+}
+function clearVideoPref(topicId, frameId){
+  const t = getTopic(topicId);
+  if(t && (isBasicTopic(t) || (t.playlistOnly && t.playlistId))){ renderAll(); return; }
+  if(state.videoPrefs) delete state.videoPrefs[topicId];
+  saveState();
+  renderAll();
+}
 
 function getLesson(topicId){ return (typeof LESSONS !== 'undefined' && LESSONS[topicId]) ? LESSONS[topicId] : null; }
 function lessonBox(topicId, compact){
@@ -250,18 +268,24 @@ function printLesson(topicId){
   w.document.close();
 }
 
+const BASIC_PLAYLIST_ID = 'PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d';
+const BASIC_PLAYLIST_URL = 'https://youtube.com/playlist?list=PL35_9KJHi0Y2qAkEPFw_kgT1EFL7d9R4d&si=LA8QAzO7EPMwiarX';
+function isBasicTopic(topic){ return !!topic && (topic.area==='Portugues' || topic.area==='Matematica'); }
+function basicPlaylistId(topic){ return isBasicTopic(topic) ? BASIC_PLAYLIST_ID : (topic && topic.playlistId) || ''; }
+function basicPlaylistUrl(topic){ return isBasicTopic(topic) ? BASIC_PLAYLIST_URL : ((topic && topic.playlistUrl) || ''); }
+
 function videoBox(topic, compact){
   const q = topic.videoQuery || (topic.name + ' concurso IBGE aula');
-  const playlistUrl = topic.playlistUrl || '';
-  const playlistOnly = !!topic.playlistOnly && !!topic.playlistId;
-  const url = playlistOnly ? playlistUrl : (topic.videoUrl || playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)));
+  const playlistOnly = !!(isBasicTopic(topic) || (topic.playlistOnly && topic.playlistId));
+  const playlistUrl = basicPlaylistUrl(topic);
+  const url = playlistOnly ? (playlistUrl || topic.videoUrl || '') : (topic.videoUrl || playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(q)));
   const id = 'vid-' + topic.id + '-' + (compact ? 'c' : 'f');
   const pref = getVideoPrefs(topic.id);
   const suggested = playlistOnly ? '' : (topic.videoId || '');
-  const hasPlaylist = !!topic.playlistId;
+  const hasPlaylist = playlistOnly ? true : !!topic.playlistId;
   const hasSaved = !playlistOnly && !!pref.videoId;
-  const label = hasSaved ? 'Carregar vídeo salvo' : (suggested ? 'Carregar videoaula aqui' : (hasPlaylist ? 'Carregar playlist aqui' : 'Carregar aqui'));
-  const openLabel = hasPlaylist && !hasSaved && !suggested ? 'Abrir playlist ↗' : 'Abrir no YouTube ↗';
+  const label = playlistOnly ? 'Carregar playlist aqui' : (hasSaved ? 'Carregar vídeo salvo' : (suggested ? 'Carregar videoaula aqui' : (hasPlaylist ? 'Carregar playlist aqui' : 'Carregar aqui')));
+  const openLabel = hasPlaylist ? 'Abrir playlist ↗' : 'Abrir no YouTube ↗';
   return `<div class="video-box">
     <div class="video-head">
       <div class="video-title">🎥 Videoaula (opcional)</div>
@@ -270,9 +294,9 @@ function videoBox(topic, compact){
         <a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener">${openLabel}</a>
       </div>
     </div>
-    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${playlistOnly ? '<b>Esta matéria usa somente a playlist de Conhecimentos Básicos.</b>' : (hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'))}</div>
+    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${playlistOnly ? '<b>Conhecimentos Básicos: usando somente a playlist indicada.</b>' : (hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'))}</div>
     ${playlistOnly ? `
-    <div class="small" style="margin-top:8px">Fonte de vídeo desta matéria: <a class="link-btn" href="${esc(playlistUrl)}" target="_blank" rel="noopener">playlist de Conhecimentos Básicos ↗</a></div>
+    <div class="small" style="margin-top:8px">Fonte de vídeo desta matéria (somente esta playlist): <a class="link-btn" href="${esc(playlistUrl)}" target="_blank" rel="noopener">playlist de Conhecimentos Básicos ↗</a></div>
     ` : `
     <div class="row" style="margin-top:8px;gap:8px">
       <input id="${id}-url" type="text" placeholder="Cole outro link do YouTube (opcional)" value="${esc(pref.url||'')}" style="flex:1;min-width:220px" />
@@ -293,18 +317,19 @@ function toggleVideo(id, topicId){
     el.innerHTML = '';
     const t = getTopic(topicId || el.dataset.tid);
     const pref = getVideoPrefs(topicId || el.dataset.tid);
+    const playlistOnly = !!(t && (isBasicTopic(t) || (t.playlistOnly && t.playlistId)));
     const btn = el.parentElement && el.parentElement.querySelector('button');
-    if(btn) btn.textContent = (t && t.playlistOnly) ? 'Carregar playlist aqui' : (pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : (t && t.playlistId ? 'Carregar playlist aqui' : 'Carregar aqui')));
+    if(btn) btn.textContent = playlistOnly ? 'Carregar playlist aqui' : (pref.videoId ? 'Carregar vídeo salvo' : (t && t.videoId ? 'Carregar videoaula aqui' : (t && t.playlistId ? 'Carregar playlist aqui' : 'Carregar aqui')));
     return;
   }
   const query = el.dataset.q || '';
   const tid = topicId || el.dataset.tid;
   const pref = getVideoPrefs(tid);
   const t = getTopic(tid);
-  const playlistOnly = !!(t && t.playlistOnly && t.playlistId);
+  const playlistOnly = !!(t && (isBasicTopic(t) || (t.playlistOnly && t.playlistId)));
+  const playlistId = playlistOnly ? basicPlaylistId(t) : ((t && t.playlistId) ? t.playlistId : '');
+  const playlistUrl = playlistOnly ? basicPlaylistUrl(t) : ((t && t.playlistUrl) || (playlistId ? ('https://www.youtube.com/playlist?list=' + encodeURIComponent(playlistId)) : ''));
   const vid = playlistOnly ? '' : (pref.videoId || (t && t.videoId) || '');
-  const playlistId = (t && t.playlistId) ? t.playlistId : '';
-  const playlistUrl = (t && t.playlistUrl) || (playlistId ? ('https://www.youtube.com/playlist?list=' + encodeURIComponent(playlistId)) : '');
   const watchUrl = vid ? ('https://www.youtube.com/watch?v=' + encodeURIComponent(vid)) : (playlistUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(query)));
   if(vid){
     const embed = videoEmbedUrl(vid);
@@ -315,7 +340,7 @@ function toggleVideo(id, topicId){
     const embed = playlistEmbedUrl(playlistId);
     el.innerHTML = `<iframe loading="lazy" src="${embed}" title="Playlist de videoaulas" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <div class="small" style="margin-top:6px">Tocando a <b>playlist de Conhecimentos Básicos</b> (Português/Matemática). <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a></div>
-      <div class="small muted" style="margin-top:4px">${playlistOnly ? 'Esta matéria usa somente esta playlist.' : 'Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.'}</div>`;
+      <div class="small muted" style="margin-top:4px">${playlistOnly ? 'Conhecimentos Básicos: esta matéria usa somente esta playlist.' : 'Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.'}</div>`;
   } else {
     el.innerHTML = `<div class="notice amber" style="margin:0">
       <b>Sem vídeo específico salvo para este assunto.</b> Abra a busca no YouTube e cole o link de uma aula no campo acima para tocar dentro do site.
