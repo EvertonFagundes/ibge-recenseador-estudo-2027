@@ -294,9 +294,9 @@ function videoBox(topic, compact){
         <a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener">${openLabel}</a>
       </div>
     </div>
-    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${playlistOnly ? '<b>Conhecimentos Básicos: usando somente a playlist indicada.</b>' : (hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'))}</div>
+    <div class="small" style="margin-top:4px">Opção 1 (mais rápida): aula escrita. Opção 2: videoaula. ${playlistOnly ? '<b>Conhecimentos Básicos: usando somente a playlist do Prof. Jeck Ferraz.</b>' : (hasPlaylist ? '<b>Esta matéria usa a playlist de Conhecimentos Básicos.</b>' : (suggested?'<b>Já deixei uma videoaula sugerida deste assunto.</b>':'Busque uma aula e salve o link.'))}</div>
     ${playlistOnly ? `
-    <div class="small" style="margin-top:8px">Fonte de vídeo desta matéria (somente esta playlist): <a class="link-btn" href="${esc(playlistUrl)}" target="_blank" rel="noopener">playlist de Conhecimentos Básicos ↗</a></div>
+    <div class="small" style="margin-top:8px">Fonte de vídeo desta matéria (somente esta playlist): <a class="link-btn" href="${esc(playlistUrl)}" target="_blank" rel="noopener">playlist Conhecimentos Básicos (Prof. Jeck Ferraz) ↗</a></div>
     ` : `
     <div class="row" style="margin-top:8px;gap:8px">
       <input id="${id}-url" type="text" placeholder="Cole outro link do YouTube (opcional)" value="${esc(pref.url||'')}" style="flex:1;min-width:220px" />
@@ -339,8 +339,8 @@ function toggleVideo(id, topicId){
   } else if(playlistId){
     const embed = playlistEmbedUrl(playlistId);
     el.innerHTML = `<iframe loading="lazy" src="${embed}" title="Playlist de videoaulas" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      <div class="small" style="margin-top:6px">Tocando a <b>playlist de Conhecimentos Básicos</b> (Português/Matemática). <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a></div>
-      <div class="small muted" style="margin-top:4px">${playlistOnly ? 'Conhecimentos Básicos: esta matéria usa somente esta playlist.' : 'Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.'}</div>`;
+      <div class="small" style="margin-top:6px">Tocando a <b>playlist de Conhecimentos Básicos (Prof. Jeck Ferraz)</b> (Português/Matemática). <a class="link-btn" href="${watchUrl}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a></div>
+      <div class="small muted" style="margin-top:4px">${playlistOnly ? 'Conhecimentos Básicos: esta matéria usa somente esta playlist (Prof. Jeck Ferraz).' : 'Se quiser, cole um link de uma aula específica no campo acima e clique em <b>Salvar link</b> para este assunto.'}</div>`;
   } else {
     el.innerHTML = `<div class="notice amber" style="margin:0">
       <b>Sem vídeo específico salvo para este assunto.</b> Abra a busca no YouTube e cole o link de uma aula no campo acima para tocar dentro do site.
